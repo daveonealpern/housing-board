@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-28",
-  "fail_count": 3,
+  "checked": "2026-11-29",
+  "fail_count": 4,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -1177,10 +1177,10 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2126330207556501593",
+    "LEN": "2126707689522671866",
     "PHM": "2083285617983545601",
-    "TOL": "2126375690539020603",
-    "KBH": "2126300004046250471",
+    "TOL": "2126793281082372283",
+    "KBH": "2126662393396646188",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -1189,11 +1189,11 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2126465348157227060",
+    "richmond": "2126865486499512651",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2126345050866999404",
-    "blackstone": "2125960390391570809",
+    "blackstone": "2126730392824598549",
     "bam": "2125333736170369085",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -2549,6 +2549,54 @@
     "suspectedduicrashhitsoxnardapartmentbuilding": [
       0,
       "2026-11-28"
+    ],
+    "forestargroupincq42026earningscallsummary": [
+      1,
+      "2026-11-29"
+    ],
+    "millrosepropertiesmrpstockshrugsoffq3earningsasdebtlooms": [
+      0,
+      "2026-11-29"
+    ],
+    "lennarlenwhyisthehomebuildergettingattentionnow": [
+      0,
+      "2026-11-29"
+    ],
+    "meritagehomescutslandspendprotectsmarginsamidq3salesdropduet": [
+      1,
+      "2026-11-29"
+    ],
+    "precisiontradingwithnvrincnvrriskzones": [
+      0,
+      "2026-11-29"
+    ],
+    "lennarisdownmorethan30inthepastyearand1000fromfiveyearsagois": [
+      0,
+      "2026-11-29"
+    ],
+    "thistypeofnewhousingisdominatingsfstraditionallyresidentialn": [
+      1,
+      "2026-11-29"
+    ],
+    "southerncaliforniahomepaymentsclimbsharply": [
+      1,
+      "2026-11-29"
+    ],
+    "assalesconcessionsbecomemoreprevalentnewhomeslookevenbetter": [
+      1,
+      "2026-11-29"
+    ],
+    "ballotmeasuresthataddressedhousingsupplyandaffordability": [
+      1,
+      "2026-11-29"
+    ],
+    "homebuilderswarnfordgovernmentbillcouldforcethemtoscrapnonpr": [
+      0,
+      "2026-11-29"
+    ],
+    "developersuessandiegohousingcommissionoverfees": [
+      1,
+      "2026-11-29"
     ]
   },
   "calls": {
