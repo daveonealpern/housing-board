@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-01",
-  "fail_count": 0,
+  "checked": "2026-12-03",
+  "fail_count": 1,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -1464,10 +1464,10 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2127787304177582235",
+    "LEN": "2128142145378730117",
     "PHM": "2083285617983545601",
-    "TOL": "2127862838542877026",
-    "KBH": "2127391194082623638",
+    "TOL": "2128293176477933821",
+    "KBH": "2128157245238137027",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -1479,12 +1479,12 @@
     "richmond": "2127491863544262667",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2127843986685456468",
-    "blackstone": "2127783664045940869",
-    "bam": "2127810582602559671",
+    "apollo": "2128126340704448739",
+    "blackstone": "2128251640675278979",
+    "bam": "2128156534429405634",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
-    "cbia": "2120663226660904965",
+    "cbia": "2128258111953834333",
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
@@ -3252,6 +3252,246 @@
     "letterstotheeditorpublichousingisacomplicatedissuereadersnee": [
       1,
       "2026-12-01"
+    ],
+    "millrosepropertiesincsecuritiesfraudclassactionresultofundis": [
+      0,
+      "2026-12-03"
+    ],
+    "undercovereddozenwesterndigitalpenguinsolutionsmillroseprope": [
+      0,
+      "2026-12-03"
+    ],
+    "fivepointholdingsfphq32026earningscalltranscript": [
+      1,
+      "2026-12-03"
+    ],
+    "doeslennarlenassetlightshiftchangeitsriskandreturnprofile": [
+      0,
+      "2026-12-03"
+    ],
+    "tollbrothersannouncesquickmoveinhomesavailableathosfordfarms": [
+      1,
+      "2026-12-03"
+    ],
+    "islennarlenfairlyvaluedfollowingitsdecember16earningsdate": [
+      0,
+      "2026-12-03"
+    ],
+    "countdowntotollbrotherstolq4earningsalookatestimatesbeyondre": [
+      0,
+      "2026-12-03"
+    ],
+    "lennarlenvsdhiandnvrcanitsassetlighttransformationoutperform": [
+      0,
+      "2026-12-03"
+    ],
+    "drhortonbuys52lotstoexpandthislivingstonparishcommunity": [
+      1,
+      "2026-12-03"
+    ],
+    "lennartoreleaseq42026earningsondecember16hostcallnextday": [
+      0,
+      "2026-12-03"
+    ],
+    "lenshareholderalertjanuary112027leadplaintiffdeadlineinlenna": [
+      0,
+      "2026-12-03"
+    ],
+    "form4tollbrothersincfordec01filedbymistrykarlk": [
+      0,
+      "2026-12-03"
+    ],
+    "didlennarsfallcatchyououtwhatthebearssaw": [
+      0,
+      "2026-12-03"
+    ],
+    "form4tollbrotherssethjringdirectorpresidentcoofor1december": [
+      0,
+      "2026-12-03"
+    ],
+    "ageorgiahomeownersaysleaksinhisdrhortonhomecamesofasthestopp": [
+      1,
+      "2026-12-03"
+    ],
+    "aleadinghomebuilderwillpostfourthquarterearningsafterdec16sc": [
+      0,
+      "2026-12-03"
+    ],
+    "sonnenfelds349stockunitsfromlennarlenreplacecashpayandconver": [
+      0,
+      "2026-12-03"
+    ],
+    "whatshouldinvestorsexpectfromtollbrothersnysetolresults": [
+      0,
+      "2026-12-03"
+    ],
+    "stocksdivergeasnasdaqgains145andkbhomefalls346": [
+      0,
+      "2026-12-03"
+    ],
+    "centurycommunitieskatyreserveonkatyhockleysellinghomesonline": [
+      1,
+      "2026-12-03"
+    ],
+    "losangelesissuedmorebackyardhomepermitsin2025thanthenext17ca": [
+      1,
+      "2026-12-03"
+    ],
+    "californiafloodinsuranceonly14ofhomescoveredamidrisingrisks": [
+      1,
+      "2026-12-03"
+    ],
+    "kernlawmakersvoteforfederalpermittingoverhaul": [
+      0,
+      "2026-12-03"
+    ],
+    "tomeetitshousingneedscaliforniamuststopfearingsprawl": [
+      1,
+      "2026-12-03"
+    ],
+    "heavyrainfloodshomesinsoutherncalifornia6pmupdate": [
+      0,
+      "2026-12-03"
+    ],
+    "bigbusinesscomesforcaliforniahousing": [
+      1,
+      "2026-12-03"
+    ],
+    "californiahomesalesremainbelowgreatrecessionlows": [
+      1,
+      "2026-12-03"
+    ],
+    "californiamudslidesdecimatescoresofhomeswith72yearoldmissing": [
+      0,
+      "2026-12-03"
+    ],
+    "floridahomeownercreditsbatterieswithkeepinghomecoolthroughhu": [
+      0,
+      "2026-12-03"
+    ],
+    "thehomegalleryopensnewcorporateheadquartersanddesigncenterin": [
+      0,
+      "2026-12-03"
+    ],
+    "affordablehousingneedsabetterpreservationstrategy": [
+      0,
+      "2026-12-03"
+    ],
+    "artemiscloses34bseniorshousinghealthcarefund": [
+      0,
+      "2026-12-03"
+    ],
+    "prcacquires343unitaffordablehousingcommunityinyonkersfor505m": [
+      0,
+      "2026-12-03"
+    ],
+    "housingtrustgroupopens342mmixedincomecommunityinhouston": [
+      0,
+      "2026-12-03"
+    ],
+    "northrivercrestlineprovide37mbridgeloanfornewseniorshousingc": [
+      0,
+      "2026-12-03"
+    ],
+    "pasadenahomelinkedtokristenwiigsellsatalossfor47m": [
+      0,
+      "2026-12-03"
+    ],
+    "houseadvancescontroversialpermittingbillthatcouldspeeduphome": [
+      1,
+      "2026-12-03"
+    ],
+    "moreexcitementthanconcernacrossseniorshousingindustrysaysber": [
+      0,
+      "2026-12-03"
+    ],
+    "studenthousingdiffersfromconventionalmultifamilyinimportantw": [
+      0,
+      "2026-12-03"
+    ],
+    "these7stateswillpayyoutobuildatinyhomeinyourbackyard": [
+      0,
+      "2026-12-03"
+    ],
+    "charlestoncountyconsiders457mtaxbreakforatlasapartments": [
+      0,
+      "2026-12-03"
+    ],
+    "newburyparkcommunitycaughtbysurpriseasfloodingdamagedhomesve": [
+      0,
+      "2026-12-03"
+    ],
+    "severallagunabeachhomesredtaggedascommunitiesassessstormdama": [
+      0,
+      "2026-12-03"
+    ],
+    "oldcollinswoodschoolcouldmakewayforparkandhousinginmecklenbu": [
+      0,
+      "2026-12-03"
+    ],
+    "aistudyfinds1in3chicagobuildingsisvanishingmissingmiddlehous": [
+      0,
+      "2026-12-03"
+    ],
+    "atlanticcityhammontonranks5thforseasonalhomes": [
+      0,
+      "2026-12-03"
+    ],
+    "sacramentocouncilseeks35mforsouthsacramentoveteranshousingon": [
+      0,
+      "2026-12-03"
+    ],
+    "fgcuopensfacultyhousingvillageamonthearlyonerentersaysitbrin": [
+      0,
+      "2026-12-03"
+    ],
+    "californiastormsfloodhomesinlaventuracounties": [
+      0,
+      "2026-12-03"
+    ],
+    "whereislakesherwoodtheventuracountyhillcommunitywhereadebris": [
+      0,
+      "2026-12-03"
+    ],
+    "monsterstormbattersuslosangelesflashfloodsmudslidessubmergeh": [
+      0,
+      "2026-12-03"
+    ],
+    "nowhereissafeapocalypticstormbatterscaliforniaragingfloodssw": [
+      0,
+      "2026-12-03"
+    ],
+    "powerfulstormssparkmassivefloodinginsoutherncaliforniaasresi": [
+      0,
+      "2026-12-03"
+    ],
+    "residentsofcamarillomobilehomeparkevacuatedafterflooding": [
+      0,
+      "2026-12-03"
+    ],
+    "pedroaragonobituarycaminodelsolfuneralhomeoxnardca": [
+      0,
+      "2026-12-03"
+    ],
+    "newarkauthorizessaleofhistoricessexcountyjailsitefor13mhousi": [
+      0,
+      "2026-12-03"
+    ],
+    "nrpgroupsthreebexarcountycommunitiestotal492affordablehomesw": [
+      0,
+      "2026-12-03"
+    ],
+    "sterlingheightsopens34miconparkbettingonworkforcehousingnear": [
+      0,
+      "2026-12-03"
+    ],
+    "manhattanbeachfirechiefstressesimportanceofinspectinghomesaf": [
+      0,
+      "2026-12-03"
+    ],
+    "ocwomensbasketballvscollegeofthecanyonshomegame": [
+      0,
+      "2026-12-03"
     ]
   },
   "calls": {
