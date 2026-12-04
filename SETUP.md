@@ -264,8 +264,11 @@ Finance), it is read too and preferred, since the analyst Q&A is where rates,
 incentives and land come up. The card says which source it used.
 
 Each earnings event is summarized once and kept in `narrative.json` under `calls`;
-a new summary is written only when a new release is filed, so the cost is about
-13 summaries a quarter (well under a dollar a month). Summaries show on the app's
+a new summary is written when a new release is filed. Most builders release after
+the close and hold the call the next morning, so the first summary is often from
+the release alone; for the next 10 days each run looks for a transcript and, when
+one appears, rewrites that summary once from the call. The cost is at most about
+26 summaries a quarter (well under a dollar a month). Summaries show on the app's
 Builders tab, each builder's page and the land banker cards, on the board under
 the filing brief, and they enter the narrative as management commentary.
 

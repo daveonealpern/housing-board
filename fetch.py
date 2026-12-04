@@ -2176,7 +2176,8 @@ def eightk_text(url, limit=2500):
 # (exhibit 99 of the Item 2.02 8-K) is always read; when a free transcript of
 # the call can be found it is read too, since the analyst Q&A is where rates,
 # incentives and land get discussed. One summary per earnings event, kept in
-# narrative.json under "calls" and rewritten only when a new release is filed.
+# narrative.json under "calls" and rewritten when a new release is filed, or once
+# when a transcript turns up for a summary that had only the release to go on.
 CALL_NAMES = {"DHI": "D.R. Horton", "LEN": "Lennar", "PHM": "PulteGroup", "KBH": "KB Home", "TOL": "Toll Brothers",
               "NVR": "NVR", "MTH": "Meritage Homes", "CCS": "Century Communities", "MHO": "M/I Homes",
               "LGIH": "LGI Homes", "MRP": "Millrose Properties", "FOR": "Forestar Group", "FPH": "Five Point Holdings"}
@@ -2243,14 +2244,32 @@ def refresh_calls(state, builders, lb_filings):
     done = 0
     for rec in builders + lb_filings:
         tk, e = rec.get("ticker"), rec.get("earnings_8k")
-        if not e or (calls.get(tk) or {}).get("acc") == e["acc"]:
+        if not e:
             continue
+        prior = calls.get(tk) or {}
+        upgrade = prior.get("acc") == e["acc"]
+        if upgrade:
+            # Same release already summarized. Most builders release after the close and
+            # hold the call the next morning, so the nightly run reads the release before
+            # the call exists. Redo a release-only summary once a transcript turns up,
+            # for as long as find_transcript would still accept one.
+            age = (TODAY - datetime.date.fromisoformat(e["filed"])).days
+            if prior.get("source") != "release" or age > 10:
+                continue
         if done >= CALLS_PER_RUN:
             print("  %s waits for the next run" % tk)
             continue
         name = CALL_NAMES.get(tk, rec.get("name", tk))
-        release = eightk_text(e["url"], limit=45000)
-        tr = find_transcript(name, e["filed"])
+        if upgrade:
+            tr = find_transcript(name, e["filed"])
+            time.sleep(1)
+            if not tr:
+                print("  %-5s no transcript yet; keeping the release summary" % tk)
+                continue
+            release = eightk_text(e["url"], limit=45000)
+        else:
+            release = eightk_text(e["url"], limit=45000)
+            tr = find_transcript(name, e["filed"])
         if not tr and len(release) < 4000:
             print("  %s: only the 8-K cover was found (%d characters); trying again next run" % (tk, len(release)))
             continue
@@ -2280,6 +2299,8 @@ def refresh_calls(state, builders, lb_filings):
                      "points": [{"topic": p.get("topic") if p.get("topic") in CALL_TOPICS else "demand",
                                  "text": clean(p.get("text"))[:300]} for p in got["points"][:7] if isinstance(p, dict) and p.get("text")],
                      "as_of": TODAY.isoformat()}
+        if upgrade:
+            calls[tk]["upgraded"] = True    # new evidence key, so the narrative reads the call too
         done += 1
         print("  %-5s %s, %s (%s)" % (tk, calls[tk]["period"], e["filed"], "call transcript" if tr else "earnings release"))
         time.sleep(1)
@@ -2377,7 +2398,7 @@ def build_evidence(state, series, stocks, commodities, landbanks, builders, lb_f
             " ".join(p["text"] for p in c.get("points", [])) + ((" West: " + c["west"]) if c.get("west") else ""),
             c.get("transcript_url") or c.get("release_url"),
             "earnings call" if c.get("source") == "call" else "earnings release", c.get("filed"),
-            key="call:" + c["acc"])
+            key="call:" + c["acc"] + (":transcript" if c.get("upgraded") else ""))
 
     # news, headlines and builder posts
     labels = {"builders": "public builder news", "west": "California housing news", "ventura": "Ventura County news",
