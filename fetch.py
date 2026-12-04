@@ -840,7 +840,21 @@ NEWS_QUERIES.update({
 NEWS_WINDOW = {"builders": (10, 15), "west": (10, 10), "ventura": (14, 10)}   # days, items kept
 NEWS_DAYS = 45
 COSTS_FEED = "https://eyeonhousing.org/feed/"   # NAHB's economics blog
-COST_WORDS = re.compile(r"material|lumber|tariff|construction cost|building cost|steel|labor|wage|worker|input|framing", re.I)
+COST_WORDS = re.compile(r"material|lumber|tariff|construction cost|building cost|steel|labor|wage|worker|input|framing|"
+                        r"construction job", re.I)
+
+class NothingOnTopic(Exception):
+    """The source answered, but nothing in it passed the topic filter. Not a failure:
+    NAHB can go weeks without a cost post while the feed itself is fine."""
+
+def _cost_items():
+    got = _rss_items(COSTS_FEED)
+    if not got:
+        raise ValueError("feed returned no items")
+    kept = [dict(i, source=i.get("source") or "NAHB Eye on Housing") for i in got if COST_WORDS.search(i["title"])]
+    if not kept:
+        raise NothingOnTopic("%d posts, none on costs" % len(got))
+    return kept
 
 def _rss_items(url, headers=None):
     req = urllib.request.Request(url, headers=headers or YAHOO_HEADERS)
@@ -1020,8 +1034,7 @@ def pull_news(previous, state=None):
             time.sleep(2)
         return items
     jobs = [(k, lambda k=k, q=q: search(k, q)) for k, q in NEWS_QUERIES.items()]
-    jobs.append(("costs", lambda: [dict(i, source=i.get("source") or "NAHB Eye on Housing")
-                                   for i in _rss_items(COSTS_FEED) if COST_WORDS.search(i["title"])]))
+    jobs.append(("costs", _cost_items))
     # Fetch every feed first, then sort all new headlines in one pass, then
     # trim each feed to its length. A feed that fetched nothing keeps its last
     # items; one whose headlines were all screened out is simply short today.
@@ -1033,12 +1046,19 @@ def pull_news(previous, state=None):
             if not got:
                 raise ValueError("no items")
             raw[key] = got
+        except NothingOnTopic as e:
+            # Reachable, just quiet: keep the last items that are still in the window
+            # and record the check, so a quiet stretch never reads as a broken feed.
+            old = prev.get(key) or {}
+            out[key] = dict(old, items=_tidy(old.get("items", []), n, days), checked=TODAY.isoformat())
+            print("  %-10s reachable, nothing new on topic (%s); keeping items from %s" % (key, e, old.get("fetched")))
         except Exception as e:
             old = prev.get(key) or {}
             cache = state.get("news_screen", {})
             old = dict(old, items=[i for i in old.get("items", []) if (cache.get(_news_key(i["title"])) or [1])[0]])
             out[key] = old
-            age = (TODAY - datetime.date.fromisoformat(old["fetched"])).days if old.get("fetched") else 99
+            last = max(old.get("fetched") or "", old.get("checked") or "")
+            age = (TODAY - datetime.date.fromisoformat(last)).days if last else 99
             print("  %-10s failed (%s); keeping items from %s" % (key, e, old.get("fetched")))
             if age > 3:
                 note("News feed '%s' has not refreshed for %d days: %s" % (key, age, e))
