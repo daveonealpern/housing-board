@@ -1067,6 +1067,8 @@ def pull_news(previous, state=None):
     for key, items in raw.items():
         days, n = NEWS_WINDOW.get(key, (None, 8))
         kept = [dict((f, v) for f, v in it.items() if f != "keep") for it in items if it.get("keep", True)]
+        if key == "costs":      # NAHB's feed holds only its last ~18 posts; keep earlier cost posts while in window
+            kept += (prev.get(key) or {}).get("items", [])
         out[key] = {"items": _tidy(kept, n, days), "fetched": TODAY.isoformat()}
         print("  %-10s %d items (%d dropped as off-topic)" % (key, len(out[key]["items"]), len(items) - len(kept)))
     return out
