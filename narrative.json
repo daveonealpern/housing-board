@@ -390,7 +390,33 @@
     "https://www.housingwire.com/articles/homebuilding-data-not-software/",
     "https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/",
     "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
-    "https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/"
+    "https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/",
+    "data:SOFR:2026-12-03",
+    "data:SOFR30DAYAVG:2026-12-04",
+    "data:SOFR90DAYAVG:2026-12-04",
+    "data:BAMLC0A4CBBB:2026-12-03",
+    "data:BAMLH0A0HYM2:2026-12-03",
+    "data:USCONS:2026-11-01",
+    "market:Public builder share prices:2026-12-04",
+    "market:Land banker share prices:2026-12-04",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVVVLVThVZVdPUHR4LUItWDdiZ0JrQXpaUEtXWnVmOW1iMjJXRy1XTDJQRVNqZG1LdG1fNzM4Nm5vTUVsNXQ4OG12S2xDNGVZdTJManRkM296RndHd0VfU2Z6TG5BSXQ0ZjItMjVQS0RXdlNRcHdIbFJ3dEFoNFVKVDYzLURKejRnV1dIVFZ6YVd1VnY2cTVKNnVn?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdvWVN6Um9aeFBpdG9DTzhsY2ZUTHlaQWVZZEdCNnU5RHZhVTRlbnYzTGVFT2FIRklEVUk1Zkk0VDUxbms4bWd0SXJBMWx5V282eGhyRlVseDc3QjV4M2w0Zkw5RTk1N2J0MjhxSXFqdG5XMWUtQ0o3VlpfY1dvM3ZlMVdIa1ZwNXJiOHpqc080RGYwZ0hSVF9JbDVWS1o3MWg0?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlgzODhIZHY5NEFraDRvb3VKSzZpZFhHWDI0ajMxZEg3QnZIcHFVRmhHUk55MUlydVQzRDFrMGZELWdQQjhTT05oYjc0aFlfdGcwQlg4UmwzSGwzMjd4dGxVZlNxUkE1cUd3cURWOVF0Z0xzSEVsbGw1enV1c0FmTFJHd2FvcXEwdUUtM3UxR2tnbUZkWDlidnVB?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOVdfbm50ZWgzeHBLbHJZTUZ5X1F3NHViR3VhOWRtcTdRZUVzVE5CaWlfQVo5SHRCNlNBQlBkZXg2LXEzSnN6eW1ueXdxUUdINldZNFhhN282eU9NcWpFTlpyaERIemVOeDJtYXVIRmNpN1lVU0l1SDZLSGZKUzA1cGkxWnJfQjFQMFQ2d25FQ3NYOWVad2R2TlJLcWxfTFZINDJ5U2M1SllaWDNRQ1U0aDNaYmFZcGtaTzNHcU9XTmFhbzFsTVhtRWpUUDlLVUFxclVCamhXT2VZRml1RndpZEpkNmJERWw4bU1KXw?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEVyOE83TGhtckZoQl85bDEyMFh1eFI1U1FuV1ItU1Y2Q1NOdE1aWGw5ck9TMnI5Y01nbHZsSTJSNVlNeldsc3J1b2JxeTItTHhkY1RicW9oVFlaVlNySDJPZ01wZW0tX3dCbTZXbmpPOFY2RU9LYnRGNU1UeFdBM1lWRlA?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTJIM25FTnpneWhZcm01aUtLYWY5cmJTTkFLZU9qVFdJN0F3T2NfN3BES0VRLUlaeDNOdkJUbnBjbmh3QVZSVDgwZWwzZkFJbTZQYkhxM0JNWVZVaENGUlJoMjI1UXVXa2pLVGViY19DOUtobXRMb1hmR3B5cWJGbnZ5Nkljc1VZNXMxdjNxaThCNzJKOG1Vejl3bHQ3VHZkYmxV?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3ZnUHVqbWc3cjJTckVhUXRCTkN1ek9YT2xDOVRWeFpmYmNqb0V6WERkdkU3djdzQzdpS3oyZFlwRzZQbTNDaUxvMHdvSnhSOVE4dzd4ZmhzenpSQ0FpWkZ1NkVSV25ONWlRQWhSQVktZzNlVEd3ZUFaZjdpQjNROQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelpack5VYVAxNUk5VVp2UVZDVE9ydENzdm1tTGhfbzVtQlJKbjlha2Z1X0h5RnR4cVZoRVlOSWpjX1ZqLTJCb3hHTmFvcjY3LU9TV2pDQVg5RE9CWUpENlAzbjJwUXZsM3hKbVd0V2RQbU5Mczc3OWdCOWpubzREc2R5dm01YnhQSTJDVG1wNVQ4WGlpUGFHMzNqLWNDem44U1ZNNEZn?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZXhPSGUyT1RwbkhPYzBncjNQT3NZSTg5ZWxSNEdhQlFMaV9tNENuZWlXUGF0clhLT2xaYmlVaGhidXRuekRlUHgyNm0teGkzczZTbXFfclZTcDlFR2F5Q01RZ3BqckxHRDlYYXdVWWhtV0xiYUlYNmo3ZG81NTdyWmJyUVhFM2hodUZqMV8tb29EVU4taE1QQzZuVVVCZmdCRk8wanhpZ1BtTUcxUHpiQlNkYTJVRDdaQmNMVE9QLU9FNHlPTU5YQlNtVDA1S3NfR210ZGdqUHNielNDX2x6M0p3QmZIeEZyZ3BkZWl4VE9YSlk?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTQ3OUR1MWlOSWtjZEJyZF8wVER3d3E2OU1zcHFmbTd4WDlrM3JYc3dYZG1UM0hvbURpQ3lLZFNkc21GeHZGeFpNekVxS1pVdFRBYXZCMEVvWkk5R09Pa1RJeEo0NTRqaE5zT1kzYk5jR0xTQ3k2aGZfVkZGclY4N3A2UWREb3JVYjBULWVDU0FXUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnp3TVNfMkhZbHQtZWFOR29QakE5Vk9Ec0x6RkFhT1p6aE9CSEZ1R1dINTVkYUpFczNqZkhpNmRYWWswTUZTcXJtTGRJMVExNUpiektYWlVNNGRudkg5V0NsX1pXc2w4bmZiZk5uSHpIU1NLcGpncnBWakZEY25kQkx2MktRVmU1Ri1vck9iRGFLRGEwTjZjOHBtVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbW5NNFRNMGRHQjI4SnhvV3F4Y3hzampoZTJYMS11Zzl5bVVwckRhZEJaU2k2U2dDVHN5cjNWaDVwSURsaUpTaWo1S2JPQmlNNjlzNHgxVVpWUjNVOUN0VFRYRnRVcUx1bXFjN2gwdHRteXJURExDWVpMZ1dqeUpZb0Y5WQ?oc=5",
+    "https://eyeonhousing.org/2026/12/construction-job-openings-higher-than-a-year-ago/",
+    "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
+    "https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/",
+    "https://www.housingwire.com/articles/2026-mega-brokerages-ma/",
+    "https://www.housingwire.com/articles/mortgage-hiring-moves-loandepot-rate/",
+    "https://www.housingwire.com/articles/mortgage-trust-gap-ai/"
   ],
   "brief_as_of": "2026-11-20",
   "marks": {
@@ -443,16 +469,16 @@
       5.42
     ],
     "SOFR": [
-      "2026-12-02",
-      3.99
+      "2026-12-03",
+      3.93
     ],
     "SOFR30DAYAVG": [
-      "2026-12-03",
-      3.9367
+      "2026-12-04",
+      3.93536
     ],
     "SOFR90DAYAVG": [
-      "2026-12-03",
-      3.886
+      "2026-12-04",
+      3.88915
     ],
     "DPRIME": [
       "2026-11-23",
@@ -467,11 +493,11 @@
       6.5
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-02",
-      118.0
+      "2026-12-03",
+      117.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-02",
+      "2026-12-03",
       348.0
     ],
     "HSN1F": [
@@ -507,8 +533,8 @@
       259000.0
     ],
     "USCONS": [
-      "2026-10-01",
-      8367000.0
+      "2026-11-01",
+      8372000.0
     ],
     "PRRESCONS": [
       "2026-10-01",
@@ -572,99 +598,85 @@
     ]
   },
   "px": {
-    "DHI": 147.1,
-    "LEN": 78.92,
-    "PHM": 126.98,
-    "NVR": 5646.67,
-    "TOL": 143.96,
-    "KBH": 47.08,
-    "MTH": 62.89,
-    "CCS": 50.72,
-    "LGIH": 41.83,
-    "MHO": 129.19,
-    "MRP": 25.11,
-    "FOR": 22.02,
-    "FPH": 4.62,
-    "LBR=F": 533.5,
-    "HRC=F": 1463.0,
-    "HG=F": 5.5785,
-    "ALI=F": 2862.0,
-    "CL=F": 83.56,
-    "HO=F": 3.552,
-    "NG=F": 3.705
+    "DHI": 150.66,
+    "LEN": 80.655,
+    "PHM": 129.47,
+    "NVR": 5690.44,
+    "TOL": 145.37,
+    "KBH": 47.49,
+    "MTH": 63.63,
+    "CCS": 50.82,
+    "LGIH": 41.65,
+    "MHO": 131.13,
+    "MRP": 25.575,
+    "FOR": 22.11,
+    "FPH": 4.605,
+    "LBR=F": 534.5,
+    "HRC=F": 1459.0,
+    "HG=F": 5.6465,
+    "ALI=F": 2878.25,
+    "CL=F": 82.19,
+    "HO=F": 3.4553,
+    "NG=F": 3.589
   },
-  "next_id": 381,
-  "since": "2026-12-01",
+  "next_id": 407,
+  "since": "2026-12-04",
   "as_of": "2026-12-04",
-  "headline": "The 10-year yield hit 5.07% on Dec 2, but a narrower spread held the 30-year mortgage at 7.21% on Dec 3.",
+  "headline": "Residential construction lost 3,700 jobs in November, HousingWire reported Dec 4, as Oxnard listings rose and Toll Brothers' annual report neared.",
   "sections": {
     "national": [
       "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3, and it narrowed 2026 closings guidance to 4,600 to 4,800 homes on slower sales as affordability weighed [155][8]. On Dec 3, LGI reported 243 November closings and 152 active communities [354][357].",
       "Century's management said on Oct 28 that it cut 2026 deliveries to 9,350 to 9,650 homes and starts 8%, confirming the Nov 23 headline [73][159][67]. On Sep 16, Lennar cut full-year deliveries to 80,000 to 81,000 from 82,000 to 83,000 and guided fourth-quarter orders of 19,500 to 20,500 against deliveries of 22,000 to 23,000 [166]. Cancellations rose at the entry level: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. Horton cut starts 10% and guides 79,000 to 84,000 closings for fiscal 2027 against 84,202, with elevated incentives, its management said Oct 29 [67][177].",
-      "On Nov 25, ResiClub reported that Horton's CEO is not betting on lower mortgage rates in 2027 [213]. The 10-year rose to 5.07% on Dec 2 from 4.93% on Nov 30, and the 2-year to 4.86% from 4.74% [335][334][283][282]. The 30-year fixed rate held at 7.21% on Dec 3 because the spread over the 10-year narrowed to 214 basis points [332][344]. At that spread, sub-7% needs a 10-year near 4.86% or lower. Credit is calm: the BBB spread eased to 118 and high yield to 348 basis points [341][342]. October new home sales rose to a 701,000 annual rate, while supply of 8.0 months is still above six [243][244][264].",
-      "Margins are still compressed year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% and Meritage 17.4% against 19.1%, whose lot costs weigh through at least 2027 [179]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545, and its average lot price fell to $108,300 from $115,700 [178]. Steel futures were up 55.6% year to date on Dec 4 and diesel 67.9%, down from 77.3% on Dec 1 [347][297]. Builders still buy selectively: Horton bought 52 lots in Livingston Parish on Dec 2, and Lennar confirmed Dec 4 it is buying Boynton Beach Mall [359][349]. Toll Brothers reports its year to Oct 31 in December."
+      "On Nov 25, ResiClub reported that Horton's CEO is not betting on lower mortgage rates in 2027 [213]. The 10-year rose to 5.07% on Dec 2 from 4.93% on Nov 30, and the 2-year to 4.86% from 4.74% [335][334][283][282]. The 30-year fixed rate held at 7.21% on Dec 3 because the spread over the 10-year narrowed to 214 basis points [332][344]. At that spread, sub-7% needs a 10-year near 4.86% or lower. Credit is calm: the BBB spread eased to 117 and high yield held at 348 basis points on Dec 3 [384][385]. October new home sales rose to a 701,000 annual rate, while supply of 8.0 months is still above six [243][244][264]. Residential construction lost 3,700 jobs in November [402].",
+      "Margins are still compressed year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% and Meritage 17.4% against 19.1%, whose lot costs weigh through at least 2027 [179]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545, and its average lot price fell to $108,300 from $115,700 [178]. Steel futures were up 55.6% year to date on Dec 4 and diesel 67.9%, down from 77.3% on Dec 1 [347][297]. Builders still buy selectively: Horton bought 52 lots in Livingston Parish on Dec 2, and Lennar confirmed Dec 4 it is buying Boynton Beach Mall [359][349]. Toll Brothers reports its year to Oct 31 in December [389]."
     ],
     "west": [
-      "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. Lennar's West segment gross margin was 12.1% against 16.3%, the lowest of its four segments. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77], and The Cool Down California sales at a nearly 3-year low, median $886,760 [129]. Its Dec 2 headline says California sales remain below Great Recession lows [367].",
-      "KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments, some in the Bay Area [159]. San Francisco is the outlier: HousingWire reported Nov 27 that the median single-family price rose 29% to $2.39 million in October and 86% sold above asking [280]. Yahoo reported Nov 24 that developers eye Southern California golf courses for housing and neighbors are angry [222].",
-      "Land sellers are holding out. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market, and revised full-year net income guidance to about $20 million [163]. Coverage on Dec 1 again flagged land sale timing and Valencia entitlements, with no new figures [371]. Millrose's management said Oct 27 it had no option terminations [160]. CBIA backed Prop. 45 to shorten CEQA review in posts through Nov 1 [173][175]. Hoodline reported Dec 4 that San Jose approved a 772-home project, El Paseo de Saratoga [360]. CBIA posted Dec 2 that FHFA raised the 2027 conforming loan limit to $855,400, up $22,650 [374]."
+      "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. Lennar's West segment gross margin was 12.1% against 16.3%, the lowest of its four segments. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77], and The Cool Down California sales at a nearly 3-year low, median $886,760 [129]. Its Dec 2 headline says California sales remain below Great Recession lows [367]. On Dec 4 it reported rents rose in 79% of Southern California [393].",
+      "KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159]. San Francisco is the outlier: HousingWire reported Nov 27 that the median single-family price rose 29% to $2.39 million in October and 86% sold above asking [280]. Yahoo reported Nov 24 that developers eye Southern California golf courses for housing and neighbors are angry [222]. KB opened Draper Ranch in Olivehurst on Dec 4, from the high $300,000s [395].",
+      "Land sellers are holding out. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market, and revised full-year net income guidance to about $20 million [163]. Coverage on Dec 1 again flagged land sale timing and Valencia entitlements, with no new figures [371]. Millrose's management said Oct 27 it had no option terminations [160]. CBIA backed Prop. 45 to shorten CEQA review in posts through Nov 1 [173][175]. Hoodline reported Dec 4 that San Jose approved a 772-home project, and Wisevoter that Diamond Bar approved 49 homes [360][394]. CBIA posted Dec 2 that FHFA raised the 2027 conforming loan limit to $855,400, up $22,650 [374]."
     ],
     "ventura": [
       "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
-      "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%, with a 52-day median time on market and sales at 98.2% of list. The Ventura County Star also reported on Nov 18 that county home prices dipped to a two-year low in October [168]. The headline gives no figure, so it cannot be reconciled with Redfin's 0.5% gain. The county's drop in sales fits the regional slump [77]. Next door, the Los Angeles Case-Shiller index was up 1.0% in September, slowing from 1.4% [209].",
+      "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%, with a 52-day median time on market and sales at 98.2% of list. The Ventura County Star also reported on Nov 18 that county home prices dipped to a two-year low in October [168]. The headline gives no figure, so it cannot be reconciled with Redfin's 0.5% gain. The county's drop in sales fits the regional slump [77]. Next door, the Los Angeles Case-Shiller index was up 1.0% in September, slowing from 1.4% [209]. Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall, with no figures in the headline [398].",
       "AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. Ventura Planning supported employee housing code and zoning changes on Nov 23 [85][87]. In Thousand Oaks, a school district was reported Nov 19 weighing 130 apartments on the Janss site [151], and on Dec 3 the City Council was reported to have a new housing plan for a motel site, with no details given [369]. Waterford and Cypress Equity began a 234-unit affordable community on Lockwood Street in Oxnard [314][317][318][321]. It adds units but not market-rate lots for builders."
     ]
   },
   "changes": [
     {
-      "text": "The 10-year Treasury rose to 5.07% on Dec 2 from 4.93% on Nov 30, and the 2-year to 4.86%.",
+      "text": "HousingWire reported Dec 4 that residential construction lost 3,700 jobs in November, a sign builders are trimming activity.",
       "refs": [
-        335,
-        334
+        402
       ]
     },
     {
-      "text": "The 30-year mortgage held at 7.21% on Dec 3 because the spread over the 10-year narrowed to 214 basis points.",
+      "text": "Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall, which points to softer Ventura County resale pricing.",
       "refs": [
-        332,
-        344
+        398
       ]
     },
     {
-      "text": "LGI reported 243 November closings and 152 active communities on Dec 3.",
+      "text": "BBB credit spread eased to 117 basis points and high yield held at 348 on Dec 3, so credit stays calm.",
       "refs": [
-        354,
-        357
+        384,
+        385
       ]
     },
     {
-      "text": "Horton bought 52 lots in Livingston Parish on Dec 2, and Lennar confirmed Dec 4 it is buying Boynton Beach Mall.",
+      "text": "KB opened Draper Ranch in Olivehurst on Dec 4 from the high $300,000s, and Diamond Bar approved a 49-home project.",
       "refs": [
-        359,
-        349
+        395,
+        394
       ]
     },
     {
-      "text": "CBIA posted Dec 2 that FHFA raised the 2027 conforming loan limit to $855,400, and San Jose approved a 772-home project.",
+      "text": "The Orange County Register reported Dec 4 that rents rose in 79% of Southern California, and Toll Brothers' annual report previews ran.",
       "refs": [
-        374,
-        360
+        393,
+        389
       ]
     }
   ],
-  "revisions": [
-    {
-      "claim_id": "c26",
-      "earlier": "On Nov 30, we said mortgage rates stay above 7% while the spread over the 10-year is 236 basis points (Nov 25).",
-      "now": "The spread is 214 basis points on Dec 3, FRED's series shows 227 for Nov 25, and the 30-year is still 7.21%.",
-      "why": "The 236 figure subtracted the 4.85% 10-year from the 7.21% mortgage rate. The spread has since narrowed, but the 10-year rose to 5.07% and offset it, so the rate did not fall.",
-      "refs": [
-        344,
-        335,
-        332
-      ]
-    }
-  ],
+  "revisions": [],
   "claims": [
     {
       "id": "c1",
@@ -736,7 +748,7 @@
       "status": "contradicted",
       "made": "2026-11-23",
       "updated": "2026-11-24",
-      "note": "Spread is 214 basis points, and sub-7% now needs a 10-year near 4.86%."
+      "note": "The 10-year rose to 5.07% on Dec 2."
     },
     {
       "id": "c9",
@@ -814,10 +826,10 @@
       "id": "c17",
       "section": "ventura",
       "text": "The Thousand Oaks school district Janss site proposal (130 apartments, Nov 19) is worth watching as a sign of public land being used for housing.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-11-24",
-      "updated": "2026-11-24",
-      "note": ""
+      "updated": "2026-12-04",
+      "note": "No new information since Nov 19; superseded by the Dec 3 motel site item (c33)."
     },
     {
       "id": "c18",
@@ -931,10 +943,10 @@
       "id": "c30",
       "section": "national",
       "text": "With the 10-year at 4.93% on Nov 30 and near 5.05% per HousingWire on Dec 1, mortgage rates likely stay at or above 7.2% into year end, so builders keep incentives high and land bids stay cautious.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-01",
-      "updated": "2026-12-01",
-      "note": "The 10-year reached 5.07% on Dec 2 and the 30-year was 7.21% on Dec 3."
+      "updated": "2026-12-04",
+      "note": "Superseded by c32, which uses the Dec 3 spread and the 5.07% 10-year."
     },
     {
       "id": "c31",
@@ -958,6 +970,24 @@
       "id": "c33",
       "section": "ventura",
       "text": "The Thousand Oaks City Council's new housing plan for a motel site (Dec 3) is worth tracking for unit count, timing and whether it adds market-rate supply.",
+      "status": "open",
+      "made": "2026-12-04",
+      "updated": "2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "c34",
+      "section": "national",
+      "text": "Residential construction job losses (3,700 in November, reported Dec 4) fit builders trimming starts, so expect softer lot takedowns into early 2027.",
+      "status": "open",
+      "made": "2026-12-04",
+      "updated": "2026-12-04",
+      "note": ""
+    },
+    {
+      "id": "c35",
+      "section": "ventura",
+      "text": "Oxnard's rising inventory and falling list prices (Realtor.com, Dec 4) point to further resale softness in the county; look for figures in November data.",
       "status": "open",
       "made": "2026-12-04",
       "updated": "2026-12-04",
@@ -1077,6 +1107,20 @@
         "Construction job openings fell to 259,000 in October from 298,000, and a Dec 1 headline said data center construction is draining homebuilders' skilled workers."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "The 10-year yield hit 5.07% on Dec 2, but a narrower spread held the 30-year mortgage at 7.21% on Dec 3.",
+      "changes": [
+        "The 10-year Treasury rose to 5.07% on Dec 2 from 4.93% on Nov 30, and the 2-year to 4.86%.",
+        "The 30-year mortgage held at 7.21% on Dec 3 because the spread over the 10-year narrowed to 214 basis points.",
+        "LGI reported 243 November closings and 152 active communities on Dec 3.",
+        "Horton bought 52 lots in Livingston Parish on Dec 2, and Lennar confirmed Dec 4 it is buying Boynton Beach Mall.",
+        "CBIA posted Dec 2 that FHFA raised the 2027 conforming loan limit to $855,400, and San Jose approved a 772-home project."
+      ],
+      "revisions": [
+        "The spread is 214 basis points on Dec 3, FRED's series shows 227 for Nov 25, and the 30-year is still 7.21%."
+      ]
     }
   ],
   "sources": {
@@ -1353,20 +1397,6 @@
       "date": "2026-12-02",
       "kind": "data"
     },
-    "341": {
-      "title": "BBB corporate spread: 118.0 for 2026-12-02",
-      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-      "source": "FRED",
-      "date": "2026-12-02",
-      "kind": "data"
-    },
-    "342": {
-      "title": "High yield spread: 348.0 for 2026-12-02",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "source": "FRED",
-      "date": "2026-12-02",
-      "kind": "data"
-    },
     "344": {
       "title": "Mortgage spread over 10Y: 214.0 for 2026-12-03",
       "url": "https://fred.stlouisfed.org/series/SPREAD",
@@ -1443,9 +1473,65 @@
       "source": "@CaliforniaBIA",
       "date": "2026-12-02",
       "kind": "x"
+    },
+    "384": {
+      "title": "BBB corporate spread: 117.0 for 2026-12-03",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+      "source": "FRED",
+      "date": "2026-12-03",
+      "kind": "data"
+    },
+    "385": {
+      "title": "High yield spread: 348.0 for 2026-12-03",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source": "FRED",
+      "date": "2026-12-03",
+      "kind": "data"
+    },
+    "389": {
+      "title": "Toll Brothers to Report Q4 Earnings: What to Expect This Season?",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVVVLVThVZVdPUHR4LUItWDdiZ0JrQXpaUEtXWnVmOW1iMjJXRy1XTDJQRVNqZG1LdG1fNzM4Nm5vTUVsNXQ4OG12S2xDNGVZdTJManRkM296RndHd0VfU2Z6TG5BSXQ0ZjItMjVQS0RXdlNRcHdIbFJ3dEFoNFVKVDYzLURKejRnV1dIVFZ6YVd1VnY2cTVKNnVn?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-04",
+      "kind": "news"
+    },
+    "393": {
+      "title": "Rents rise in 79% of Southern California",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEVyOE83TGhtckZoQl85bDEyMFh1eFI1U1FuV1ItU1Y2Q1NOdE1aWGw5ck9TMnI5Y01nbHZsSTJSNVlNeldsc3J1b2JxeTItTHhkY1RicW9oVFlaVlNySDJPZ01wZW0tX3dCbTZXbmpPOFY2RU9LYnRGNU1UeFdBM1lWRlA?oc=5",
+      "source": "Orange County Register",
+      "date": "2026-12-04",
+      "kind": "news"
+    },
+    "394": {
+      "title": "Diamond Bar Approves 49-Home Housing Project",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTJIM25FTnpneWhZcm01aUtLYWY5cmJTTkFLZU9qVFdJN0F3T2NfN3BES0VRLUlaeDNOdkJUbnBjbmh3QVZSVDgwZWwzZkFJbTZQYkhxM0JNWVZVaENGUlJoMjI1UXVXa2pLVGViY19DOUtobXRMb1hmR3B5cWJGbnZ5Nkljc1VZNXMxdjNxaThCNzJKOG1Vejl3bHQ3VHZkYmxV?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-04",
+      "kind": "news"
+    },
+    "395": {
+      "title": "KB HOME OPENS DRAPER RANCH: NEW SINGLE-STORY HOMES FROM THE HIGH $300,000s IN OLIVEHURST, CALIFORNIA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3ZnUHVqbWc3cjJTckVhUXRCTkN1ek9YT2xDOVRWeFpmYmNqb0V6WERkdkU3djdzQzdpS3oyZFlwRzZQbTNDaUxvMHdvSnhSOVE4dzd4ZmhzenpSQ0FpWkZ1NkVSV25ONWlRQWhSQVktZzNlVEd3ZUFaZjdpQjNROQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "date": "2026-12-04",
+      "kind": "news"
+    },
+    "398": {
+      "title": "Oxnard Sees More Homes Available as List Prices Fall",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTQ3OUR1MWlOSWtjZEJyZF8wVER3d3E2OU1zcHFmbTd4WDlrM3JYc3dYZG1UM0hvbURpQ3lLZFNkc21GeHZGeFpNekVxS1pVdFRBYXZCMEVvWkk5R09Pa1RJeEo0NTRqaE5zT1kzYk5jR0xTQ3k2aGZfVkZGclY4N3A2UWREb3JVYjBULWVDU0FXUQ?oc=5",
+      "source": "Realtor.com",
+      "date": "2026-12-04",
+      "kind": "news"
+    },
+    "402": {
+      "title": "November payrolls dipped, what it means for the Fed next week",
+      "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
+      "source": "HousingWire",
+      "date": "2026-12-04",
+      "kind": "news"
     }
   },
-  "evidence_count": 49,
+  "evidence_count": 26,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -1575,9 +1661,9 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2128512079451529659",
+    "LEN": "2128866921617494122",
     "PHM": "2083285617983545601",
-    "TOL": "2128658105085149419",
+    "TOL": "2128878268195721303",
     "KBH": "2128474332691099898",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -1599,17 +1685,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-11-24",
-    "brookfield": "2026-11-24",
-    "olson": "2026-11-24",
-    "risewell": "2026-11-24",
-    "rmv": "2026-11-24",
-    "MRP": "2026-11-24",
-    "FOR": "2026-11-24",
-    "FPH": "2026-11-24",
-    "varde": "2026-11-24",
-    "kennedy": "2026-11-24",
-    "walton": "2026-11-24"
+    "taylor": "2026-12-04",
+    "brookfield": "2026-12-04",
+    "olson": "2026-12-04",
+    "risewell": "2026-12-04",
+    "rmv": "2026-12-04",
+    "MRP": "2026-12-04",
+    "FOR": "2026-12-04",
+    "FPH": "2026-12-04",
+    "varde": "2026-12-04",
+    "kennedy": "2026-12-04",
+    "walton": "2026-12-04"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -3797,6 +3883,94 @@
       "2026-12-04"
     ],
     "simivalleyfamilyforcedtoleavehomeaftersevereflooding": [
+      0,
+      "2026-12-04"
+    ],
+    "mrpupcomingdeadlinelevikorsinskyalertsmillrosepropertiesincs": [
+      0,
+      "2026-12-04"
+    ],
+    "nevadasellsgrantsawyersitefor106million": [
+      1,
+      "2026-12-04"
+    ],
+    "whyhomebuildersandlotsellersnolongerpriceriskthesameway": [
+      1,
+      "2026-12-04"
+    ],
+    "robbinsllpurgeslenshareholderswholostmoneyinvestinginlennarc": [
+      0,
+      "2026-12-04"
+    ],
+    "howtoearn500amonthfromtollbrothersstockaheadofq4earnings": [
+      0,
+      "2026-12-04"
+    ],
+    "tollbrotherstoreportq4earningswhattoexpectthisseason": [
+      1,
+      "2026-12-04"
+    ],
+    "readyforsaledrhortonunveilsnewtownhomecommunityinrincon": [
+      1,
+      "2026-12-04"
+    ],
+    "tollbrothersgearsupforq4printherearetherecentforecastchanges": [
+      0,
+      "2026-12-04"
+    ],
+    "tollbrothersq4fy26resultsanalyststarget487epsrevenue352b": [
+      0,
+      "2026-12-04"
+    ],
+    "onecompanyhasearnednewsweeksresponsibilitydistinctionsevenye": [
+      0,
+      "2026-12-04"
+    ],
+    "tollbrotherstolunveilsluxurycommunitiesinscottsdalechapelhil": [
+      1,
+      "2026-12-04"
+    ],
+    "rentsrisein79ofsoutherncalifornia": [
+      1,
+      "2026-12-04"
+    ],
+    "newfederalrulewouldforcecaliforniamixedimmigrationstatusfami": [
+      0,
+      "2026-12-04"
+    ],
+    "diamondbarapproves49homehousingproject": [
+      1,
+      "2026-12-04"
+    ],
+    "kbhomeopensdraperranchnewsinglestoryhomesfromthehigh300000si": [
+      1,
+      "2026-12-04"
+    ],
+    "ninehomesinthebangorareacouldbeaprovinggroundforthe3dprinted": [
+      0,
+      "2026-12-04"
+    ],
+    "merchantscapitalsecures238mconstructionfinancingforaffordabl": [
+      0,
+      "2026-12-04"
+    ],
+    "uscongresspasseslandmarkpermittingreformbillhomebuildersappl": [
+      1,
+      "2026-12-04"
+    ],
+    "westwaygardenselyria47mbondforaffordablehousing": [
+      0,
+      "2026-12-04"
+    ],
+    "simivalleyfamilysplitstimebetweenhotelandhospitalafterrainfl": [
+      0,
+      "2026-12-04"
+    ],
+    "oxnardseesmorehomesavailableaslistpricesfall": [
+      1,
+      "2026-12-04"
+    ],
+    "cartercountyhousingneedspublicmeetingsetfordec7": [
       0,
       "2026-12-04"
     ]
