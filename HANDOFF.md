@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 4, 2026. Start any new chat about the board by reading this
+State as of December 4, 2026 (updated midday). Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -76,16 +76,37 @@ every chat session lives in its commit history.
   `indent=2` so diffs stay readable.
 - Commit messages end with the session's attribution lines.
 
+## Changes on Dec 4 (midday session)
+
+- **Costs feed false alarm fixed.** The board showed "News feed 'costs' has not refreshed
+  for 4 days" because NAHB had posted nothing cost-themed since Nov 13; the feed was fine.
+  A reachable feed with nothing on topic no longer counts toward the stale-feed alarm (a
+  real outage still alarms after 3 days). The costs list now keeps earlier cost posts
+  while they are within 60 days, and "construction job" counts as a cost word.
+- **Earnings summaries upgrade to the call.** Most builders release after the close and
+  hold the call the next morning, so the nightly run summarizes the release before the
+  call exists. For 10 days after a release, each run now looks for a transcript and
+  rewrites a release-only summary once from the call; the rewrite reaches the narrative
+  as new evidence. First live case is Toll (see below).
+- `__pycache__` is no longer tracked (`.gitignore` added).
+- Verified with a manual run at 16:15 UTC: success, 0 errors.
+
 ## Open items
 
-- **Stale branches to delete** from GitHub's Branches page (none are needed):
-  `probe`, `light-mode-2026-11-20`, `intel-app-icon-2026-11-25` (already merged).
+- **Stale branches to delete** (none are needed): `light-mode-2026-11-20` and
+  `intel-app-icon-2026-11-25` are fully merged; `probe` holds 4 unmerged commits of a
+  throwaway source probe from Nov 19. Waiting on David's go-ahead.
 - **X accounts not confirmed** (the collector retries monthly and on manual runs):
   Taylor Morrison, Brookfield Residential, Olson, Risewell, Rancho Mission Viejo,
   Millrose, Forestar, Five Point, Varde, Kennedy Lewis, Walton. D.R. Horton, Century
   and NVR have no official accounts.
-- **December earnings:** Toll, Lennar and KB Home report in December (none had filed as of
-  Dec 4); their summaries
-  and briefs refresh on their own. Worth a glance the morning after each.
+- **December earnings:** Toll reports after the close Monday Dec 7 (call Dec 8, 8:30 a.m.
+  ET), so the Dec 8 board should carry a release-based summary that upgrades to the call
+  within a day or two. Lennar and KB Home had not announced dates as of Dec 4 (last year:
+  Dec 16 and Dec 18). Worth a glance the morning after each.
 - **Transcript search** through Bing occasionally returns malformed RSS; the summary
-  then falls back to the earnings release. No action needed unless it becomes common.
+  then falls back to the earnings release (and now retries for 10 days). No action
+  needed unless it becomes common.
+- **Next build David has asked for:** a homebuilder and land bank grade/index that charts
+  past guidance and projections against actual results and compares builders to each
+  other and to the market. Outline first.
