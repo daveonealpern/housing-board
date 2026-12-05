@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 4, 2026 (updated midday). Start any new chat about the board by reading this
+State as of December 4, 2026 (updated evening). Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -75,6 +75,8 @@ every chat session lives in its commit history.
 - `narrative.json` is state, not output. Edit it only to correct a bad entry, and keep
   `indent=2` so diffs stay readable.
 - Commit messages end with the session's attribution lines.
+- Routine fixes go straight to `main`. A branch a Claude session creates cannot be
+  deleted from the session, so make one only when a pull request is really needed.
 
 ## Changes on Dec 4 (midday session)
 
@@ -90,12 +92,17 @@ every chat session lives in its commit history.
   as new evidence. First live case is Toll (see below).
 - `__pycache__` is no longer tracked (`.gitignore` added).
 - Verified with a manual run at 16:15 UTC: success, 0 errors.
+- Evening cleanup: deleted the 4 runs of the temporary "Source probe" workflow, so it no
+  longer shows on the Actions tab. Everything tracked on `main` is in use.
 
 ## Open items
 
-- **Stale branches to delete** (none are needed): `light-mode-2026-11-20` and
-  `intel-app-icon-2026-11-25` are fully merged; `probe` holds 4 unmerged commits of a
-  throwaway source probe from Nov 19. Waiting on David's go-ahead.
+- **Stale branches for David to delete** on the Branches page
+  (github.com/daveonealpern/housing-board/branches, trash icon on each). Claude sessions
+  can push to `main` but the GitHub proxy refuses branch deletion, by API or git. All
+  three are unneeded; last commits, should one ever be wanted back:
+  `probe` c087cd2 (4 unmerged commits of a throwaway source probe, Nov 19),
+  `light-mode-2026-11-20` 7668968 and `intel-app-icon-2026-11-25` 0306fb4 (both merged).
 - **X accounts not confirmed** (the collector retries monthly and on manual runs):
   Taylor Morrison, Brookfield Residential, Olson, Risewell, Rancho Mission Viejo,
   Millrose, Forestar, Five Point, Varde, Kennedy Lewis, Walton. D.R. Horton, Century
