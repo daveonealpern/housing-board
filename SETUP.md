@@ -298,8 +298,9 @@ Scores how reliably each public builder does what it tells investors. The ledger
 result, both sources and a `verified` flag). Each nightly run reads it, scores every
 builder and writes the result to `data.json` under `track_record`; the method is written
 out above `pull_track_record()` in `fetch.py`. No paid API is involved: it is arithmetic on
-the ledger, so it costs nothing to run. Nothing on the board shows it until the section is
-built (layout chosen Dec 6: builder cards, with a comparison row above them).
+the ledger, so it costs nothing to run. The section renders that block on the board (after
+the Builder brief) and in the app (Builders tab) through the shared component in
+`summary.js` (`gtrHtml` builds it, `gtrMount` wires charts and the tap tooltip).
 
 To add a quarter when a builder reports: set `actual` (and `act_src`, `act_type`,
 `act_verified`) on that quarter's two rows (volume and margin), add the next quarter's two

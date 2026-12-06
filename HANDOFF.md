@@ -33,11 +33,11 @@ every chat session lives in its commit history.
 | `fetch.py` | The collector: FRED, SEC EDGAR, Redfin, futures, news, X, Claude calls |
 | `index.html` | The board |
 | `app/index.html`, `app/sw.js`, `app/manifest.webmanifest` | The phone app and its service worker |
-| `summary.js` | Helpers shared by the board and the app (narrative, news rows, X posts, earnings calls, billing banners, live quotes) |
+| `summary.js` | Helpers shared by the board and the app (narrative, news rows, X posts, earnings calls, billing banners, live quotes) and the Guidance Track Record component (`gtrHtml`, `gtrMount`) |
 | `worker/` | The live quotes Worker |
 | `SETUP.md` | Setup steps and a section per feature |
 | `guidance.json` | Guidance Track Record ledger: every builder promise, result and source; scored nightly into `data.json` (`track_record`) |
-| `tools/track-record/` | Staging code for the Guidance Track Record: scoring method and layout preview generator |
+| `tools/track-record/` | Reference scoring and the layout preview generator used to design the Guidance Track Record (the shipped component is in `summary.js`) |
 
 ## Features, in brief
 
@@ -60,6 +60,10 @@ every chat session lives in its commit history.
   account is low, out, over a limit or rejected, with a link to buy more.
 - **Phone app:** collapsible sections remembered per phone, Collapse all, Show N more,
   updates load on the next launch.
+- **Guidance Track Record:** how reliably each builder does what it tells investors,
+  0 to 100, from the hand-checked ledger `guidance.json` (Toll, KB Home, D.R. Horton so
+  far). Builder tiles, builder cards, then the analyst layer. On the board after the
+  Builder brief; in the app's Builders tab after "What management is saying".
 
 ## Costs (as of Dec 4)
 
@@ -79,6 +83,18 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 6
+
+- **Guidance Track Record shipped** (commit fbf2937) on the board and in the app (service
+  worker v12). One shared component in `summary.js`: its own styles keyed to each page's
+  colors (light mode on the board only, the app stays dark), a tooltip that opens on tap as
+  well as hover, charts drawn at real size, safe on the app's per-minute refresh. Scores
+  come from `pull_track_record()` in `fetch.py`, written nightly to `data.json`
+  (`track_record`). Verified on the live board and app after a manual run (0 errors).
+- **Board layout bug fixed (predated this):** the builder benchmark tiles' "units (about X a
+  year ago)" note ran past the card on one line, so the whole board scrolled sideways on
+  phones (142px) and desktop (75px). The change and units notes now stack under the value.
 
 ## Changes on Dec 4 (midday session)
 
@@ -111,12 +127,9 @@ every chat session lives in its commit history.
 - **Transcript search** through Bing occasionally returns malformed RSS; the summary
   then falls back to the earnings release (and now retries for 10 days). No action
   needed unless it becomes common.
-- **Guidance Track Record (next build, approved Dec 6):** the builder and land bank index
-  formerly called Say/Do. Name, label and headline approved; stays public on GitHub (a
-  privacy guard comes later only if it is sold). Layout chosen: builder cards, with a
-  comparison row above them and the analyst detail below. Waiting on David's pick between
-  two comparison rows (builder tiles, or index line plus benchmark tiles; Claude recommends
-  the second). Since Dec 6 every nightly run scores `guidance.json` into `data.json` under
-  `track_record`; the pages do not show it yet. Full state in the project doc
-  `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`. When Toll reports (Dec 7), add its
-  FY26 Q4 result to `guidance.json` (steps in SETUP.md).
+- **Guidance Track Record next steps:** add Toll's FY26 Q4 to `guidance.json` after it
+  reports Dec 7 (steps in SETUP.md), then KB's when it reports; verify D.R. Horton's FY24 Q4
+  guide against a verbatim transcript; later, automatic guidance extraction (confirm the
+  cost with David first), all 10 builders, the land banker panel. With many more builders,
+  revisit the phone length of the builder tiles. Full state in the project doc
+  `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`.

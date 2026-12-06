@@ -1,6 +1,8 @@
 # Guidance Track Record: staging code
 
-Not run by the nightly workflow yet. Kept here so the build does not depend on any one chat session.
+Design and reference code. The live scoring is `pull_track_record()` in `fetch.py`, and the live
+section is the Guidance Track Record component in `summary.js`; use these files to try layout
+changes before porting them there.
 
 - `score.py`: the scoring method, written to move into `fetch.py` unchanged. `python3 score.py ../../guidance.json` prints each builder's score.
 - `make_preview.py` + `preview_template.html`: builds the layout preview from the board's own stylesheet.
