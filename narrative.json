@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -441,7 +441,12 @@
     "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
     "https://www.housingwire.com/articles/november-jobs-report-fed/",
     "https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/",
-    "https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/"
+    "https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
+    "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcEZkdVVDWmJmb2JnS1BfM09VcXR6Yzl2X1FieEhGTFRFaERXZGpyWmNlR2wtTzhzQ09xQTViS2Z4WUJqSzZWOXdfeDdKNlZkOEJEci1PWGhMTWc0aG5vSDIyU0JZUHhsQVg0STRUWUJZdmtsSWllZ29LUXRpZWFvOWZNQ1hIS28tcXAwNXNDUnNuTC16dFVBRlRrRTVQdjhiQkxqMUpxWUlUMWJfbUwtang2WFhabUxJR204enRHWngzZjFEci1tQmlaVU14LWNudXNhd2JRb3Y1UUxuS0NaNzBkSE5JZlBIRGRJUHBQS040RUI2Z1RxUTU3SnF0NmhQay05OXlIYmNHMzE1WGg1ek5sMTFCcF9ZSE83eTBnMWYzblh3SjZJbU1xOTNSeFJvOVNZS3N3cUtFMUhmM043Yk9fa2hqUnp1dkE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOERFVjZNMm9URW9KMDZ6VWFOcVZwdm9UUDktYXFyNnZXUFVOVVlNRHUxbTFPNEc0WVE1c0djVDUwQ2dROV80ZFlnbjJCZmZCODM5Q0NqSmgxRUgxdktVVjAzczJYM1pEUmNtMnVoSnBNYmcyamNLQ1BBQXBWY1hWb1c5OXpSUVBDb1FxV2w4MmxsRnVVNExvYUxHdm5zNGk2bFF5Tm9QSDFzbVBhUUdYZDZ3ZGdYbXNmN3pJdTVTQVlna0s0VHN3SHhMbTVPX2Y5eEE?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTZzaS0ydERrbmhnNUhLSTlZeEZQR0ItdEJkOG5wZ1MtQVh5eUMxYW9ra3ViVHBYVy13TmJaM1NWUnNINVZtQklHdkppS0FlcEVNcncycFJPLWVNaU8ybm9ma0xVZWJidkxiN256UjFwTDFKUVJ5cXp0a3lsZlFybEFnRS1tNjQtclhwZndxMWNqUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMmxCaGl5VTlNeldTb3EtVi1RbF85bzBVLUdibGZTWnpnTkZxb29uY2Qzem1GVzJqODhjSmdtS2k0dHA3c0FqNUlWTHpkcS1FaVUzYjhJajFjek5YSWZIeHBzRWs2Umh2VU9qTTl6aF83UGFWWFgxc3BjNGt3MXdCM19IaVQ1RXRLc1V2Vl9pU2xNVEpNLVc2eERMVXpvTmZQcjBXVEFQMWNOTmYtR2JCVE9waGJGT01ZMVZLSWJqZk5jRXZjbWw3VV83ckxHTlJ5bnNzWHA1aG8?oc=5",
+    "https://www.housingwire.com/articles/nvidia-drama-housing-market/"
   ],
   "brief_as_of": "2026-11-20",
   "marks": {
@@ -644,7 +649,7 @@
     "HO=F": 3.46,
     "NG=F": 3.584
   },
-  "next_id": 432,
+  "next_id": 437,
   "since": "2026-12-04",
   "as_of": "2026-12-05",
   "headline": "Toll Brothers' Dec 4 preview flags cautious 2027 guidance and a backlog near 4,400 homes ahead of its annual report.",
@@ -1756,10 +1761,10 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2128866921617494122",
+    "LEN": "2129244404837646727",
     "PHM": "2083285617983545601",
-    "TOL": "2128987808912294257",
-    "KBH": "2128474332691099898",
+    "TOL": "2129329991225897081",
+    "KBH": "2129214208474574959",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -1768,11 +1773,11 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2129002088852070749",
+    "richmond": "2129395658075377716",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2128486368061886637",
-    "blackstone": "2128983755419185326",
+    "blackstone": "2129235438929858825",
     "bam": "2128156534429405634",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -4176,6 +4181,70 @@
     "pacificaevacuates14homesaswaveserodecoastalbluffs": [
       0,
       "2026-12-05"
+    ],
+    "fivepointholdingsllcfphearningsdatereportsandestimates": [
+      0,
+      "2026-12-06"
+    ],
+    "millrosepropertiesfacessecuritiesclassactionasinvestorleadpl": [
+      0,
+      "2026-12-06"
+    ],
+    "fivepointholdingsllcclacompanypeoplefp9": [
+      0,
+      "2026-12-06"
+    ],
+    "fivepointholdingsllcclafinancialsfp9": [
+      0,
+      "2026-12-06"
+    ],
+    "fivepointholdingsllcclaadvancedchartsfp9": [
+      0,
+      "2026-12-06"
+    ],
+    "maeilnewyorkasinvestorsbuynvidiaberkshirebetsbigonlennar": [
+      0,
+      "2026-12-06"
+    ],
+    "tollbrothersreportsq3everythingyouneedtoknowaheadofearnings": [
+      0,
+      "2026-12-06"
+    ],
+    "kbhomestockand2affordablehousingplaysashighmortgageratesresh": [
+      0,
+      "2026-12-06"
+    ],
+    "lenshareholderactionreminderfaruqifaruqillpremindslennarnyse": [
+      0,
+      "2026-12-06"
+    ],
+    "tollbrotherstolcallputratio1callto48putsintoquarterresults": [
+      0,
+      "2026-12-06"
+    ],
+    "nearly33000studentsincaliforniasorangecountylackedstablehous": [
+      0,
+      "2026-12-06"
+    ],
+    "altadenacouplecelebratescompletionofnewhomeaftereatonfiredes": [
+      1,
+      "2026-12-06"
+    ],
+    "warrenbuffettturneda150kcaliforniabeachhouseintoa75mpaydayan": [
+      0,
+      "2026-12-06"
+    ],
+    "constructionemploymentrisesin55ofusmetroareas": [
+      1,
+      "2026-12-06"
+    ],
+    "santaclaritaswakefieldwinterwonderlandholidayhomes": [
+      0,
+      "2026-12-06"
+    ],
+    "waterfordpropertycompanyandcypressequityinvestmentsbeginwork": [
+      1,
+      "2026-12-06"
     ]
   },
   "calls": {
