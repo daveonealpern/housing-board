@@ -526,3 +526,323 @@ function callSourceHtml(c){
   if(c.release_url) links.push('<a href="' + esc(c.release_url) + '" target="_blank" rel="noopener">Earnings release 8-K on SEC.gov \u2197</a>');
   return '<div class="call-src">' + links.join('<span class="dim"> \u00b7 </span>') + '</div>';
 }
+
+// ---------------------------------------------------------------------------
+// Guidance Track Record: how reliably each public builder does what it tells
+// investors. Renders D.track_record (scored nightly by fetch.py from
+// guidance.json) for both pages: builder tiles comparing everyone, one card per
+// builder, then the analyst layer. Brings its own styles, keyed to each page's
+// color tokens, so the board and the app share one component. Every value is
+// escaped: data.json is text, never markup.
+// ---------------------------------------------------------------------------
+const gtrEsc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GTR_OUT = {beat: 'beat the promise', on: 'on target', short: 'fell short', pending: 'not reported yet'};
+const gtrSgn = (v, d) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d);
+const GTR_METRICS = [
+  {k: 'kept_pct', a: 'kept_pct', lab: 'Promises kept', u: '%', d: 0, lower: false},
+  {k: 'vol_gap', a: 'vol_gap', lab: 'Volume miss', u: '%', d: 1, lower: true},
+  {k: 'gm_gap', a: 'gm_gap', lab: 'Margin miss', u: ' pt', d: 2, lower: true},
+  {k: 'fy_avg_gap', a: 'fy_gap', lab: 'Full-year miss', u: '%', d: 1, lower: true}];
+
+const GTR_CSS = `
+.gtr{--g-panel:var(--panel);--g-line:var(--line);--g-line2:var(--line-bright,var(--slate));--g-paper:var(--paper);--g-dim:var(--paper-dim,var(--dim));--g-acc:var(--brass,var(--gold-light));--g-ink:var(--ink);--g-hover:var(--panel-hover,#343B41);--g-r:var(--radius,2px);--gtr-beat:#D4A865;--gtr-beat-ink:#2C3035;--gtr-on:#5C707B;--gtr-on-ink:#FAF8F5;--gtr-fy:#9AABB3;color:var(--g-paper)}
+@media screen and (prefers-color-scheme: light){:root:not([data-theme="dark"]) .gtr.gtr-themed{--gtr-beat:#8E6B2E;--gtr-beat-ink:#FAF8F5;--gtr-on:#3D4F58;--gtr-fy:#A9B5BC}}
+:root[data-theme="light"] .gtr.gtr-themed{--gtr-beat:#8E6B2E;--gtr-beat-ink:#FAF8F5;--gtr-on:#3D4F58;--gtr-fy:#A9B5BC}
+.gtr *{box-sizing:border-box}
+.gtr-head{font-size:clamp(17px,2.2vw,21px);font-weight:500;margin:0 0 6px;line-height:1.35;text-wrap:balance}
+.gtr-sub{font-size:13px;color:var(--g-dim);margin:0 0 20px}
+.gtr-subh{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--g-acc);font-weight:500;margin:6px 0 12px}
+.gtr-note{font-size:12.5px;color:var(--g-dim);line-height:1.55;margin:8px 0 0}
+.gtr-blk{margin:0 0 28px}
+.gtr-box{background:var(--g-panel);border:1px solid var(--g-line);border-radius:var(--g-r);padding:15px 17px 13px}
+.gtr-t{font-weight:600;font-size:14px}
+.gtr-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--g-dim);margin:0 0 12px;align-items:center}
+.gtr-legend span{display:inline-flex;align-items:center;gap:6px}
+.gtr-legend svg{width:14px;height:14px}
+.gtr-legend i{display:inline-block;width:14px;height:10px;border-radius:2px}
+.gtr-tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.gtr-tile{display:flex;flex-direction:column;gap:8px}
+.gtr-tile .gtr-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.gtr-rank{font-size:11.5px;color:var(--g-dim);white-space:nowrap}
+.gtr-big{font-size:32px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+.gtr-big small{font-size:12px;font-weight:400;color:var(--g-dim);margin-left:6px}
+.gtr-vs{font-size:12.5px;font-variant-numeric:tabular-nums}
+.gtr-pos{position:relative;height:16px;margin:2px 0 4px}
+.gtr-pos::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--g-line);border-radius:1px}
+.gtr-pos i{position:absolute;top:3px;width:2px;height:10px;background:var(--g-line2);margin-left:-1px}
+.gtr-pos b{position:absolute;top:2px;width:12px;height:12px;border-radius:50%;background:var(--g-acc);border:2px solid var(--g-panel);margin-left:-6px}
+.gtr-pos em{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--g-dim);margin-left:-.5px}
+.gtr-pos span{position:absolute;top:17px;font-size:10px;color:var(--g-dim)}
+.gtr-rel{display:grid;gap:5px;margin:8px 0 0;font-size:12.5px}
+.gtr-rel div{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--g-line);padding-top:5px}
+.gtr-rel dt{color:var(--g-dim);margin:0}
+.gtr-rel dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gtr-rel dd small{display:block;font-size:11px;color:var(--g-dim)}
+.gtr-tag{font-size:10.5px;padding:1px 6px;border-radius:2px;margin-left:6px;border:1px solid var(--g-line2);color:var(--g-dim)}
+.gtr-tag.gtr-better{border-color:var(--gtr-beat);color:var(--g-acc)}
+.gtr-tile.gtr-avg .gtr-big{color:var(--g-dim)}
+.gtr-foot{font-size:10.5px;color:var(--g-dim);border-top:1px solid var(--g-line);padding-top:9px;margin-top:auto;display:flex;justify-content:space-between;gap:10px;line-height:1.45}
+.gtr-cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.gtr-card{display:flex;flex-direction:column;gap:10px;padding:16px 17px 13px}
+.gtr-card .gtr-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.gtr-card .gtr-nm{font-weight:600;font-size:14.5px;line-height:1.3}
+.gtr-card .gtr-src{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--g-dim);margin-top:5px}
+.gtr-card .gtr-val{text-align:right;white-space:nowrap}
+.gtr-card .gtr-val b{display:block;font-size:21px;font-weight:500;line-height:1}
+.gtr-card .gtr-val small{font-size:11px;color:var(--g-dim)}
+.gtr-card .gtr-read{font-size:12.5px;color:var(--g-dim);line-height:1.5}
+.gtr-card .gtr-lab{font-size:11px;color:var(--g-dim);margin:2px 0 -4px}
+.gtr-pg{display:grid;grid-template-columns:56px repeat(4,minmax(0,1fr)) 4px repeat(4,minmax(0,1fr)) 4px repeat(4,minmax(0,1fr));gap:3px 2px;align-items:center}
+.gtr-pg .gtr-ml{font-size:12px;color:var(--g-dim)}
+.gtr-pg .gtr-sp{width:4px}
+.gtr-pg .gtr-c{display:block;width:100%;max-width:18px;aspect-ratio:1;justify-self:center;border:0;padding:0;background:none;cursor:pointer}
+.gtr-pg .gtr-c svg{display:block;width:100%;height:100%}
+.gtr-pg .gtr-c:focus-visible,.gtr-sw button:focus-visible{outline:2px solid var(--g-acc);outline-offset:2px}
+.gtr-bar{display:flex;gap:2px;height:22px;background:var(--g-panel);border:1px solid var(--g-line);border-radius:2px;padding:2px}
+.gtr-bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;border-radius:2px;overflow:hidden;white-space:nowrap}
+.gtr-bar i.gtr-k{background:var(--gtr-beat);color:var(--gtr-beat-ink)}.gtr-bar i.gtr-q{background:var(--gtr-on);color:var(--gtr-on-ink)}.gtr-bar i.gtr-f{background:var(--gtr-fy);color:#2C3035}
+.gtr-fyb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px;align-items:start}
+.gtr-fyb .gtr-h{font-size:11px;color:var(--g-dim);text-align:center}
+.gtr-fyc{font-size:11.5px;color:var(--g-dim);text-align:center;line-height:1.35}
+.gtr-fyc.gtr-open{opacity:.55}
+.gtr-fyc .gtr-v{font-size:13px;color:var(--g-paper);font-variant-numeric:tabular-nums}
+.gtr-trk{position:relative;height:12px;margin:3px 0 5px}
+.gtr-trk::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--g-line)}
+.gtr-trk::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--g-line2)}
+.gtr-trk b{position:absolute;top:1px;height:10px;border-radius:2px}
+.gtr-more{border-top:1px solid var(--g-line);padding-top:6px}
+.gtr-more>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--g-acc);font-weight:500}
+.gtr-more>summary::-webkit-details-marker,.gtr-all>summary::-webkit-details-marker{display:none}
+.gtr-more>summary::before{content:"\\25B8";transition:transform .15s}
+.gtr-more[open]>summary::before{transform:rotate(90deg)}
+.gtr-all>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:13px;font-weight:500;color:var(--g-acc)}
+.gtr-sw{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.gtr-sw button{min-height:36px;padding:0 12px;border:1px solid var(--g-line);background:transparent;color:var(--g-dim);border-radius:2px;font-size:12.5px;font-weight:500;font-family:inherit;cursor:pointer}
+.gtr-sw button[aria-pressed="true"]{border-color:var(--g-acc);color:var(--g-paper)}
+.gtr-fig{position:relative;height:250px;margin:0 0 6px}
+.gtr-fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gtr-fig text{font-size:11px;fill:var(--g-dim)}
+.gtr-tbl{overflow-x:auto;border:1px solid var(--g-line);background:var(--g-panel)}
+.gtr-tbl table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+.gtr-tbl th{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--g-dim);font-weight:500;text-align:left;padding:9px 12px;border-bottom:1px solid var(--g-line)}
+.gtr-tbl td{padding:8px 12px;border-bottom:1px solid var(--g-line);vertical-align:top;line-height:1.5}
+.gtr-tbl .gtr-n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gtr-method{font-size:13px;color:var(--g-dim);line-height:1.6;max-width:78ch}
+.gtr-method code{font-size:12px;color:var(--g-paper)}
+#gtr-tip{position:fixed;z-index:70;max-width:300px;background:var(--kb-3d4f58,#3D4F58);border:1px solid var(--line-bright,var(--slate,#5C707B));border-radius:var(--radius,2px);padding:9px 12px;font-size:12.5px;line-height:1.45;color:var(--paper);pointer-events:none;display:none}
+#gtr-tip b{font-weight:600}#gtr-tip .gtr-s{display:block;margin-top:6px;font-size:11.5px;color:var(--paper-dim,var(--dim))}
+@media (max-width:560px){.gtr-fig{height:220px}}
+@media (prefers-reduced-motion:reduce){.gtr *{transition:none!important}}
+`;
+
+function gtrGlyph(c){
+  if(!c) return '';
+  let s = '<svg viewBox="0 0 20 20" aria-hidden="true">';
+  if(c.out === 'beat') s += '<rect x="1" y="1" width="18" height="18" rx="2" fill="var(--gtr-beat)"/><path d="M10 5.2 14.6 13.6H5.4Z" fill="var(--gtr-beat-ink)"/>';
+  else if(c.out === 'on') s += '<rect x="1" y="1" width="18" height="18" rx="2" fill="var(--gtr-on)"/><path d="M5.6 10.4 8.7 13.4 14.4 6.9" fill="none" stroke="var(--gtr-on-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>';
+  else if(c.out === 'short') s += '<rect x="1.75" y="1.75" width="16.5" height="16.5" rx="2" fill="none" stroke="var(--g-dim)" stroke-width="1.5"/><path d="M10 14.6 14.6 6.4H5.4Z" fill="var(--g-dim)"/>';
+  else s += '<rect x="1.75" y="1.75" width="16.5" height="16.5" rx="2" fill="none" stroke="var(--g-line2)" stroke-width="1.25" stroke-dasharray="3 2.5"/>';
+  if(!c.ver) s += '<circle cx="16.6" cy="3.4" r="2.6" fill="var(--g-ink)" stroke="var(--g-paper)" stroke-width="1.1"/>';
+  return s + '</svg>';
+}
+function gtrTipCell(b, m, c){
+  const lab = m === 'volume' ? b.vol_label : 'Gross margin';
+  const g = c.gap != null ? ' (' + GTR_OUT[c.out] + ', ' + (m === 'volume' ? gtrSgn(c.gap, 1) + '%' : gtrSgn(c.gap, 2) + ' pt') + ')' : ' (' + GTR_OUT[c.out] + ')';
+  return '<b>' + gtrEsc(b.name) + ' &middot; ' + gtrEsc(c.fq) + '</b><br>' + gtrEsc(lab) + '<br>Promised ' + gtrEsc(c.promised)
+    + '<br>Reported ' + gtrEsc(c.reported) + gtrEsc(g) + '<span class="gtr-s">Promise: ' + gtrEsc(c.src_g)
+    + (c.src_a ? '<br>Result: ' + gtrEsc(c.src_a) : '') + (c.ver ? '' : '<br>Source check pending. ' + gtrEsc(c.note)) + '</span>';
+}
+function gtrLegend(){
+  const g = o => gtrGlyph({out: o, ver: true});
+  return '<div class="gtr-legend"><span>' + g('beat') + 'Beat the promise</span><span>' + g('on') + 'On target</span><span>' + g('short')
+    + 'Fell short</span><span>' + g('pending') + 'Not reported yet</span><span>' + gtrGlyph({out: 'pending', ver: false}).replace('stroke-dasharray="3 2.5"', 'stroke="none"') + 'Source check pending</span></div>';
+}
+function gtrGrid(b){
+  let h = '<div class="gtr-pg">';
+  ['volume', 'margin'].forEach(m => {
+    h += '<span class="gtr-ml">' + (m === 'volume' ? (b.vol_unit === 'usd_b' ? 'Revenue' : 'Homes') : 'Margin') + '</span>';
+    (b.rows[m] || []).forEach((c, i) => {
+      if(i && i % 4 === 0) h += '<span class="gtr-sp"></span>';
+      h += c ? '<button type="button" class="gtr-c" data-gtr-tip="' + gtrEsc(gtrTipCell(b, m, c)) + '" aria-label="' + gtrEsc(b.name + ' ' + c.fq + ' ' + m + ': ' + GTR_OUT[c.out]) + '">' + gtrGlyph(c) + '</button>' : '<span></span>';
+    });
+  });
+  return h + '</div>';
+}
+function gtrBar(b){
+  const p = b.parts, q = +(p.volume + p.margin).toFixed(1);
+  const seg = (cls, v, lab) => v > 0 ? '<i class="' + cls + '" style="width:' + v + '%" title="' + gtrEsc(lab + ': ' + v.toFixed(1) + ' points') + '">' + (v >= 7 ? v.toFixed(0) : '') + '</i>' : '';
+  return '<div class="gtr-bar" role="img" aria-label="' + gtrEsc(b.name + ' index ' + b.score + ': kept ' + p.kept + ', close each quarter ' + q + ', full-year ' + p.full_year) + '">'
+    + seg('gtr-k', p.kept, 'Kept the promise') + seg('gtr-q', q, 'Close each quarter') + seg('gtr-f', p.full_year, 'Full-year forecast held') + '</div>';
+}
+function gtrFyBars(b){
+  // This builder's last three fiscal years, skipping a year that has only its first forecast so far.
+  const rows = b.fy.filter(f => !(f.open && f.path.length < 2)).slice(-3), years = rows.map(f => f.fy);
+  const cell = f => {
+    if(!f) return '<div class="gtr-fyc"></div>';
+    const w = Math.min(Math.abs(f.gap), 16) / 16 * 50, pos = f.gap >= 0;
+    const txt = f.open ? 'first ' + f.first + ', latest ' + f.latest + ' (open)' : f.first + ' forecast, ended ' + f.final;
+    return '<div class="gtr-fyc' + (f.open ? ' gtr-open' : '') + '"><div class="gtr-trk"><b style="' + (pos ? 'left:50%' : 'right:50%') + ';width:' + w.toFixed(1)
+      + '%;background:var(' + (pos ? '--gtr-beat' : '--gtr-on') + ')"></b></div><span class="gtr-v">' + gtrSgn(f.gap, 1) + '%</span>' + (f.open ? ' so far' : '') + '<br>' + gtrEsc(txt) + '</div>';
+  };
+  return '<div class="gtr-fyb">' + years.map(y => '<span class="gtr-h">' + gtrEsc(y) + '</span>').join('') + rows.map(cell).join('') + '</div>';
+}
+const GTR_SCORE_LEGEND = '<div class="gtr-legend"><span><i style="background:var(--gtr-beat)"></i>Kept the promise (up to 40)</span><span><i style="background:var(--gtr-on)"></i>Close each quarter (up to 40)</span><span><i style="background:var(--gtr-fy)"></i>Full-year forecast held (up to 20)</span></div>';
+
+function gtrTiles(T){
+  const A = T.avg, B = T.builders, n = B.length;
+  const cmp = (v, a, lower) => Math.abs(v - a) < 1e-9 ? 'level' : ((lower ? v < a : v > a) ? 'better' : 'worse');
+  const tag = c => '<span class="gtr-tag gtr-' + c + '">' + (c === 'level' ? 'at avg' : c + ' than avg') + '</span>';
+  let h = '<div class="gtr-tiles">';
+  B.forEach(b => {
+    const dv = b.score - A.score;
+    h += '<div class="gtr-box gtr-tile"><div class="gtr-top"><span class="gtr-t">' + gtrEsc(b.name) + '</span><span class="gtr-rank">#' + b.rank + ' of ' + n + '</span></div>'
+      + '<div class="gtr-big">' + b.score.toFixed(1) + '<small>index</small></div>'
+      + '<div class="gtr-vs" style="color:' + (dv >= 0 ? 'var(--g-acc)' : 'var(--g-dim)') + '">' + gtrSgn(dv, 1) + ' vs the ' + n + '-builder average of ' + A.score.toFixed(1) + '</div>'
+      + '<div class="gtr-pos" aria-hidden="true">' + B.filter(o => o !== b).map(o => '<i style="left:' + o.score + '%"></i>').join('')
+      + '<em style="left:' + A.score + '%"></em><b style="left:' + b.score + '%"></b><span style="left:0">0</span><span style="right:0">100</span></div>'
+      + '<dl class="gtr-rel">' + GTR_METRICS.map(m => { const v = b[m.k], av = A[m.a]; if(v == null || av == null) return '';
+          return '<div><dt>' + m.lab + '</dt><dd>' + v.toFixed(m.d) + m.u + tag(cmp(v, av, m.lower)) + '<small>avg ' + av.toFixed(m.d) + m.u + '</small></dd></div>'; }).join('') + '</dl></div>';
+  });
+  h += '<div class="gtr-box gtr-tile gtr-avg"><div class="gtr-top"><span class="gtr-t">' + n + '-builder average</span><span class="gtr-rank">composite</span></div><div class="gtr-big">' + A.score.toFixed(1) + '<small>index</small></div>'
+    + '<div class="gtr-vs" style="color:var(--g-dim)">' + A.kept_pct + '% of all promises kept</div><dl class="gtr-rel">'
+    + GTR_METRICS.slice(1).map(m => A[m.a] == null ? '' : '<div><dt>' + m.lab + '</dt><dd>' + A[m.a].toFixed(m.d) + m.u + '</dd></div>').join('')
+    + '</dl><div class="gtr-foot"><span>Becomes the full composite as the other builders are added.</span></div></div>';
+  return h + '</div>';
+}
+function gtrCards(T){
+  return gtrLegend() + '<div class="gtr-cards">' + T.builders.map(b => '<article class="gtr-box gtr-card"><div class="gtr-top"><div><div class="gtr-nm">' + gtrEsc(b.name) + '</div><div class="gtr-src">Kept '
+    + b.kept + ' of ' + b.promises + ' &middot; ' + gtrEsc(b.label) + '</div></div><div class="gtr-val"><b>' + b.score.toFixed(1) + '</b><small>index of 100</small></div></div>'
+    + gtrGrid(b) + gtrBar(b) + '<div class="gtr-lab">Full-year forecast, first guide to final</div>' + gtrFyBars(b)
+    + '<div class="gtr-read">' + gtrEsc(b.finding) + '</div><div class="gtr-foot"><span>FY ends ' + gtrEsc(b.fye) + '</span><span>' + T.builders.length + '-builder avg ' + T.avg.score.toFixed(1) + '</span></div></article>').join('')
+    + '</div><div style="margin-top:12px">' + GTR_SCORE_LEGEND + '</div>';
+}
+function gtrAnalyst(T){
+  const B = T.builders;
+  const btns = (id, extra) => '<div class="gtr-sw" data-gtr-sw="' + id + '">' + B.map((b, i) => '<button type="button" data-v="' + i + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + gtrEsc(b.name) + '</button>').join('') + '</div>' + (extra || '');
+  let h = '<div class="gtr-blk"><div class="gtr-subh">The numbers behind the index</div><div class="gtr-tbl"><table><thead><tr><th>Builder</th><th class="gtr-n">Index</th><th class="gtr-n">Kept pts</th><th class="gtr-n">Quarter pts</th><th class="gtr-n">Full-year pts</th><th class="gtr-n">Met or beaten</th><th class="gtr-n">Beat / on / short</th><th class="gtr-n">Volume miss</th><th class="gtr-n">Margin miss</th><th class="gtr-n">Lean, volume</th><th class="gtr-n">Lean, margin</th><th>Full-year gap by year</th></tr></thead><tbody>'
+    + B.map(b => '<tr><td>' + gtrEsc(b.name) + '</td><td class="gtr-n">' + b.score.toFixed(1) + '</td><td class="gtr-n">' + b.parts.kept.toFixed(1) + '</td><td class="gtr-n">' + (b.parts.volume + b.parts.margin).toFixed(1)
+      + '</td><td class="gtr-n">' + b.parts.full_year.toFixed(1) + '</td><td class="gtr-n">' + b.kept + ' of ' + b.promises + '</td><td class="gtr-n">' + b.beat + ' / ' + b.on + ' / ' + b.short
+      + '</td><td class="gtr-n">' + b.vol_gap.toFixed(1) + '%</td><td class="gtr-n">' + b.gm_gap.toFixed(2) + ' pt</td><td class="gtr-n">' + gtrSgn(b.lean_vol, 1) + '%</td><td class="gtr-n">' + gtrSgn(b.lean_gm, 2) + ' pt</td><td>'
+      + b.fy.map(f => gtrEsc(f.fy) + ' ' + gtrSgn(f.gap, 1) + '%' + (f.open ? ' open' : '')).join(', ') + '</td></tr>').join('') + '</tbody></table></div></div>';
+  h += '<div class="gtr-blk"><div class="gtr-subh">Promised range against the result</div>' + btns('rc-b', '<div class="gtr-sw" data-gtr-sw="rc-m"><button type="button" data-v="volume" aria-pressed="true">Homes or revenue</button><button type="button" data-v="margin" aria-pressed="false">Gross margin</button></div>')
+    + '<div class="gtr-fig" data-gtr-rc="0:volume"></div><p class="gtr-note">Band: the promised range (a tick where the builder gave a single number). Dot: the reported result, gold above, slate inside, hollow below. Tap a quarter for its sources.</p></div>';
+  h += '<div class="gtr-blk"><div class="gtr-subh">How each full-year forecast moved</div>' + btns('fp-b') + '<div class="gtr-fig" data-gtr-fp="0"></div><p class="gtr-note">Each line is one fiscal year: the forecast midpoint after every update, as a change from the first forecast, ending at the final count. A hollow end means the year is still open.</p></div>';
+  h += '<div class="gtr-blk"><div class="gtr-subh">Every promise and its source</div><details class="gtr-all"><summary>Show all ' + T.ledger.length + ' promises</summary><div class="gtr-tbl"><table><thead><tr><th>Builder</th><th>Quarter</th><th>Metric</th><th>Promised</th><th>Reported</th><th>Promise source</th><th>Result source</th><th>Checked</th></tr></thead><tbody>'
+    + T.ledger.map(r => '<tr>' + r.map((v, j) => '<td' + (j === 3 || j === 4 ? ' class="gtr-n"' : '') + '>' + gtrEsc(v) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div></details></div>';
+  h += '<div class="gtr-blk gtr-method"><div class="gtr-subh">How the index works</div><p>Index = 40 &times; share of promises met or beaten + 20 &times; volume accuracy + 20 &times; margin accuracy + 20 &times; full-year accuracy. Volume accuracy is 1 minus the average miss from the promised midpoint over 10%; margin accuracy is 1 minus the average miss over 1.0 point; full-year accuracy compares the first full-year forecast with the final count, finished years only. A beat counts as a miss in the accuracy terms, so guiding low on purpose costs points; the signed average (lean) is shown on its own so that habit stays visible.</p>'
+    + '<p>Every figure comes from an SEC filing, a company release or a verbatim call transcript; ' + T.unverified + ' of ' + T.ledger.length + ' rows still await a primary-source check and are marked. The data is <code>guidance.json</code> in the board’s repository, checked ' + gtrEsc(T.updated) + '. Operating guidance only: not a stock call and not investment advice.</p></div>';
+  return h;
+}
+// Whole body of the section. Empty when the nightly run has not scored yet.
+// themed: the page has a light mode (the board); the app is always dark.
+function gtrHtml(opts){
+  const T = D && D.track_record;
+  if(!T || !T.builders || !T.builders.length) return '';
+  const n = T.builders.length;
+  return '<div class="gtr' + (opts && opts.themed ? ' gtr-themed' : '') + '">' + (T.headline ? '<p class="gtr-head">' + gtrEsc(T.headline) + '</p>' : '')
+    + '<p class="gtr-sub">' + n + '-builder average index ' + T.avg.score.toFixed(1) + ' of 100; ' + T.avg.kept_pct + '% of promises met or beaten.</p>'
+    + '<div class="gtr-blk"><div class="gtr-subh">How the builders compare</div>' + gtrTiles(T) + '</div>'
+    + '<div class="gtr-blk"><div class="gtr-subh">Builder by builder</div>' + gtrCards(T) + '</div>'
+    + '<details class="gtr-more"><summary>For the analysts: the full data</summary><div style="padding-top:8px">' + gtrAnalyst(T) + '</div></details>'
+    + '<p class="gtr-note" style="margin-top:18px">Land bankers come next: Millrose (an AFFO run rate) and Forestar (lots delivered and revenue), scored on their own promises with their own average.</p></div>';
+}
+
+function gtrRange(el){
+  const T = D.track_record, [bi, m] = el.dataset.gtrRc.split(':'), b = T.builders[+bi]; if(!b) return;
+  const cs = (b.rows[m] || []).map((c, i) => c ? Object.assign({i}, c) : null).filter(Boolean);
+  const W = el.clientWidth, H = el.clientHeight; if(!W || !H || !cs.length) return;
+  const nc = b.rows[m].length, small = W < 520, L = small ? 34 : 46, R = 8, T0 = 10, Bm = 22;
+  const vals = cs.flatMap(c => [c.lo, c.hi, c.act]).filter(v => v != null);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * .12 || 1; lo -= pad; hi += pad;
+  const cw = (W - L - R) / nc, x = i => L + (i + .5) * cw, y = v => T0 + (hi - v) / (hi - lo) * (H - T0 - Bm);
+  const fv = v => m === 'margin' ? v.toFixed(1) + '%' : (b.vol_unit === 'usd_b' ? '$' + v.toFixed(2) + 'B' : (v / 1000).toFixed(1) + 'k');
+  let s = '';
+  for(let k = 0; k <= 3; k++){ const v = lo + (hi - lo) * k / 3; s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--g-line)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + fv(v) + '</text>'; }
+  const bw = Math.max(6, cw * .5);
+  cs.forEach(c => {
+    const cx = x(c.i);
+    if(c.lo === c.hi) s += '<line x1="' + (cx - bw / 2) + '" x2="' + (cx + bw / 2) + '" y1="' + y(c.lo) + '" y2="' + y(c.lo) + '" stroke="var(--g-line2)" stroke-width="2"/>';
+    else s += '<rect x="' + (cx - bw / 2) + '" y="' + y(c.hi) + '" width="' + bw + '" height="' + Math.max(2, y(c.lo) - y(c.hi)) + '" rx="2" fill="var(--g-line)" stroke="var(--g-line2)"/>';
+    if(c.act != null){
+      const f = c.out === 'beat' ? 'var(--gtr-beat)' : c.out === 'on' ? 'var(--gtr-on)' : 'var(--g-panel)';
+      s += '<circle cx="' + cx + '" cy="' + y(c.act) + '" r="' + (small ? 4.5 : 5.5) + '" fill="' + f + '" stroke="' + (c.out === 'beat' ? 'var(--g-panel)' : 'var(--g-paper)') + '" stroke-width="' + (c.out === 'beat' ? 2 : 1.6) + '"/>';
+    }
+    s += '<rect x="' + (cx - cw / 2) + '" y="' + T0 + '" width="' + cw + '" height="' + (H - T0 - Bm) + '" fill="transparent" data-gtr-tip="' + gtrEsc(gtrTipCell(b, m, c)) + '"/>';
+    const yy = c.fq.slice(2, 4), qq = c.fq.slice(-2), lab = cw >= 66 ? 'FY ' + yy + ' ' + qq : qq + ' ’' + yy;
+    if(cw >= 40 || c.i % 2 === 0) s += '<text x="' + cx + '" y="' + (H - 6) + '" text-anchor="middle">' + lab + '</text>';
+  });
+  el.innerHTML = '<svg role="img" aria-label="' + gtrEsc(b.name + ' ' + m + ': promised ranges and results') + '">' + s + '</svg>';
+}
+function gtrPath(el){
+  const b = D.track_record.builders[+el.dataset.gtrFp]; if(!b) return;
+  const W = el.clientWidth, H = el.clientHeight; if(!W || !H) return;
+  const small = W < 520, L = small ? 36 : 44, R = small ? 58 : 84, T0 = 12, Bm = 22;
+  const ser = b.fy.map(f => ({f, pts: f.path.map(p => p.pct).concat(f.open ? [] : [f.gap])})).filter(z => z.pts.length);
+  const all = ser.flatMap(z => z.pts).concat([0]), lo = Math.min(...all) - 2, hi = Math.max(...all) + 2;
+  const n = Math.max(...ser.map(z => z.pts.length)), x = i => L + i * (W - L - R) / Math.max(1, n - 1), y = v => T0 + (hi - v) / (hi - lo) * (H - T0 - Bm);
+  const inks = ['var(--gtr-fy)', 'var(--gtr-on)', 'var(--gtr-beat)', 'var(--g-paper)'];
+  let s = '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(0) + '" y2="' + y(0) + '" stroke="var(--g-line2)"/><text x="' + (L - 6) + '" y="' + (y(0) + 4) + '" text-anchor="end">0%</text>';
+  [lo + 1, hi - 1].forEach(v => { s += '<text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + gtrSgn(v, 0) + '%</text>'; });
+  const fin = ser.some(z => !z.f.open && z.pts.length === n);
+  for(let i = 0; i < n; i++) s += '<text x="' + x(i) + '" y="' + (H - 6) + '" text-anchor="middle">' + (i === 0 ? 'first' : (i === n - 1 && fin) ? 'final' : (small ? i : 'update ' + i)) + '</text>';
+  const used = [];
+  ser.forEach((z, k) => {
+    const c = inks[k % inks.length], p = z.pts;
+    s += '<polyline points="' + p.map((v, i) => x(i) + ',' + y(v)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="2" stroke-linejoin="round"/>';
+    p.forEach((v, i) => { const last = i === p.length - 1; s += '<circle cx="' + x(i) + '" cy="' + y(v) + '" r="' + (last ? 5 : 3.5) + '" fill="' + (last && z.f.open ? 'var(--g-panel)' : c) + '" stroke="' + c + '" stroke-width="2"/>'; });
+    let ly = y(p[p.length - 1]) + 4; while(used.some(u => Math.abs(u - ly) < 13)) ly += 13; used.push(ly);
+    s += '<text x="' + (x(p.length - 1) + 9) + '" y="' + ly + '" style="fill:var(--g-paper)">' + gtrEsc(z.f.fy) + ' ' + gtrSgn(z.f.gap, 1) + '%' + (z.f.open && !small ? ' open' : '') + '</text>';
+  });
+  el.innerHTML = '<svg role="img" aria-label="' + gtrEsc(b.name + ' full-year forecast paths') + '">' + s + '</svg>';
+}
+
+// Call after the section's HTML is in the page. Safe to call on every re-render.
+let GTR_RO = null;
+function gtrMount(root){
+  root = root || document;
+  if(!document.getElementById('gtr-css')){
+    const st = document.createElement('style'); st.id = 'gtr-css'; st.textContent = GTR_CSS; document.head.appendChild(st);
+  }
+  const box = root.querySelector ? root.querySelector('.gtr') : null;
+  if(!box) return;
+  const draw = () => { box.querySelectorAll('[data-gtr-rc]').forEach(gtrRange); box.querySelectorAll('[data-gtr-fp]').forEach(gtrPath); };
+  if(GTR_RO) GTR_RO.disconnect();
+  if(window.ResizeObserver){ GTR_RO = new ResizeObserver(draw); GTR_RO.observe(box); }
+  box.querySelectorAll('details').forEach(d => d.addEventListener('toggle', draw));
+  box.addEventListener('click', e => {
+    const t = e.target.closest('.gtr-sw button'); if(!t) return;
+    const g = t.parentElement, id = g.dataset.gtrSw;
+    g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === t)));
+    const blk = g.closest('.gtr-blk');
+    if(id === 'rc-b' || id === 'rc-m'){ const f = blk.querySelector('[data-gtr-rc]'), p = f.dataset.gtrRc.split(':'); f.dataset.gtrRc = id === 'rc-b' ? t.dataset.v + ':' + p[1] : p[0] + ':' + t.dataset.v; gtrRange(f); }
+    if(id === 'fp-b'){ const f = blk.querySelector('[data-gtr-fp]'); f.dataset.gtrFp = t.dataset.v; gtrPath(f); }
+  });
+  draw();
+  gtrWireTip();
+}
+// One tooltip for the section: opens on tap (stays until the next tap or a
+// scroll) or on hover where there is a mouse. Fixed position, so it never
+// shifts the page.
+let GTR_TIP_ON = false;
+function gtrWireTip(){
+  if(GTR_TIP_ON) return; GTR_TIP_ON = true;
+  let tip = null, pinned = null;
+  const el = () => tip || (tip = Object.assign(document.createElement('div'), {id: 'gtr-tip'}), tip.setAttribute('role', 'tooltip'), document.body.appendChild(tip), tip);
+  const show = t => {
+    const p = el(); p.innerHTML = t.getAttribute('data-gtr-tip'); p.style.display = 'block';
+    const r = t.getBoundingClientRect(), w = p.offsetWidth, h = p.offsetHeight, vw = document.documentElement.clientWidth;
+    p.style.left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, vw - w - 8)) + 'px';
+    p.style.top = (r.top - h - 8 < 8 ? r.bottom + 8 : r.top - h - 8) + 'px';
+  };
+  const hide = () => { if(tip) tip.style.display = 'none'; pinned = null; };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-gtr-tip]');
+    if(t){ if(pinned === t) hide(); else { pinned = t; show(t); } } else if(pinned) hide();
+  });
+  if(window.matchMedia && matchMedia('(hover:hover)').matches){
+    document.addEventListener('mouseover', e => { const t = e.target.closest('[data-gtr-tip]'); if(t && !pinned) show(t); });
+    document.addEventListener('mouseout', e => { if(!pinned && e.target.closest('[data-gtr-tip]')) hide(); });
+  }
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') hide(); });
+  addEventListener('scroll', hide, {passive: true});
+}

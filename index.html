@@ -480,6 +480,8 @@ window.ciIsDark=function(){var t=document.documentElement.getAttribute('data-the
   .bm-fill { height: 100%; border-radius: 1px; position: absolute; top: 0; }
   .bm-zero { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--line-bright); }
   .bm-val { font-family: var(--font-mono); font-size: 12px; width: 92px; flex: none; text-align: right; white-space: nowrap; }
+  /* The change and the units note stack under the value, so a long note never runs past the card. */
+  .bm-val .bm-delta, .bm-val .bm-units { display: block; margin-left: 0; white-space: normal; line-height: 1.35; }
   .bm-delta { font-family: var(--font-mono); font-size: 10px; margin-left: 5px; }
   .bm-units { font-family: var(--font-mono); font-size: 10px; margin-left: 5px; color: var(--paper-dim); }
   .bm-note { font-family: var(--font-mono); font-size: 10.5px; color: var(--paper-dim); margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
@@ -615,6 +617,16 @@ window.ciIsDark=function(){var t=document.documentElement.getAttribute('data-the
     <h3 style="margin-top:28px">Builder metrics, side by side</h3>
     <p class="sec-note">Six figures across every builder with data, so a strong or weak quarter stands out against the peer group rather than in isolation. The first four compare builders to each other; the last two, closings and net orders, are sized by actual volume, so D.R. Horton's bar reads far larger than KB Home's or Toll Brothers's, a real and verified difference in scale, not a display error, colored by that builder's own growth rather than the peer comparison. The unit figures shown alongside deliveries and orders include the same quarter a year ago, computed from each builder's own disclosed year-over-year percentage rather than a separate lookup, so it is exact rather than estimated. A genuine multi-quarter trend, and a read on whether a builder is pacing to beat or fall short of its full prior year, both need three or four consecutive quarters of the same fiscal year on file; with one quarter read so far, that view builds up as future filings are read.</p>
     <div class="bm-grid" id="bm-grid"></div>
+  </details>
+
+  <details class="book-section" id="track-section" open>
+    <summary><div class="book-heading">
+      <span class="book-num">Guidance Track Record</span>
+      <h2>Do the builders hit their own guidance?</h2>
+      <span class="book-note">operating guidance only, not investment advice</span>
+    <span class="book-asof" data-asof></span><span class="book-chevron">&#9656;</span></div></summary>
+    <p class="sec-note">Each quarter a public builder tells investors what to expect next quarter (homes, or revenue for KB Home, and gross margin) and for the full year. This section holds every one of those promises up against what the company later reported and scores how reliably each builder does what it says, 0 to 100. Three of the board's ten builders so far; the rest follow, then the land bankers. Tap any square for what was promised, what was reported, and the source.</p>
+    <div id="track-record"></div>
   </details>
 
   <details class="book-section" id="cost-section" open>
@@ -1296,6 +1308,16 @@ function fmtFilingDate(iso){
 // Independent of the narrative brief: reads straight from the SEC pull in
 // data.json, so this list still works even when the brief itself is stale
 // or ANTHROPIC_API_KEY isn't set and nothing has been synthesized yet.
+// Guidance Track Record: the shared component in summary.js renders it; the
+// section waits for the first nightly run that carries track_record.
+function renderTrackRecord(){
+  const host = document.getElementById('track-record');
+  if(!host) return;
+  const h = gtrHtml({themed: true});
+  host.innerHTML = h || '<p class="sec-note" style="margin:0">Scores appear after the next nightly data run.</p>';
+  if(h) gtrMount(host);
+}
+
 function renderSourceFilings(){
   const host = document.getElementById('source-filings');
   const rows = (D.builders || []).slice();
@@ -1846,6 +1868,7 @@ function render(){
   }).join('') || '<div class="cal-row"><div>No upcoming dates returned.</div><div></div></div>';
 
   renderBrief();
+  renderTrackRecord();
   renderSourceFilings();
   renderFutures();
   renderConstruction();

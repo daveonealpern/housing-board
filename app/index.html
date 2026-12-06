@@ -546,6 +546,9 @@ function renderBuilders(){
       more(calls.map(c => '<a class="call-row" href="#b/' + esc(c.ticker) + '"><div class="t"><b>' + esc(SHORT[c.ticker] || c.name) + '</b><span>' + esc(callWhen(c)) + '</span></div><p>' + esc(c.headline) + '</p></a>'), 4, 'builders'), {gap: 0});
   }
 
+  // Guidance Track Record: every builder's guidance against its results (summary.js).
+  h += fold('track', 'Guidance Track Record', 'Do the builders hit their own guidance? \u00b7 tap a square for detail', gtrHtml(), {gap: 0});
+
   // The filing brief: rewritten each time a builder files a 10-Q or 10-K.
   if((b.national || []).length){
     const bsec = (label, key, sub) => (b[key] || []).length ? accH(label, sub, (b[key] || []).map(p => '<p>' + esc(p) + '</p>').join('')) : '';
@@ -863,6 +866,7 @@ function render(){
   const bills = billingAlerts();
   view.innerHTML = bills.map(a => '<div class="bill' + (a.status === 'low' ? '' : ' bad') + '">' + billingAlertHtml(a) + '</div>').join('') + html;
   document.querySelectorAll('.tabs a').forEach(a => { if(a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  gtrMount(view);
   syncFoldAll();
   setStatus();
 }
