@@ -87,13 +87,20 @@ for r in results:
         "vol_gap": r["avg_volume_gap_pct"], "gm_gap": r["avg_margin_gap_pts"], "lean_vol": r["lean_volume_pct"],
         "lean_gm": r["lean_margin_pts"], "label": r["lean_label"], "finding": finding, "rows": rows, "fy": fy,
         "kept": r["beat"] + r["on"],
-        "fy_avg_gap": round(sum(abs(f["gap"]) for f in done) / len(done), 1) if done else None})
+        "fy_avg_gap": round(sum(abs(f2["gap"]) for f2 in r["full_year"] if not f2["open"]) /
+                            len([f2 for f2 in r["full_year"] if not f2["open"]]), 1) if done else None})
 
 best, worst_b = builders[0], builders[-1]
 headline = (f"{best['name']} kept {'all ' if best['short'] == 0 else ''}{best['kept']} of {best['promises']} promises. "
             f"{worst_b['name']} fell short on {worst_b['short']} of {worst_b['promises']}.").replace("kept all 22 of 22", "kept all 22")
 headline = re.sub(r"kept all (\d+) of \1", r"kept all \1", headline)
+for i, b in enumerate(builders):
+    b["rank"] = i + 1
+    b["kept_pct"] = round(100 * b["kept"] / b["promises"], 1)
+fyg = [b["fy_avg_gap"] for b in builders if b["fy_avg_gap"] is not None]
 avg = {"score": round(sum(b["score"] for b in builders) / len(builders), 1),
+       "fy_gap": round(sum(fyg) / len(fyg), 1) if fyg else None,
+       "kept_pct_mean": round(sum(b["kept_pct"] for b in builders) / len(builders), 1),
        "kept_pct": round(100 * sum(b["kept"] for b in builders) / sum(b["promises"] for b in builders)),
        "vol_gap": round(sum(b["vol_gap"] for b in builders) / len(builders), 1),
        "gm_gap": round(sum(b["gm_gap"] for b in builders) / len(builders), 2)}

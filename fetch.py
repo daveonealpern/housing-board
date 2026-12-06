@@ -2654,6 +2654,189 @@ def narrative_for_page(state):
                    or c.get("updated", "") >= (TODAY - datetime.timedelta(days=21)).isoformat()]}
 
 
+# ---------------------------------------------------------------------------
+# Guidance Track Record. Scores how reliably each builder does what it tells
+# investors, from the hand-checked ledger in guidance.json (one row per promise:
+# guided range, reported result, sources, verified flag). Pure arithmetic: no
+# network, no API calls. The page only renders what this writes.
+#
+# Score = 40 x share of promises met or beaten
+#       + 20 x volume accuracy   (1 - avg miss from the promised midpoint / 10%)
+#       + 20 x margin accuracy   (1 - avg miss in points / 1.0 pt)
+#       + 20 x full-year accuracy (1 - avg |final - first full-year midpoint| / 10%, finished years)
+# A beat counts as a miss in the accuracy terms; the signed average (lean) is reported apart.
+# ---------------------------------------------------------------------------
+GUIDANCE_PATH = os.environ.get("GUIDANCE_PATH", "guidance.json")
+GTR_COLS = 12   # quarters shown in each builder's promise grid
+
+
+def _gtr_outcome(lo, hi, act):
+    return "beat" if act > hi else ("short" if act < lo else "on")
+
+
+def _gtr_fmt(v, unit):
+    if v is None:
+        return ""
+    if unit == "homes":
+        return "{:,.0f}".format(v)
+    if unit == "usd_b":
+        return ("$%.3fB" % v) if round(v, 2) != v else ("$%.2fB" % v)
+    return ("%.2f" % v).rstrip("0").rstrip(".") + "%"
+
+
+def _gtr_range(lo, hi, unit):
+    return _gtr_fmt(lo, unit) if lo == hi else "%s to %s" % (_gtr_fmt(lo, unit), _gtr_fmt(hi, unit))
+
+
+def _gtr_fq_key(fq):
+    m = re.match(r"FY(\d+) Q(\d)", fq)
+    return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+
+
+def _gtr_company(L, tk, cols):
+    co = L["companies"][tk]
+    q = [r for r in L["quarters"] if r["co"] == tk]
+    done = [r for r in q if r["actual"] is not None]
+    cnt = {"beat": 0, "on": 0, "short": 0}
+    gaps = {"volume": [], "margin": []}
+    signed = {"volume": [], "margin": []}
+    rows = {"volume": [None] * len(cols), "margin": [None] * len(cols)}
+    by_metric = {"volume": {"beat": 0, "on": 0, "short": 0}, "margin": {"beat": 0, "on": 0, "short": 0}}
+    for r in q:
+        unit = co[r["metric"]]["unit"]
+        mid = (r["lo"] + r["hi"]) / 2.0
+        gap = None
+        if r["actual"] is not None:
+            o = _gtr_outcome(r["lo"], r["hi"], r["actual"])
+            cnt[o] += 1
+            by_metric[r["metric"]][o] += 1
+            gap = (r["actual"] - mid) / mid * 100 if r["metric"] == "volume" else r["actual"] - mid
+            gaps[r["metric"]].append(abs(gap))
+            signed[r["metric"]].append(gap)
+        else:
+            o = "pending"
+        if r["fq"] in cols:
+            rows[r["metric"]][cols.index(r["fq"])] = {
+                "fq": r["fq"], "lo": r["lo"], "hi": r["hi"], "act": r["actual"], "out": o,
+                "gap": None if gap is None else round(gap, 1 if r["metric"] == "volume" else 2),
+                "promised": _gtr_range(r["lo"], r["hi"], unit),
+                "reported": _gtr_fmt(r["actual"], unit) if r["actual"] is not None else "not reported yet",
+                "src_g": r.get("guide_src") or "", "src_a": r.get("act_src") or "",
+                "ver": bool(r.get("guide_verified") and (r["actual"] is None or r.get("act_verified"))),
+                "note": r.get("note", "")}
+    avg = lambda xs: sum(xs) / len(xs) if xs else 0.0
+    n = len(done)
+    hit = (cnt["beat"] + cnt["on"]) / n if n else 0.0
+    aunit = co["annual"]["unit"]
+    fy = []
+    for a in sorted([a for a in L["annual_actuals"] if a["co"] == tk], key=lambda a: a["fy"]):
+        gs = sorted([g for g in L["annual_guides"] if g["co"] == tk and g["fy"] == a["fy"]], key=lambda g: g["date"])
+        if not gs:
+            continue
+        first = (gs[0]["lo"] + gs[0]["hi"]) / 2.0
+        last = (gs[-1]["lo"] + gs[-1]["hi"]) / 2.0
+        end = a["actual"] if a["actual"] is not None else last
+        fy.append({"fy": a["fy"], "open": a["actual"] is None, "first_mid": first,
+                   "first": _gtr_range(gs[0]["lo"], gs[0]["hi"], aunit),
+                   "latest": _gtr_range(gs[-1]["lo"], gs[-1]["hi"], aunit),
+                   "final": _gtr_fmt(a["actual"], aunit) if a["actual"] is not None else None,
+                   "final_v": a["actual"], "gap": round((end - first) / first * 100, 1),
+                   "gap_raw": (end - first) / first * 100,
+                   "path": [{"date": g["date"], "pct": round(((g["lo"] + g["hi"]) / 2.0 - first) / first * 100, 2),
+                             "range": _gtr_range(g["lo"], g["hi"], aunit), "src": g.get("src", "")} for g in gs]})
+    closed = [f for f in fy if not f["open"]]
+    fy_gap = avg([abs(f.pop("gap_raw")) for f in closed])   # unrounded; display values stay rounded
+    for f in fy:
+        f.pop("gap_raw", None)
+    vol_gap, gm_gap = avg(gaps["volume"]), avg(gaps["margin"])
+    parts = {"kept": 40 * hit, "volume": 20 * max(0.0, 1 - vol_gap / 10),
+             "margin": 20 * max(0.0, 1 - gm_gap / 1.0), "full_year": 20 * max(0.0, 1 - fy_gap / 10)}
+    lean_v, lean_g = avg(signed["volume"]), avg(signed["margin"])
+    if n and cnt["short"] / n >= 0.30:
+        label = "Misses often"
+    elif n and cnt["beat"] / n >= 0.5 and lean_v > 0 and lean_g > 0:
+        label = "Guides conservatively"
+    else:
+        label = "Close to the line"
+    vlab = co["volume"]["label"].lower()
+    if cnt["short"] == 0:
+        finding = ("Never fell short. Beat its margin promise in %d of %d quarters, by %.1f points on average: "
+                   "a reliable floor, a conservative number." % (by_metric["margin"]["beat"],
+                   sum(by_metric["margin"].values()), abs(lean_g)))
+    elif label == "Misses often":
+        finding = ("Fell short on %d of %d promises, %d on %s and %d on margin. Its margin calls average out "
+                   "almost exactly (%s points)." % (cnt["short"], n, by_metric["volume"]["short"], vlab,
+                   by_metric["margin"]["short"], ("%+.2f" % lean_g).replace("-", "−")))
+    elif closed:
+        w = max(closed, key=lambda f: abs(f["gap"]))
+        pr = (lambda v: "$%.2fB" % v) if aunit == "usd_b" else (lambda v: "{:,.0f}".format(v))
+        finding = ("Closest on the next quarter (off %.1f%% on %s, %.1f points on margin), but its full-year "
+                   "forecast slid: %s started at a %s midpoint and ended at %s, %.0f%% %s."
+                   % (vol_gap, vlab, gm_gap, w["fy"], pr(w["first_mid"]), pr(w["final_v"]), abs(w["gap"]),
+                      "lower" if w["gap"] < 0 else "higher"))
+    else:
+        finding = "Kept %d of %d promises." % (cnt["beat"] + cnt["on"], n)
+    return {"co": tk, "name": co["name"], "fye": co["fye"], "vol_label": co["volume"]["label"],
+            "vol_unit": co["volume"]["unit"], "gm_label": co["margin"]["label"],
+            "score": round(sum(parts.values()), 1), "parts": {k: round(v, 1) for k, v in parts.items()},
+            "promises": n, "beat": cnt["beat"], "on": cnt["on"], "short": cnt["short"],
+            "kept": cnt["beat"] + cnt["on"], "kept_pct": round(100.0 * hit, 1),
+            "vol_gap": round(vol_gap, 2), "gm_gap": round(gm_gap, 2),
+            "lean_vol": round(lean_v, 2), "lean_gm": round(lean_g, 2),
+            "fy_avg_gap": round(fy_gap, 1) if closed else None,
+            "label": label, "finding": finding, "rows": rows, "fy": fy}
+
+
+def pull_track_record():
+    try:
+        with open(GUIDANCE_PATH) as fh:
+            L = json.load(fh)
+    except FileNotFoundError:
+        return None
+    try:
+        fqs = sorted({r["fq"] for r in L["quarters"]}, key=_gtr_fq_key)
+        cols = fqs[-GTR_COLS:]
+        builders = [_gtr_company(L, tk, cols) for tk, c in L["companies"].items()
+                    if c.get("group", "builder") == "builder"]
+        builders = [b for b in builders if b["promises"]]
+        builders.sort(key=lambda b: -b["score"])
+        for i, b in enumerate(builders):
+            b["rank"] = i + 1
+        n = len(builders)
+        fyg = [b["fy_avg_gap"] for b in builders if b["fy_avg_gap"] is not None]
+        tot = sum(b["promises"] for b in builders)
+        avg = {"score": round(sum(b["score"] for b in builders) / n, 1) if n else None,
+               "kept_pct": round(100.0 * sum(b["kept"] for b in builders) / tot) if tot else None,
+               "vol_gap": round(sum(b["vol_gap"] for b in builders) / n, 1) if n else None,
+               "gm_gap": round(sum(b["gm_gap"] for b in builders) / n, 2) if n else None,
+               "fy_gap": round(sum(fyg) / len(fyg), 1) if fyg else None}
+        headline = ""
+        if n >= 2:
+            best, worst = builders[0], builders[-1]
+            kept = ("kept all %d promises" % best["promises"]) if best["short"] == 0 else \
+                   ("kept %d of %d promises" % (best["kept"], best["promises"]))
+            headline = "%s %s. %s fell short on %d of %d." % (best["name"], kept, worst["name"],
+                                                             worst["short"], worst["promises"])
+        ledger = []
+        names = {tk: c["name"] for tk, c in L["companies"].items()}
+        for q in sorted(L["quarters"], key=lambda q: (q["co"], q["period_end"], q["metric"])):
+            unit = L["companies"][q["co"]][q["metric"]]["unit"]
+            ok = q.get("guide_verified") and (q["actual"] is None or q.get("act_verified"))
+            ledger.append([names[q["co"]], q["fq"],
+                           "Homes" if unit == "homes" else ("Revenue" if unit == "usd_b" else "Margin"),
+                           _gtr_range(q["lo"], q["hi"], unit),
+                           _gtr_fmt(q["actual"], unit) if q["actual"] is not None else "pending",
+                           q.get("guide_src") or "", q.get("act_src") or "", "yes" if ok else "check"])
+        out = {"updated": L.get("updated"), "cols": cols, "builders": builders, "avg": avg,
+               "headline": headline, "ledger": ledger,
+               "unverified": sum(1 for r in ledger if r[-1] == "check")}
+        print("  %d builders scored: %s" % (n, ", ".join("%s %.1f" % (b["co"], b["score"]) for b in builders)))
+        return out
+    except Exception as e:
+        note("Guidance Track Record could not be scored: %s" % e)
+        return None
+
+
 def main():
     if not FRED_KEY:
         print("FRED_API_KEY is not set. Add it under Settings > Secrets and variables > Actions.",
@@ -2688,6 +2871,7 @@ def main():
     narrative = refresh_narrative(narrative, series, stocks, commodities, landbanks, builders, lb_filings,
                                   news, headlines, brief)
     save_narrative(narrative)
+    print("Track record...");    track_record = pull_track_record()
 
     payload = {
         "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
@@ -2707,6 +2891,7 @@ def main():
         "resale": resale,
         "headlines": headlines,
         "markets": markets,
+        "track_record": track_record,
         "errors": ERRORS,
     }
     d = os.path.dirname(OUT_PATH)

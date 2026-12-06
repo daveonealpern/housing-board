@@ -112,6 +112,33 @@
 .gtr-method{font-size:13px;color:var(--paper-dim);line-height:1.6;max-width:78ch}
 .gtr-method code{font-size:12px;color:var(--paper)}
 .gtr-lb{margin-top:26px}
+/* comparison row */
+.gtr-sum{margin:0 0 6px}
+.gtr-tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.gtr-tile{display:flex;flex-direction:column;gap:8px}
+.gtr-tile .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.gtr-rank{font-size:11.5px;color:var(--paper-dim);white-space:nowrap}
+.gtr-big{font-size:32px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums;color:var(--paper)}
+.gtr-big small{font-size:12px;font-weight:400;color:var(--paper-dim);margin-left:6px}
+.gtr-vs{font-size:12.5px;font-variant-numeric:tabular-nums}
+.gtr-pos{position:relative;height:16px;margin:2px 0 4px}
+.gtr-pos::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--line);border-radius:1px}
+.gtr-pos i{position:absolute;top:3px;width:2px;height:10px;background:var(--line-bright);margin-left:-1px}
+.gtr-pos b{position:absolute;top:2px;width:12px;height:12px;border-radius:50%;background:var(--brass);border:2px solid var(--panel);margin-left:-6px}
+.gtr-pos em{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--paper-dim);margin-left:-.5px}
+.gtr-pos span{position:absolute;top:17px;font-size:10px;color:var(--paper-dim)}
+.gtr-rel{display:grid;gap:5px;margin:8px 0 0;font-size:12.5px}
+.gtr-rel div{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--line);padding-top:5px}
+.gtr-rel dt{color:var(--paper-dim);margin:0}
+.gtr-rel dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--paper)}
+.gtr-rel dd small{display:block;font-size:11px;color:var(--paper-dim)}
+.gtr-tag{font-size:10.5px;padding:1px 6px;border-radius:2px;margin-left:6px;border:1px solid var(--line-bright);color:var(--paper-dim)}
+.gtr-tag.better{border-color:var(--gtr-beat);color:var(--brass)}
+.gtr-tile.avg .gtr-big{color:var(--paper-dim)}
+.gtr-ix{margin:0 0 14px}
+.gtr-ix .fig{height:104px;margin:2px 0 0}
+.gtr-bm{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.bm-avg{position:absolute;top:-3px;bottom:-3px;width:0;border-left:1px dashed var(--paper);opacity:.7}
 /* tooltip */
 #gtr-tip{position:absolute;z-index:40;max-width:300px;background:var(--panel);border:1px solid var(--line-bright);border-radius:2px;padding:10px 12px;font-size:12.5px;line-height:1.45;color:var(--paper);pointer-events:none;display:none}
 #gtr-tip b{font-weight:600}#gtr-tip .s{display:block;margin-top:6px;font-size:11.5px;color:var(--paper-dim)}
@@ -120,10 +147,9 @@
 <body>
 <div class="pv-bar" role="toolbar" aria-label="Preview controls">
   <span class="lbl">Layout preview</span>
-  <div class="pv-seg" id="pv-opt">
-    <button type="button" data-o="a" aria-pressed="true">A &middot; Promise grid</button>
-    <button type="button" data-o="b" aria-pressed="false">B &middot; Scoreboard</button>
-    <button type="button" data-o="c" aria-pressed="false">C &middot; Builder cards</button>
+  <div class="pv-seg" id="pv-sum">
+    <button type="button" data-o="1" aria-pressed="true">Summary 1 &middot; Builder tiles</button>
+    <button type="button" data-o="2" aria-pressed="false">Summary 2 &middot; Index + benchmarks</button>
   </div>
   <div class="pv-seg" id="pv-theme">
     <button type="button" data-t="dark" aria-pressed="false">Dark</button>
@@ -131,7 +157,7 @@
   </div>
 </div>
 <div class="page">
-  <p class="pv-note">Preview of the new section inside the board, using the board's own stylesheet. The sections above and below are the real neighbors, collapsed. Data: Toll Brothers, KB Home and D.R. Horton, FY2024 through each builder's latest quarter, every figure sourced.</p>
+  <p class="pv-note">Builder cards layout, with the two options for the comparison row above them. Uses the board's own stylesheet; the sections above and below are the real neighbors, collapsed. Data: Toll Brothers, KB Home and D.R. Horton, FY2024 through each builder's latest quarter, every figure sourced.</p>
 
   <details class="book-section">
     <summary><div class="book-heading">
@@ -150,9 +176,11 @@
     <p class="sec-note">Each quarter a public builder tells investors what to expect next quarter (homes, or revenue for KB Home, and gross margin) and for the full year. This section holds every one of those promises up against what the company later reported, and scores how reliably each builder does what it says. Three of the board's ten builders so far; the rest follow, then the land bankers.</p>
     <p class="gtr-head" id="gtr-head"></p>
     <p class="gtr-sub" id="gtr-sub"></p>
-    <div id="opt-a" class="gtr-opt"></div>
-    <div id="opt-b" class="gtr-opt" hidden></div>
-    <div id="opt-c" class="gtr-opt" hidden></div>
+    <div class="sub-h">How the builders compare</div>
+    <div id="sum-1" class="gtr-sum"></div>
+    <div id="sum-2" class="gtr-sum" hidden></div>
+    <div class="sub-h" style="margin-top:28px">Builder by builder</div>
+    <div id="cards"></div>
     <details class="gtr-more" id="gtr-more">
       <summary>For the analysts: the full data</summary>
       <div id="gtr-analyst"></div>
@@ -263,35 +291,81 @@ function scoreBars(list){
   return h + '</div>';
 }
 
-/* Option A: promise grid first */
-document.getElementById('opt-a').innerHTML =
-  '<div class="gtr-blk"><div class="sub-h">Every promise, quarter by quarter</div>' + legend() + grid(D.builders) +
-  '<p class="pv-note" style="margin:10px 0 0">Columns are each builder\'s own fiscal quarters. Tap a square for what was promised, what was reported, and the source.</p></div>' +
-  '<div class="gtr-blk"><div class="sub-h">The full-year forecast: first guide against the final count</div>' + fyBars(D.builders) + '</div>' +
-  '<div class="gtr-blk"><div class="sub-h">Track record score</div>' + scoreBars(D.builders) + '</div>';
-
-/* Option B: scoreboard first */
+/* Comparison row, two candidate designs */
+const A = D.avg, B0 = D.builders;
+const cmp = (v, a, lower) => Math.abs(v - a) < 1e-9 ? 'level' : ((lower ? v < a : v > a) ? 'better' : 'worse');
+const tag = c => '<span class="gtr-tag ' + c + '">' + (c === 'level' ? 'at avg' : c + ' than avg') + '</span>';
+const METRICS = [
+  {k:'kept_pct', a:'kept_pct', lab:'Promises kept', sub:'share met or beaten, higher is better', u:'%', d:0, lower:false},
+  {k:'vol_gap', a:'vol_gap', lab:'Volume miss', sub:'avg miss on homes or revenue, lower is better', u:'%', d:1, lower:true},
+  {k:'gm_gap', a:'gm_gap', lab:'Margin miss', sub:'avg miss on gross margin, lower is better', u:' pt', d:2, lower:true},
+  {k:'fy_avg_gap', a:'fy_gap', lab:'Full-year miss', sub:'first full-year forecast vs final, lower is better', u:'%', d:1, lower:true}];
+const avgOf = m => m.a === 'kept_pct' ? A.kept_pct : A[m.a];
 (function(){
-  let h = '<div class="gtr-blk"><div class="sub-h">Ranked by track record score</div>' + legend() +
-    '<div class="tbl-scroll"><table class="sb"><thead><tr><th>Builder</th><th>Score</th><th>Kept</th><th>Every promise</th><th class="num">Volume miss</th><th class="num">Margin miss</th><th class="num">Full-year miss</th><th>Pattern</th></tr></thead><tbody>';
-  D.builders.forEach((b, i) => {
-    h += '<tr class="r" tabindex="0" data-i="' + i + '" aria-expanded="false"><td><b style="font-weight:500">' + esc(b.name) + '</b><br><span class="tk">FY ends ' + esc(b.fye) + '</span></td>' +
-      '<td><div class="sc"><b>' + b.score.toFixed(1) + '</b><span><i style="width:' + b.score + '%"></i></span></div></td>' +
-      '<td class="num">' + b.kept + ' of ' + b.promises + '</td><td class="strip">' + grid([b], true) + '</td>' +
-      '<td class="num">' + b.vol_gap.toFixed(1) + '%</td><td class="num">' + b.gm_gap.toFixed(2) + ' pt</td><td class="num">' + (b.fy_avg_gap == null ? '' : b.fy_avg_gap.toFixed(1) + '%') + '</td>' +
-      '<td>' + esc(b.label) + ' <span class="tog">&#9662;</span></td></tr>' +
-      '<tr class="det" hidden><td colspan="8"><p class="card-read" style="padding-left:0;margin:0 0 10px">' + esc(b.finding) + '</p><div class="det-g">' +
-      '<div><div class="sub-h" style="margin:0 0 4px">' + esc(b.vol_label) + ': promised range and result</div><div class="fig sm" data-rc="' + i + ':volume"></div></div>' +
-      '<div><div class="sub-h" style="margin:0 0 4px">Gross margin: promised range and result</div><div class="fig sm" data-rc="' + i + ':margin"></div></div></div>' +
-      '<div class="sub-h" style="margin:12px 0 6px">Full-year forecast</div>' + fyBars([b], true) + '</td></tr>';
+  let h = '<div class="gtr-tiles">';
+  B0.forEach(b => {
+    const dv = b.score - A.score;
+    h += '<div class="bm-card gtr-tile"><div class="top"><span class="bm-title">' + esc(b.name) + '</span><span class="gtr-rank">#' + b.rank + ' of ' + B0.length + '</span></div>' +
+      '<div class="gtr-big">' + b.score.toFixed(1) + '<small>index</small></div>' +
+      '<div class="gtr-vs" style="color:var(' + (dv >= 0 ? '--up' : '--paper-dim') + ')">' + sgn(dv, 1) + ' vs the ' + B0.length + '-builder average of ' + A.score.toFixed(1) + '</div>' +
+      '<div class="gtr-pos" aria-hidden="true">' + B0.filter(o => o !== b).map(o => '<i style="left:' + o.score + '%" title="' + esc(o.name) + '"></i>').join('') +
+      '<em style="left:' + A.score + '%"></em><b style="left:' + b.score + '%"></b><span style="left:0">0</span><span style="right:0">100</span></div>' +
+      '<dl class="gtr-rel">' + METRICS.map(m => { const v = b[m.k], av = avgOf(m); if (v == null) return ''; return '<div><dt>' + m.lab + '</dt><dd>' + v.toFixed(m.d) + m.u + tag(cmp(v, av, m.lower)) + '<small>avg ' + av.toFixed(m.d) + m.u + '</small></dd></div>'; }).join('') + '</dl></div>';
   });
-  h += '<tr class="av"><td>3-builder average</td><td class="num">' + D.avg.score.toFixed(1) + '</td><td class="num">' + D.avg.kept_pct + '%</td><td></td><td class="num">' + D.avg.vol_gap.toFixed(1) + '%</td><td class="num">' + D.avg.gm_gap.toFixed(2) + ' pt</td><td></td><td></td></tr></tbody></table></div>' +
-    '<p class="pv-note" style="margin:10px 0 0">Tap a row for its ranges and full-year forecast. On a phone the table scrolls sideways, as the board\'s other tables do.</p></div>' +
-    '<div class="gtr-blk"><div class="sub-h">What the score is made of</div>' + scoreBars(D.builders) + '</div>';
-  document.getElementById('opt-b').innerHTML = h;
+  h += '<div class="bm-card gtr-tile avg"><div class="top"><span class="bm-title">' + B0.length + '-builder average</span><span class="gtr-rank">composite</span></div><div class="gtr-big">' + A.score.toFixed(1) + '<small>index</small></div>' +
+    '<div class="gtr-vs" style="color:var(--paper-dim)">' + A.kept_pct + '% of all promises kept</div><dl class="gtr-rel">' +
+    METRICS.slice(1).map(m => '<div><dt>' + m.lab + '</dt><dd>' + avgOf(m).toFixed(m.d) + m.u + '</dd></div>').join('') +
+    '</dl><p class="bm-note" style="margin-top:auto">Becomes the full composite as the other builders are added.</p></div>';
+  document.getElementById('sum-1').innerHTML = h + '</div>';
 })();
+(function(){
+  let h = '<div class="bm-card gtr-ix"><div class="bm-title">Guidance Track Record index</div><div class="bm-sub">0 to 100: how reliably each builder does what it tells investors</div><div class="bm-note" style="border:0;margin:0;padding:0">Dashed mark: ' + B0.length + '-builder average, ' + A.score.toFixed(1) + '.</div><div class="fig" data-ix="1"></div></div><div class="bm-grid gtr-bm">';
+  METRICS.forEach(m => {
+    const rows = B0.filter(b => b[m.k] != null).slice().sort((x, y) => m.lower ? x[m.k] - y[m.k] : y[m.k] - x[m.k]);
+    const av = avgOf(m), max = Math.max(...rows.map(r => r[m.k]), av) * (m.lower ? 1.15 : 1);
+    const top = m.lower ? max : 100;
+    h += '<div class="bm-card"><div class="bm-title">' + m.lab + '</div><div class="bm-sub">' + m.sub + '</div>' +
+      rows.map(r => { const v = r[m.k], c = cmp(v, av, m.lower); return '<div class="bm-row"><span class="bm-tk">' + esc(r.co) + '</span><div class="bm-track"><div class="bm-fill" style="left:0;width:' + (v / top * 100).toFixed(1) + '%;background:var(' + (c === 'better' ? '--up' : '--down') + ')"></div><span class="bm-avg" style="left:' + (av / top * 100).toFixed(1) + '%"></span></div><span class="bm-val">' + v.toFixed(m.d) + m.u + '</span></div>'; }).join('') +
+      '<div class="bm-note">Dashed line: ' + B0.length + '-builder average, ' + av.toFixed(m.d) + m.u + '. Gold beats the average; slate trails it.</div></div>';
+  });
+  document.getElementById('sum-2').innerHTML = h + '</div>';
+})();
+function indexLine(el){
+  const W = el.clientWidth, H = el.clientHeight; if (!W || !H) return;
+  const L = 14, R = 14, y0 = Math.round(H / 2) - 2, x = v => L + v / 100 * (W - L - R);
+  let s = '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y0 + '" y2="' + y0 + '" stroke="var(--line-bright)" stroke-width="1"/>';
+  [0, 25, 50, 75, 100].forEach(v => { s += '<line x1="' + x(v) + '" x2="' + x(v) + '" y1="' + (y0 - 4) + '" y2="' + (y0 + 4) + '" stroke="var(--line-bright)"/>'; });
+  [0, 50, 100].forEach(v => { s += '<text x="' + x(v) + '" y="' + (H - 3) + '" text-anchor="' + (v ? (v === 100 ? 'end' : 'middle') : 'start') + '">' + v + '</text>'; });
+  s += '<line x1="' + x(A.score) + '" x2="' + x(A.score) + '" y1="' + (y0 - 10) + '" y2="' + (y0 + 10) + '" stroke="var(--paper)" stroke-dasharray="2 2"/>';
+  /* Labels in a row above the line, spread sideways so none overlap; if they cannot all fit,
+     alternate above and below. Angled leaders tie each label to its dot. */
+  const items = B0.map(b => ({b, cx: x(b.score), w: (b.co.length + 5) * 6.6, txt: b.co + ' ' + b.score.toFixed(1)})).sort((p, q) => p.cx - q.cx);
+  const gap = 8, room = W - 4;
+  const oneRow = items.reduce((t, i) => t + i.w + gap, 0) <= room;
+  const rows = oneRow ? [items] : [items.filter((_, k) => k % 2 === 0), items.filter((_, k) => k % 2 === 1)];
+  rows.forEach(row => {
+    row.forEach(i => i.p = i.cx);
+    for (let pass = 0; pass < 3; pass++) {
+      for (let k = 0; k < row.length; k++) {
+        const lo = row[k].w / 2 + 2; if (row[k].p < lo) row[k].p = lo;
+        if (k) { const need = row[k - 1].p + (row[k - 1].w + row[k].w) / 2 + gap; if (row[k].p < need) row[k].p = need; }
+      }
+      for (let k = row.length - 1; k >= 0; k--) {
+        const hi = W - row[k].w / 2 - 2; if (row[k].p > hi) row[k].p = hi;
+        if (k < row.length - 1) { const need = row[k + 1].p - (row[k + 1].w + row[k].w) / 2 - gap; if (row[k].p > need) row[k].p = need; }
+      }
+    }
+  });
+  rows.forEach((row, r) => row.forEach(i => {
+    const up = r === 0, ty = up ? y0 - 24 : y0 + 33;
+    s += '<line x1="' + i.cx + '" y1="' + (up ? y0 - 7 : y0 + 7) + '" x2="' + i.p + '" y2="' + (up ? ty + 4 : ty - 12) + '" stroke="var(--line-bright)"/>' +
+      '<text x="' + i.p + '" y="' + ty + '" text-anchor="middle" style="fill:var(--paper)">' + esc(i.txt) + '</text>';
+  }));
+  items.forEach(i => { s += '<circle cx="' + i.cx + '" cy="' + y0 + '" r="6" fill="var(--brass)" stroke="var(--panel)" stroke-width="2"/>'; });
+  el.innerHTML = '<svg role="img" aria-label="' + esc('Index scores on a 0 to 100 line: ' + B0.map(b => b.name + ' ' + b.score.toFixed(1)).join(', ') + '; average ' + A.score.toFixed(1)) + '">' + s + '</svg>';
+}
 
-/* Option C: builder cards */
+/* Builder cards */
 (function(){
   let h = '<div class="gtr-blk">' + legend() + '<div class="parcel-grid">';
   D.builders.forEach(b => {
@@ -302,7 +376,7 @@ document.getElementById('opt-a').innerHTML =
       '<div class="card-foot"><span>FY ends ' + esc(b.fye) + '</span><span>3-builder avg ' + D.avg.score.toFixed(1) + '</span></div></article>';
   });
   h += '</div></div>' + '<div class="gtr-blk">' + scoreLegend + '</div>';
-  document.getElementById('opt-c').innerHTML = h;
+  document.getElementById('cards').innerHTML = h;
 })();
 
 /* Shared analyst layer */
@@ -375,7 +449,7 @@ function pathChart(el){
   });
   el.innerHTML = '<svg role="img" aria-label="' + esc(b.name + ' full-year forecast paths') + '">' + s + '</svg>';
 }
-function drawAll(){ document.querySelectorAll('[data-rc]').forEach(rangeChart); document.querySelectorAll('[data-fp]').forEach(pathChart); }
+function drawAll(){ document.querySelectorAll('[data-rc]').forEach(rangeChart); document.querySelectorAll('[data-fp]').forEach(pathChart); document.querySelectorAll('[data-ix]').forEach(indexLine); }
 const ro = new ResizeObserver(() => drawAll());
 document.querySelectorAll('.page').forEach(e => ro.observe(e));
 document.getElementById('gtr-more').addEventListener('toggle', drawAll);
@@ -387,7 +461,7 @@ document.getElementById('gtr-asof').textContent = 'data checked ' + D.updated;
 
 /* Controls */
 function sw(id, cb){ const g = document.getElementById(id); g.addEventListener('click', e => { const t = e.target.closest('button'); if (!t) return; g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === t))); cb(t); }); }
-sw('pv-opt', t => { ['a','b','c'].forEach(o => document.getElementById('opt-' + o).hidden = o !== t.dataset.o); hideTip(); drawAll(); });
+sw('pv-sum', t => { ['1','2'].forEach(o => document.getElementById('sum-' + o).hidden = o !== t.dataset.o); hideTip(); drawAll(); });
 sw('pv-theme', t => { document.documentElement.setAttribute('data-theme', t.dataset.t); drawAll(); });
 sw('rc-b', t => { const e = document.getElementById('rc-main'); e.dataset.rc = t.dataset.v + ':' + e.dataset.rc.split(':')[1]; rangeChart(e); });
 sw('rc-m', t => { const e = document.getElementById('rc-main'); e.dataset.rc = e.dataset.rc.split(':')[0] + ':' + t.dataset.v; rangeChart(e); });

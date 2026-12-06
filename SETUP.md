@@ -290,3 +290,21 @@ fraction of a cent) confirms the key, model and credits. X: the free
 header. If either API is out of credits, at its spend limit or rejects its
 key, both pages show an alert with a link to buy credits; X also warns when
 the balance drops below $2 (`X_LOW_BALANCE` in fetch.py).
+
+## Guidance Track Record
+
+Scores how reliably each public builder does what it tells investors. The ledger is
+`guidance.json` (hand-checked: one row per promise with the guided range, the reported
+result, both sources and a `verified` flag). Each nightly run reads it, scores every
+builder and writes the result to `data.json` under `track_record`; the method is written
+out above `pull_track_record()` in `fetch.py`. No paid API is involved: it is arithmetic on
+the ledger, so it costs nothing to run. Nothing on the board shows it until the section is
+built (layout chosen Dec 6: builder cards, with a comparison row above them).
+
+To add a quarter when a builder reports: set `actual` (and `act_src`, `act_type`,
+`act_verified`) on that quarter's two rows (volume and margin), add the next quarter's two
+rows with the new guidance and `actual: null`, append any new full-year guide to
+`annual_guides`, and set the year's `annual_actuals` entry when a fiscal year closes. Only
+mark a figure verified once it has been checked against an SEC filing, a company release
+or a verbatim call transcript. A broken ledger shows as a board error and leaves the rest
+of the run untouched.
