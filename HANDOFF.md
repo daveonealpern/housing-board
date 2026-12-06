@@ -113,7 +113,10 @@ every chat session lives in its commit history.
   needed unless it becomes common.
 - **Guidance Track Record (next build, approved Dec 6):** the builder and land bank index
   formerly called Say/Do. Name, label and headline approved; stays public on GitHub (a
-  privacy guard comes later only if it is sold). Ledger committed as `guidance.json`;
-  three layout options rendered in the board's own styling and waiting on David's pick.
-  Full state in the project doc `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`.
-  When Toll reports (Dec 7), add its FY26 Q4 result to `guidance.json`.
+  privacy guard comes later only if it is sold). Layout chosen: builder cards, with a
+  comparison row above them and the analyst detail below. Waiting on David's pick between
+  two comparison rows (builder tiles, or index line plus benchmark tiles; Claude recommends
+  the second). Since Dec 6 every nightly run scores `guidance.json` into `data.json` under
+  `track_record`; the pages do not show it yet. Full state in the project doc
+  `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`. When Toll reports (Dec 7), add its
+  FY26 Q4 result to `guidance.json` (steps in SETUP.md).
