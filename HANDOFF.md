@@ -95,16 +95,11 @@ every chat session lives in its commit history.
 - `__pycache__` is no longer tracked (`.gitignore` added).
 - Verified with a manual run at 16:15 UTC: success, 0 errors.
 - Evening cleanup: deleted the 4 runs of the temporary "Source probe" workflow, so it no
-  longer shows on the Actions tab. Everything tracked on `main` is in use.
+  longer shows on the Actions tab. Everything tracked on `main` is in use. David deleted the
+  three stale branches by Dec 6; `main` is the only branch.
 
 ## Open items
 
-- **Stale branches for David to delete** on the Branches page
-  (github.com/daveonealpern/housing-board/branches, trash icon on each). Claude sessions
-  can push to `main` but the GitHub proxy refuses branch deletion, by API or git. All
-  three are unneeded; last commits, should one ever be wanted back:
-  `probe` c087cd2 (4 unmerged commits of a throwaway source probe, Nov 19),
-  `light-mode-2026-11-20` 7668968 and `intel-app-icon-2026-11-25` 0306fb4 (both merged).
 - **X accounts not confirmed** (the collector retries monthly and on manual runs):
   Taylor Morrison, Brookfield Residential, Olson, Risewell, Rancho Mission Viejo,
   Millrose, Forestar, Five Point, Varde, Kennedy Lewis, Walton. D.R. Horton, Century
