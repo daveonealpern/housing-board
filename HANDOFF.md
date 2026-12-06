@@ -36,7 +36,7 @@ every chat session lives in its commit history.
 | `summary.js` | Helpers shared by the board and the app (narrative, news rows, X posts, earnings calls, billing banners, live quotes) |
 | `worker/` | The live quotes Worker |
 | `SETUP.md` | Setup steps and a section per feature |
-| `guidance.json` | Guidance Track Record ledger: every builder promise, result and source (not read by the pages yet) |
+| `guidance.json` | Guidance Track Record ledger: every builder promise, result and source; scored nightly into `data.json` (`track_record`) |
 | `tools/track-record/` | Staging code for the Guidance Track Record: scoring method and layout preview generator |
 
 ## Features, in brief
