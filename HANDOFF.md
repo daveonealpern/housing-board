@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 4, 2026 (updated evening). Start any new chat about the board by reading this
+State as of December 6, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -36,6 +36,8 @@ every chat session lives in its commit history.
 | `summary.js` | Helpers shared by the board and the app (narrative, news rows, X posts, earnings calls, billing banners, live quotes) |
 | `worker/` | The live quotes Worker |
 | `SETUP.md` | Setup steps and a section per feature |
+| `guidance.json` | Guidance Track Record ledger: every builder promise, result and source (not read by the pages yet) |
+| `tools/track-record/` | Staging code for the Guidance Track Record: scoring method and layout preview generator |
 
 ## Features, in brief
 
@@ -114,6 +116,9 @@ every chat session lives in its commit history.
 - **Transcript search** through Bing occasionally returns malformed RSS; the summary
   then falls back to the earnings release (and now retries for 10 days). No action
   needed unless it becomes common.
-- **Next build David has asked for:** a homebuilder and land bank grade/index that charts
-  past guidance and projections against actual results and compares builders to each
-  other and to the market. Outline first.
+- **Guidance Track Record (next build, approved Dec 6):** the builder and land bank index
+  formerly called Say/Do. Name, label and headline approved; stays public on GitHub (a
+  privacy guard comes later only if it is sold). Ledger committed as `guidance.json`;
+  three layout options rendered in the board's own styling and waiting on David's pick.
+  Full state in the project doc `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`.
+  When Toll reports (Dec 7), add its FY26 Q4 result to `guidance.json`.
