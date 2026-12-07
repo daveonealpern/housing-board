@@ -1,20 +1,290 @@
 {
  "PHM": [
   {
-   "call": "T roic 2024Q2",
+   "call": "Q3 2023",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2023-year/3-quarter"
+  },
+  {
+   "call": "Q4 2023",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2023-year/4-quarter"
+  },
+  {
+   "call": "Q1 2024",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2024-year/1-quarter"
+  },
+  {
+   "call": "Q2 2024",
    "url": "https://www.roic.ai/quote/PHM/transcripts/2024-year/2-quarter"
   },
   {
-   "call": "T capedge 2023Q3",
-   "url": "https://capedge.com/transcript/822416/2023Q3/PHM"
+   "call": "Q3 2024",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2024-year/3-quarter"
   },
   {
-   "call": "T docoh 2023Q4",
-   "url": "https://docoh.com/transcript/822416/2023Q4/PHM"
+   "call": "Q4 2024",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2024-year/4-quarter"
   },
   {
-   "call": "T im 2023Q3 p1",
-   "url": "https://www.insidermonkey.com/blog/pultegroup-inc-nysephm-q3-2023-earnings-call-transcript-1210510/"
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q4 2025",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2025-year/4-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2026-year/1-quarter"
+  },
+  {
+   "call": "Q2 2026",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2026-year/2-quarter"
+  },
+  {
+   "call": "Q3 2026",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2026-year/3-quarter"
+  }
+ ],
+ "MTH": [
+  {
+   "call": "Q3 2023",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2023-year/3-quarter"
+  },
+  {
+   "call": "Q4 2023",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2023-year/4-quarter"
+  },
+  {
+   "call": "Q1 2024",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2024-year/1-quarter"
+  },
+  {
+   "call": "Q2 2024",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2024-year/2-quarter"
+  },
+  {
+   "call": "Q3 2024",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2024-year/3-quarter"
+  },
+  {
+   "call": "Q4 2024",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2024-year/4-quarter"
+  },
+  {
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q4 2025",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2025-year/4-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2026-year/1-quarter"
+  },
+  {
+   "call": "Q2 2026",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2026-year/2-quarter"
+  },
+  {
+   "call": "Q3 2026",
+   "url": "https://www.roic.ai/quote/MTH/transcripts/2026-year/3-quarter"
+  }
+ ],
+ "CCS": [
+  {
+   "call": "Q3 2023",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2023-year/3-quarter"
+  },
+  {
+   "call": "Q4 2023",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2023-year/4-quarter"
+  },
+  {
+   "call": "Q1 2024",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2024-year/1-quarter"
+  },
+  {
+   "call": "Q2 2024",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2024-year/2-quarter"
+  },
+  {
+   "call": "Q3 2024",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2024-year/3-quarter"
+  },
+  {
+   "call": "Q4 2024",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2024-year/4-quarter"
+  },
+  {
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q4 2025",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2025-year/4-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2026-year/1-quarter"
+  },
+  {
+   "call": "Q2 2026",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2026-year/2-quarter"
+  },
+  {
+   "call": "Q3 2026",
+   "url": "https://www.roic.ai/quote/CCS/transcripts/2026-year/3-quarter"
+  }
+ ],
+ "LGIH": [
+  {
+   "call": "Q3 2023",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2023-year/3-quarter"
+  },
+  {
+   "call": "Q4 2023",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2023-year/4-quarter"
+  },
+  {
+   "call": "Q1 2024",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2024-year/1-quarter"
+  },
+  {
+   "call": "Q2 2024",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2024-year/2-quarter"
+  },
+  {
+   "call": "Q3 2024",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2024-year/3-quarter"
+  },
+  {
+   "call": "Q4 2024",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2024-year/4-quarter"
+  },
+  {
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q4 2025",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2025-year/4-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2026-year/1-quarter"
+  },
+  {
+   "call": "Q2 2026",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2026-year/2-quarter"
+  },
+  {
+   "call": "Q3 2026",
+   "url": "https://www.roic.ai/quote/LGIH/transcripts/2026-year/3-quarter"
+  }
+ ],
+ "DFH": [
+  {
+   "call": "Q3 2023",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2023-year/3-quarter"
+  },
+  {
+   "call": "Q4 2023",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2023-year/4-quarter"
+  },
+  {
+   "call": "Q1 2024",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2024-year/1-quarter"
+  },
+  {
+   "call": "Q2 2024",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2024-year/2-quarter"
+  },
+  {
+   "call": "Q3 2024",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2024-year/3-quarter"
+  },
+  {
+   "call": "Q4 2024",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2024-year/4-quarter"
+  },
+  {
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q4 2025",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2025-year/4-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2026-year/1-quarter"
+  },
+  {
+   "call": "Q2 2026",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2026-year/2-quarter"
+  },
+  {
+   "call": "Q3 2026",
+   "url": "https://www.roic.ai/quote/DFH/transcripts/2026-year/3-quarter"
+  }
+ ],
+ "LEN": [
+  {
+   "call": "Q1 2025",
+   "url": "https://www.roic.ai/quote/LEN/transcripts/2025-year/1-quarter"
+  },
+  {
+   "call": "Q2 2025",
+   "url": "https://www.roic.ai/quote/LEN/transcripts/2025-year/2-quarter"
+  },
+  {
+   "call": "Q3 2025",
+   "url": "https://www.roic.ai/quote/LEN/transcripts/2025-year/3-quarter"
+  },
+  {
+   "call": "Q1 2026",
+   "url": "https://www.roic.ai/quote/LEN/transcripts/2026-year/1-quarter"
   }
  ]
 }
