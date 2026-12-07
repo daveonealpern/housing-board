@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -453,7 +453,9 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2NvbFZRb3F1a0d6SUFRdUpMRXNIV2JPSVl2T0xoNkc0RTNTMklRU1p3MnlZNnFOMVBNdFJ3NjMzRUhhaml6anRtcHBNNHQtaXVEOTI3RWVZbjhkRExHUlFsbURDdVdYQXkzNDBwaVVHZjlWRDc4ZDZMZjdORnpIQk1IOXNLSEZaZTUwdGlMNDBjSjJhTFN5dHlQOG9ZZXdkd2NEM1lZcE5VMHQxUUZBZ3hCU1gxanJwWlRseQ?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlJMOUZLeTVqWE1jb2U3d21TaVFCbWYtQVJDSWlfbWlLeGU3cGZXWUk0dHFqYkl2SmpJZWE1OXFOQUlJRHhuNXBBbkZlaVl2ejBzNmd6YVRIeFVuR0FkM05NaFVncHVYeldtemJtRFBIajJUV3Vta2hhUHJEaVFsaXJTaGRUdFhSeTJqZHBrMjhpOU02aElXTkNESVBYWWs?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1UzRGNOTHJjYVl2eXhPTkpBMEY1WlFNOXRpMW40UER6dVcwVm5FbjlyckJrcWY0aWpLZUN0X1k2MURaUmE0aFZrRkpiU3JhMm9zNjBkOUxvSzF5d3BlREM2QTRPeWNteDl2ODNDLUhnOEtCcGhMdk1tNEdwSVRKQmtVcTl0TEtCcWh2VEctMFNiYXlPS2dqSWtha2ZkSGgySThQcHUwNkdkUFZW?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUpVN0wwRnZ2aldjWGJXNzBSUm1yWnRfeFN0bzU5ZExLUElkZGx6VE5XeXNFUHhiazVvYjJUem04THowWjg5ZW00TU5kSmtZNFlwZk5STTRobFVXTTl5TF80NkxQQVh4TTFabVpSQlBKaGZtY1RJNXc1aXJMOVE5TjJBWERDYzk4bGFfRE5Ed0I4dXAyamNDVEtPM296VEQ2bWxfN2U4cHgzWVhPNEdHWkthOVFoQS03MXVxc3Z5NmpBS0lxSTktWg?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUpVN0wwRnZ2aldjWGJXNzBSUm1yWnRfeFN0bzU5ZExLUElkZGx6VE5XeXNFUHhiazVvYjJUem04THowWjg5ZW00TU5kSmtZNFlwZk5STTRobFVXTTl5TF80NkxQQVh4TTFabVpSQlBKaGZtY1RJNXc1aXJMOVE5TjJBWERDYzk4bGFfRE5Ed0I4dXAyamNDVEtPM296VEQ2bWxfN2U4cHgzWVhPNEdHWkthOVFoQS03MXVxc3Z5NmpBS0lxSTktWg?oc=5",
+    "market:Construction commodity futures:2026-12-07",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmpYMUNiQVpxc0Fra0UzMXI3SGNXZmtxc3BDUUM5NnhwR0NEak1qNlN4REJ4VW9xYXpXNkhmV1pKNkNCcFUxQnY3Yi1JY2JtMzQ2Mk9ZVDdZUlltZjJDdG1mNkZvV1p3aHY4dW8zZU5FNlBzeWpwbE8xUHpaQ2VSSUMxMlI3OFREdDlMZEZpMWRtYVdWTGdaN3B1dnljejVZN190UHdIcw?oc=5"
   ],
   "brief_as_of": "2026-11-20",
   "marks": {
@@ -650,22 +652,22 @@
     "FPH": 4.59,
     "LBR=F": 539.5,
     "HRC=F": 1458.0,
-    "HG=F": 5.681,
-    "ALI=F": 2879.25,
-    "CL=F": 83.02,
-    "HO=F": 3.461,
-    "NG=F": 3.501
+    "HG=F": 5.603,
+    "ALI=F": 2806.0,
+    "CL=F": 84.4,
+    "HO=F": 3.509,
+    "NG=F": 3.526
   },
-  "next_id": 444,
-  "since": "2026-12-05",
-  "as_of": "2026-12-06",
-  "headline": "Toll Brothers is due to report Monday, the next read on builder orders and 2027 guidance, as diesel costs ease.",
+  "next_id": 446,
+  "since": "2026-12-06",
+  "as_of": "2026-12-07",
+  "headline": "Toll Brothers is due to report Monday, Dec 7, the next read on builder orders and 2027 guidance, as diesel costs edge back up.",
   "sections": {
     "national": [
       "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3, and it narrowed 2026 closings guidance to 4,600 to 4,800 homes on slower sales as affordability weighed [155][8]. On Dec 3, LGI reported 243 November closings and 152 active communities [354][357]. Rick Palacios Jr. said Dec 4 that LGI's November closings per community fell 47% [418].",
       "Century's management said on Oct 28 that it cut 2026 deliveries to 9,350 to 9,650 homes and starts 8%, confirming the Nov 23 headline [73][159][67]. On Sep 16, Lennar cut full-year deliveries to 80,000 to 81,000 from 82,000 to 83,000 and guided fourth-quarter orders of 19,500 to 20,500 against deliveries of 22,000 to 23,000 [166]. Cancellations rose at the entry level: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. Horton cut starts 10% and guides 79,000 to 84,000 closings for fiscal 2027 against 84,202, with elevated incentives, its management said Oct 29 [67][177].",
       "ResiClub reported Nov 25 that Horton's CEO is not betting on lower mortgage rates in 2027 [213]. The 10-year rose to 5.07% on Dec 2 and was 5.08% on Dec 3 [335][409]. The 30-year fixed rate held at 7.21% on Dec 3 as the spread over the 10-year narrowed to 214 basis points, so sub-7% needs a 10-year near 4.86% [332][344]. Credit is calm, with the BBB spread at 117 and high yield at 348 basis points on Dec 3 [384][385]. October new home sales rose to a 701,000 annual rate on 8.0 months of supply [243][244][264]. Residential construction lost 3,700 jobs in November, yet HousingWire argued Dec 4 that the Fed is still likely to hike next week [402][429].",
-      "Margins are still compressed year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% and Meritage 17.4% against 19.1%, whose lot costs weigh through at least 2027 [179]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545, and its average lot price fell to $108,300 from $115,700 [178]. Steel futures were up 55.1% year to date on Dec 6 and diesel 63.6%, down from 77.3% on Dec 1 [437][297]. Toll Brothers is due to report its year to Oct 31, and Benzinga's Dec 6 preview puts it on deck Monday [389][414][439]. RBC said its orders could miss Street views [415]. HousingWire's Dec 4 preview flags cautious 2027 guidance, buybacks and a backlog near 4,400 homes [413][427]."
+      "Margins are still compressed year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% and Meritage 17.4% against 19.1%, whose lot costs weigh through at least 2027 [179]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545, and its average lot price fell to $108,300 from $115,700 [178]. Diesel futures were up 65.9% year to date on Dec 7, back up from 63.6% on Dec 6 but well below 77.3% on Dec 1, and steel was up 50.9% [444][437][297]. Toll Brothers is due to report its year to Oct 31, and Benzinga's Dec 6 preview puts it on deck Monday [389][414][439]. RBC said its orders could miss Street views [415]. HousingWire's Dec 4 preview flags cautious 2027 guidance, buybacks and a backlog near 4,400 homes [413][427]."
     ],
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. Lennar's West segment gross margin was 12.1% against 16.3%, the lowest of its four segments. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77], and The Cool Down California sales at a nearly 3-year low, median $886,760 [129]. Its Dec 2 headline says California sales remain below Great Recession lows [367]. On Dec 4 it reported rents rose in 79% of Southern California [393].",
@@ -680,15 +682,9 @@
   },
   "changes": [
     {
-      "text": "Benzinga's Dec 6 preview puts Toll Brothers on deck Monday, so its annual report and 2027 guidance are imminent.",
+      "text": "Diesel futures rose to 65.9% year to date on Dec 7 from 63.6% on Dec 6, while steel stood at 50.9% year to date.",
       "refs": [
-        439
-      ]
-    },
-    {
-      "text": "Construction futures through Dec 6 show diesel up 63.6% year to date, easing from 67.9% on Dec 4, while steel is up 55.1%.",
-      "refs": [
-        437
+        444
       ]
     }
   ],
@@ -1035,6 +1031,15 @@
       "made": "2026-12-05",
       "updated": "2026-12-05",
       "note": ""
+    },
+    {
+      "id": "c39",
+      "section": "national",
+      "text": "With diesel up 65.9% and steel up 50.9% year to date on Dec 7, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
+      "status": "open",
+      "made": "2026-12-07",
+      "updated": "2026-12-07",
+      "note": ""
     }
   ],
   "history": [
@@ -1186,6 +1191,15 @@
         "Rick Palacios Jr. said Dec 4 that LGI's November closings per community fell 47%.",
         "The 10-year was 5.08% on Dec 3, the 2-year 4.86% and the bank prime rate 7.00%, so borrowing costs for land and construction loans stay high.",
         "Engineerine reported Dec 4 that California's AB 956 lets homeowners build two detached backyard homes from Jan 1, 2027."
+      ],
+      "revisions": []
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "Toll Brothers is due to report Monday, the next read on builder orders and 2027 guidance, as diesel costs ease.",
+      "changes": [
+        "Benzinga's Dec 6 preview puts Toll Brothers on deck Monday, so its annual report and 2027 guidance are imminent.",
+        "Construction futures through Dec 6 show diesel up 63.6% year to date, easing from 67.9% on Dec 4, while steel is up 55.1%."
       ],
       "revisions": []
     }
@@ -1610,9 +1624,16 @@
       "source": "Benzinga",
       "date": "2026-12-06",
       "kind": "news"
+    },
+    "444": {
+      "title": "Construction commodity futures closes through 2026-12-07",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-07",
+      "kind": "market"
     }
   },
-  "evidence_count": 7,
+  "evidence_count": 2,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -1744,7 +1765,7 @@
   "x_since": {
     "LEN": "2129244404837646727",
     "PHM": "2083285617983545601",
-    "TOL": "2129599273759309893",
+    "TOL": "2129727650017300742",
     "KBH": "2129561496422117863",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -1766,17 +1787,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-06",
-    "brookfield": "2026-12-06",
-    "olson": "2026-12-06",
-    "risewell": "2026-12-06",
-    "rmv": "2026-12-06",
-    "MRP": "2026-12-06",
-    "FOR": "2026-12-06",
-    "FPH": "2026-12-06",
-    "varde": "2026-12-06",
-    "kennedy": "2026-12-06",
-    "walton": "2026-12-06"
+    "taylor": "2026-12-07",
+    "brookfield": "2026-12-07",
+    "olson": "2026-12-07",
+    "risewell": "2026-12-07",
+    "rmv": "2026-12-07",
+    "MRP": "2026-12-07",
+    "FOR": "2026-12-07",
+    "FPH": "2026-12-07",
+    "varde": "2026-12-07",
+    "kennedy": "2026-12-07",
+    "walton": "2026-12-07"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -4262,6 +4283,42 @@
     "thecostofhomeownershipgoesfarbeyondthemortgageherestheaverag": [
       0,
       "2026-12-06"
+    ],
+    "millroseproperties48hourdeadlinealertkahnswickfotill": [
+      0,
+      "2026-12-07"
+    ],
+    "fivepointholdingsllcclaresearchratingsfp9": [
+      0,
+      "2026-12-07"
+    ],
+    "lgihomeslgihstockchart": [
+      0,
+      "2026-12-07"
+    ],
+    "rosenatoprankedlawfirmencourageslennarcorporationinvestorsto": [
+      0,
+      "2026-12-07"
+    ],
+    "lennarstockretests8075asfeddecisionandq3earningsputmarginsin": [
+      0,
+      "2026-12-07"
+    ],
+    "lennarcorpclacompanypeoplelenstr": [
+      0,
+      "2026-12-07"
+    ],
+    "ukhomebuilderselloffnetsshortsellers192milinaweek": [
+      0,
+      "2026-12-07"
+    ],
+    "lisabovahiatttostepdownasnewyorkcityhousingauthorityceo": [
+      0,
+      "2026-12-07"
+    ],
+    "briercreekrenter71nearlyloseshomeoverwakecountyvouchermixup": [
+      0,
+      "2026-12-07"
     ]
   },
   "calls": {
