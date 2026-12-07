@@ -1,0 +1,49 @@
+name: Track record source pull
+
+# Manual only. Saves earnings releases, 10-K California passages and listed call
+# transcripts under tools/track-record/sources/ so guidance can be read from the
+# filings. Used when adding builders to the Guidance Track Record.
+on:
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Comma-separated tickers"
+        required: true
+      since:
+        description: "Earliest filing date (YYYY-MM-DD)"
+        default: "2023-06-01"
+      mode:
+        description: "filings, transcripts or both"
+        default: "filings"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gtr-sources
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Pull sources
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          TICKERS: ${{ inputs.tickers }}
+          SINCE: ${{ inputs.since }}
+          MODE: ${{ inputs.mode }}
+        run: python tools/track-record/pull_sources.py
+      - name: Commit
+        run: |
+          git config user.name  "housing-board-bot"
+          git config user.email "actions@github.com"
+          git add tools/track-record/sources
+          git diff --staged --quiet && exit 0
+          git commit -m "Track record sources: ${{ inputs.tickers }} (${{ inputs.mode }})"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
