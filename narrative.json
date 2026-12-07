@@ -455,7 +455,16 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1UzRGNOTHJjYVl2eXhPTkpBMEY1WlFNOXRpMW40UER6dVcwVm5FbjlyckJrcWY0aWpLZUN0X1k2MURaUmE0aFZrRkpiU3JhMm9zNjBkOUxvSzF5d3BlREM2QTRPeWNteDl2ODNDLUhnOEtCcGhMdk1tNEdwSVRKQmtVcTl0TEtCcWh2VEctMFNiYXlPS2dqSWtha2ZkSGgySThQcHUwNkdkUFZW?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUpVN0wwRnZ2aldjWGJXNzBSUm1yWnRfeFN0bzU5ZExLUElkZGx6VE5XeXNFUHhiazVvYjJUem04THowWjg5ZW00TU5kSmtZNFlwZk5STTRobFVXTTl5TF80NkxQQVh4TTFabVpSQlBKaGZtY1RJNXc1aXJMOVE5TjJBWERDYzk4bGFfRE5Ed0I4dXAyamNDVEtPM296VEQ2bWxfN2U4cHgzWVhPNEdHWkthOVFoQS03MXVxc3Z5NmpBS0lxSTktWg?oc=5",
     "market:Construction commodity futures:2026-12-07",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmpYMUNiQVpxc0Fra0UzMXI3SGNXZmtxc3BDUUM5NnhwR0NEak1qNlN4REJ4VW9xYXpXNkhmV1pKNkNCcFUxQnY3Yi1JY2JtMzQ2Mk9ZVDdZUlltZjJDdG1mNkZvV1p3aHY4dW8zZU5FNlBzeWpwbE8xUHpaQ2VSSUMxMlI3OFREdDlMZEZpMWRtYVdWTGdaN3B1dnljejVZN190UHdIcw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmpYMUNiQVpxc0Fra0UzMXI3SGNXZmtxc3BDUUM5NnhwR0NEak1qNlN4REJ4VW9xYXpXNkhmV1pKNkNCcFUxQnY3Yi1JY2JtMzQ2Mk9ZVDdZUlltZjJDdG1mNkZvV1p3aHY4dW8zZU5FNlBzeWpwbE8xUHpaQ2VSSUMxMlI3OFREdDlMZEZpMWRtYVdWTGdaN3B1dnljejVZN190UHdIcw?oc=5",
+    "data:SOFR:2026-12-04",
+    "data:SOFR30DAYAVG:2026-12-07",
+    "data:SOFR90DAYAVG:2026-12-07",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0hqMFFpRU9malRBcV9OMmpVOV9lNmZwQ09vZm9ycTV4TTJLRXV3V3doMlBCSzVZN3A0aF9JVnNscXhmQTVXUlNjUTVtdWM5dGF5OXo3ZnhwRkMtSXVKVHo4S0RBYlVUTW9NSDR2cEJ0bXI5aHNzSHB3QVdiQnpHLW1KdWRVVTlVRVNYQlVyNkFUZXg3bmxZZ0Z5WE52b2JHcXlDWE9TcFdxOHFSTTNpRldhQ0NBYzcxUWwwaFJxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTN1dDNYX2dXamdXYll3WVZBU3pacF9QdWlHWDZvVHlaVTVvQnFaVGtramF1VXlHUzFHNUVLRml5VzR4TW9icXcydWppZDZBUGpqREo4ZElPc1M2MFFBdlNQTWlpdGlOUmVEcXBpaW9GTG4tTk0zRXVGc1VTaW5oVmtITkhiNlpXQl9rbTROSUZUS2xrQkVHUEpHbkJpQ2NEVVdvaG52VHpQVzJZd1ctMHpVTjBWTzZoNTdEcWl3ekxBdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbW1qXzNsYk45Q08tOVZYM2lVSG9NYkFUamtZSm04Zk9BRVduaHo5QTd1TnhyQWZxSV9QdkFOV0hhUG5NSUVheTViUEc3S095OXRRbjFKbHhlTTh0YTlZekZHSlltbV8wZjJINXRyQjVpcEpZSHdIZlhYeHZGbkdKcWZPZlBRUEllUGFiaU5QYjlUeF9RcmdmWjEyYVloYmZXRmlSdEJ2bVpGb1JHN3hxalM4Nk8ybUx2N1lTSXhwN0Nfa0ZYdFU2WDY0bDRNMnBZVXRLWG95NDd0Q0dFSUVucEZEWnRISms?oc=5",
+    "https://www.housingwire.com/articles/steve-resch-reverse-retirement/",
+    "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+    "https://www.housingwire.com/articles/mortgage-credit-costs-2027/"
   ],
   "brief_as_of": "2026-11-20",
   "marks": {
@@ -508,16 +517,16 @@
       5.42
     ],
     "SOFR": [
-      "2026-12-03",
-      3.93
+      "2026-12-04",
+      3.91
     ],
     "SOFR30DAYAVG": [
-      "2026-12-04",
-      3.93536
+      "2026-12-07",
+      3.93468
     ],
     "SOFR90DAYAVG": [
-      "2026-12-04",
-      3.88915
+      "2026-12-07",
+      3.8979
     ],
     "DPRIME": [
       "2026-12-03",
@@ -651,14 +660,14 @@
     "FOR": 22.02,
     "FPH": 4.59,
     "LBR=F": 539.5,
-    "HRC=F": 1458.0,
-    "HG=F": 5.603,
-    "ALI=F": 2806.0,
-    "CL=F": 84.4,
-    "HO=F": 3.509,
-    "NG=F": 3.526
+    "HRC=F": 1417.0,
+    "HG=F": 5.564,
+    "ALI=F": 2795.25,
+    "CL=F": 83.41,
+    "HO=F": 3.433,
+    "NG=F": 3.501
   },
-  "next_id": 446,
+  "next_id": 455,
   "since": "2026-12-06",
   "as_of": "2026-12-07",
   "headline": "Toll Brothers is due to report Monday, Dec 7, the next read on builder orders and 2027 guidance, as diesel costs edge back up.",
@@ -1778,7 +1787,7 @@
     "richmond": "2129395658075377716",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2128486368061886637",
+    "apollo": "2129928053119721657",
     "blackstone": "2129611760378249544",
     "bam": "2128156534429405634",
     "jbrec": "2030312518435131678",
@@ -4317,6 +4326,46 @@
       "2026-12-07"
     ],
     "briercreekrenter71nearlyloseshomeoverwakecountyvouchermixup": [
+      0,
+      "2026-12-07"
+    ],
+    "tollbrothersmodexusand3stockstowatchheadingintomonday": [
+      0,
+      "2026-12-07"
+    ],
+    "tollbrothersopensrivercrestmodelhomeinrenoat500kpricepoint": [
+      1,
+      "2026-12-07"
+    ],
+    "mihomesmhostockchart": [
+      0,
+      "2026-12-07"
+    ],
+    "tollbrothersannouncesjardinheightsluxurycommunityinjohnscree": [
+      1,
+      "2026-12-07"
+    ],
+    "cbrearrangeslandsalefor235mwisconsinapartmentdevelopment": [
+      0,
+      "2026-12-07"
+    ],
+    "camarilloseniorcitizensinneedofaidafterhistoricfloodingdamag": [
+      0,
+      "2026-12-07"
+    ],
+    "thisweeksrecordcaliforniastormfloodedhomesacrossthesouthernp": [
+      0,
+      "2026-12-07"
+    ],
+    "sanjoswaivesconstructiontaxesonfullyaffordablehousingproject": [
+      0,
+      "2026-12-07"
+    ],
+    "samstowncampgroundmaybecomehousinglasvegas": [
+      0,
+      "2026-12-07"
+    ],
+    "charlestoncountyweighs457mtaxbreakfor44unitdowntownapartment": [
       0,
       "2026-12-07"
     ]
