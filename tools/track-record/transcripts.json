@@ -1,18 +1,20 @@
 {
  "PHM": [
   {
-   "call": "Q1 2024 im",
-   "url": "https://www.insidermonkey.com/blog/pultegroup-inc-nysephm-q1-2024-earnings-call-transcript-1291628/"
+   "call": "T roic 2024Q2",
+   "url": "https://www.roic.ai/quote/PHM/transcripts/2024-year/2-quarter"
   },
   {
-   "call": "Q1 2024 yahoo",
-   "url": "https://uk.finance.yahoo.com/news/pultegroup-inc-nyse-phm-q1-151632848.html"
-  }
- ],
- "MTH": [
+   "call": "T capedge 2023Q3",
+   "url": "https://capedge.com/transcript/822416/2023Q3/PHM"
+  },
   {
-   "call": "Q2 2025 fool",
-   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/22/meritage-homes-mth-q2-2025-earnings-transcript/"
+   "call": "T docoh 2023Q4",
+   "url": "https://docoh.com/transcript/822416/2023Q4/PHM"
+  },
+  {
+   "call": "T im 2023Q3 p1",
+   "url": "https://www.insidermonkey.com/blog/pultegroup-inc-nysephm-q3-2023-earnings-call-transcript-1210510/"
   }
  ]
 }
