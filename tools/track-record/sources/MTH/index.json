@@ -1,0 +1,93 @@
+[
+ {
+  "filed": "2023-10-31",
+  "acc": "0000833079-23-000146",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307923000146/mth-20231031.htm",
+  "file": "2023-10-31_release_0000833079-23-000146.txt",
+  "chars": 26778
+ },
+ {
+  "filed": "2024-01-31",
+  "acc": "0000833079-24-000006",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307924000006/mth-20240131.htm",
+  "file": "2024-01-31_release_0000833079-24-000006.txt",
+  "chars": 26761
+ },
+ {
+  "filed": "2024-04-24",
+  "acc": "0000833079-24-000077",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307924000077/mth-20240424.htm",
+  "file": "2024-04-24_release_0000833079-24-000077.txt",
+  "chars": 20298
+ },
+ {
+  "filed": "2024-07-24",
+  "acc": "0000833079-24-000090",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307924000090/mth-20240724.htm",
+  "file": "2024-07-24_release_0000833079-24-000090.txt",
+  "chars": 26484
+ },
+ {
+  "filed": "2024-10-29",
+  "acc": "0000833079-24-000118",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307924000118/mth-20241029.htm",
+  "file": "2024-10-29_release_0000833079-24-000118.txt",
+  "chars": 26807
+ },
+ {
+  "filed": "2025-01-29",
+  "acc": "0000833079-25-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307925000009/mth-20250129.htm",
+  "file": "2025-01-29_release_0000833079-25-000009.txt",
+  "chars": 26622
+ },
+ {
+  "filed": "2025-04-23",
+  "acc": "0000833079-25-000087",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307925000087/mth-20250423.htm",
+  "file": "2025-04-23_release_0000833079-25-000087.txt",
+  "chars": 20682
+ },
+ {
+  "filed": "2025-07-23",
+  "acc": "0000833079-25-000117",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307925000117/mth-20250723.htm",
+  "file": "2025-07-23_release_0000833079-25-000117.txt",
+  "chars": 25907
+ },
+ {
+  "filed": "2025-10-28",
+  "acc": "0000833079-25-000135",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307925000135/mth-20251028.htm",
+  "file": "2025-10-28_release_0000833079-25-000135.txt",
+  "chars": 28893
+ },
+ {
+  "filed": "2026-01-28",
+  "acc": "0000833079-26-000006",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000006/mth-20260128.htm",
+  "file": "2026-01-28_release_0000833079-26-000006.txt",
+  "chars": 31826
+ },
+ {
+  "filed": "2026-04-22",
+  "acc": "0000833079-26-000103",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000103/mth-20260422.htm",
+  "file": "2026-04-22_release_0000833079-26-000103.txt",
+  "chars": 21078
+ },
+ {
+  "filed": "2026-07-29",
+  "acc": "0000833079-26-000125",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000125/mth-20260729.htm",
+  "file": "2026-07-29_release_0000833079-26-000125.txt",
+  "chars": 26560
+ },
+ {
+  "filed": "2026-10-28",
+  "acc": "0000833079-26-000133",
+  "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000133/mth-20261028.htm",
+  "file": "2026-10-28_release_0000833079-26-000133.txt",
+  "chars": 27538
+ }
+]

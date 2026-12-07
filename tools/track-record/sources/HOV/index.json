@@ -1,0 +1,93 @@
+[
+ {
+  "filed": "2023-12-05",
+  "acc": "0001437749-23-033582",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000143774923033582/hov20231201_8k.htm",
+  "file": "2023-12-05_release_0001437749-23-033582.txt",
+  "chars": 40222
+ },
+ {
+  "filed": "2024-02-22",
+  "acc": "0001753926-24-000352",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392624000352/hov-20240222.htm",
+  "file": "2024-02-22_release_0001753926-24-000352.txt",
+  "chars": 35448
+ },
+ {
+  "filed": "2024-05-22",
+  "acc": "0001753926-24-001015",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392624001015/hov-20240522.htm",
+  "file": "2024-05-22_release_0001753926-24-001015.txt",
+  "chars": 37087
+ },
+ {
+  "filed": "2024-08-22",
+  "acc": "0001753926-24-001462",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392624001462/hov-20240822.htm",
+  "file": "2024-08-22_release_0001753926-24-001462.txt",
+  "chars": 38025
+ },
+ {
+  "filed": "2024-12-05",
+  "acc": "0001753926-24-002037",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392624002037/hov-20241205.htm",
+  "file": "2024-12-05_release_0001753926-24-002037.txt",
+  "chars": 36351
+ },
+ {
+  "filed": "2025-02-24",
+  "acc": "0001753926-25-000271",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392625000271/hov-20250224.htm",
+  "file": "2025-02-24_release_0001753926-25-000271.txt",
+  "chars": 37372
+ },
+ {
+  "filed": "2025-05-20",
+  "acc": "0001753926-25-000870",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392625000870/hov-20250520.htm",
+  "file": "2025-05-20_release_0001753926-25-000870.txt",
+  "chars": 36648
+ },
+ {
+  "filed": "2025-08-21",
+  "acc": "0001753926-25-001375",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392625001375/hov-20250821.htm",
+  "file": "2025-08-21_release_0001753926-25-001375.txt",
+  "chars": 37593
+ },
+ {
+  "filed": "2025-12-04",
+  "acc": "0001753926-25-001856",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392625001856/hov-20251204.htm",
+  "file": "2025-12-04_release_0001753926-25-001856.txt",
+  "chars": 38341
+ },
+ {
+  "filed": "2026-02-25",
+  "acc": "0001753926-26-000356",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626000356/hov-20260225.htm",
+  "file": "2026-02-25_release_0001753926-26-000356.txt",
+  "chars": 37236
+ },
+ {
+  "filed": "2026-05-21",
+  "acc": "0001753926-26-000924",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626000924/hov-20260521.htm",
+  "file": "2026-05-21_release_0001753926-26-000924.txt",
+  "chars": 51753
+ },
+ {
+  "filed": "2026-08-20",
+  "acc": "0001753926-26-001568",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626001568/hov-20260820.htm",
+  "file": "2026-08-20_release_0001753926-26-001568.txt",
+  "chars": 50083
+ },
+ {
+  "filed": "2026-12-03",
+  "acc": "0001753926-26-002308",
+  "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002308/hov-20261203.htm",
+  "file": "2026-12-03_release_0001753926-26-002308.txt",
+  "chars": 53725
+ }
+]

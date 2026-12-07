@@ -1,0 +1,25 @@
+SOURCE: https://www.sec.gov/Archives/edgar/data/1576940/000157694026000005/ccs-20251231x10k.htm
+FILED: 2026-01-29 PERIOD: 2025-12-31
+MENTIONS OF 'California': 6
+
+ck Exchange under the symbol “CCS.” Since our initial public offering in 2014, we have expanded geographically through the acquisitions of other homebuilders and organic entrance into new markets. 2 Table of Contents As of December 31, 2025, we operated in the 16 states and over 45 markets depicted below: We operate within the following reportable segments for our homebuilding operations:  West (California and Washington)  Mountain (Arizona, Colorado, Nevada and Utah)  Texas  Southeast (Florida, Georgia, North Carolina, South Carolina and Tennessee)  Century Complete (Alabama, Arizona, Florida, Georgia, Indiana, Kentucky, Michigan, North Carolina, and South Carolina) Our other reportable segments include:  Financial Services, which provides mortgage, title, insurance brokerage, and e
+
+---
+
+ that market and adversely affect our business, operating results, and financial condition. For example, if the oil and gas industry is negatively impacted by declining commodity prices, climate change, legislation, or other factors, it could result in reduced demand for our homes in Texas. Our West Coast communities face restrictive regulations and environmental laws, and in states like Arizona, California, Colorado, Florida, North Carolina, and Texas, insurers have limited coverage or raised premiums due to natural disasters, making homeowners’ insurance less available or affordable. Because mortgage financing requires adequate insurance, this can reduce qualified homebuyers and home sales. In addition, local infrastructure constraints, such as limited school, road, or utility capacity, 
+
+---
+
+s, increase costs, or prevent us from building in certain markets. Additionally, new energy-efficiency standards—such as HUD’s Energy Efficient Minimum Property Standards effective May 2026—may require design changes, additional approvals, and higher construction costs, which could reduce our margins or increase our home prices, adversely affecting demand for our homes. Certain markets, including California, Washington, and parts of Texas, are particularly impacted by these risks. Legal challenges to our proposed communities by governmental authorities or private parties may also result in delays and increased expenses. We are also subject to environmental laws governing land use, pollutant discharge, hazardous materials handling, and site remediation. We may be liable for removal or clean
+
+---
+
+ralized locations, and the internet, and generally provides no option or upgrade selections. Our Century Complete brand currently has operations in nine states and is managed separately from our four geographic regions, and it is considered a separate operating segment. Accordingly, we have presented our homebuilding operations as the following reportable segments as of December 31, 2025:  West (California and Washington)  Mountain (Arizona, Colorado, Nevada and Utah)  Texas  Southeast (Florida, Georgia, North Carolina, South Carolina and Tennessee)  Century Complete (Alabama, Arizona, Florida, Georgia, Indiana, Kentucky, Michigan, North Carolina, South Carolina) We have identified our Financial Services operations, which provide mortgage, title, insurance brokerage and escrow service
+
+---
+
+4 ) ( 1.5 ) % ( 2,596 ) ( 0.7 ) % Other tax credits — — % ( 5 ) ( 0.0 ) % ( 187 ) ( 0.1 ) % Nontaxable or Nondeductible Items Executive compensation 3,136 1.6 % 6,470 1.5 % 9,507 2.7 % Other 154 0.1 % ( 535 ) ( 0.1 ) % ( 150 ) ( 0.0 ) % Other adjustments ( 1,858 ) ( 1.0 ) % ( 954 ) ( 0.2 ) % ( 1,586 ) ( 0.5 ) % Income tax expense $ 46,815 24.1 % $ 106,244 24.1 % $ 91,606 26.1 % (1) State taxes in California, Colorado, and Georgia made up the majority (greater than 50%) of the tax effect in this category. Deferred income tax assets and liabilities are recognized for the future tax consequences of temporary differences. Temporary differences arise when revenues and expenses for financial reporting are recognized for tax purposes in a different period. ASC 740 requires that a valuation allowa
+
+---
+
+ome taxes consisted of the following (in thousands): Year Ended December 31, 2025 2024 2023 U.S. Federal $ 44,500 $ 87,199 $ 58,500 State 9,177 15,185 21,880 Net cash paid for income taxes $ 53,677 $ 102,384 $ 80,380 No jurisdictions exceeded 5 percent of net cash paid for income taxes during the years ended December 31, 2025 and 2024, respectively. Net cash paid for income taxes for the state of California were $ 11.8 million and exceeded 5 percent of total income taxes paid (net of refunds) during the year ended December 31, 2023. The uncertainty provisions of ASC 740 also require the Company to recognize the impact of a tax position in its consolidated financial statements only if the technical merits of that position indicate that the position is more likely than not of being sustained
