@@ -90,7 +90,7 @@ every chat session lives in its commit history.
 ## Changes on Dec 7
 
 - **Guidance Track Record now covers all ten public builders operating in California**
-  (David's request). Added Lennar, PulteGroup, Meritage, Hovnanian, Century Communities,
+  (David's request; commit bad0e77, data run 9d81b87). Added Lennar, PulteGroup, Meritage, Hovnanian, Century Communities,
   LGI Homes and Dream Finders (in California through Beazer since Oct 20, 2026). Not
   included, checked: NVR, M/I Homes, Green Brick, Smith Douglas (no California); Tri Pointe,
   Taylor Morrison, Landsea, Beazer (no longer public). 105 new quarterly rows and 74 new
@@ -157,7 +157,7 @@ every chat session lives in its commit history.
   Finders Q4 2026 in late January to February (steps in SETUP.md). Hovnanian and Meritage
   gave no guidance for their next quarter. Verify D.R. Horton's FY24 Q4 guide against a
   verbatim transcript. The phone layout is long with ten builders (about 8,700px on the
-  board's phone view); David has rendered options for a compact phone layout to choose
-  from. Later: automatic guidance extraction (confirm the cost with David first), the land
+  board's phone view); David has three rendered options for a compact phone layout
+  (https://claude.ai/artifact/9otyHSFe65maYD2Wu943Em; A, a ranked list, recommended). Later: automatic guidance extraction (confirm the cost with David first), the land
   banker panel. Full state in the project doc
   `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`.
