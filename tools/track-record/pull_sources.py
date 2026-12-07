@@ -3,7 +3,8 @@
 Saves, for each ticker, the full text of every earnings release (the exhibit 99
 behind each Item 2.02 8-K) since SINCE, plus the California passages of the
 latest 10-K, so guidance and results can be read from the filings themselves.
-Optionally saves call transcripts listed in transcripts.json.
+Optionally saves the guidance sentences from call transcripts listed in
+transcripts.json (excerpts only, never a whole transcript).
 
 Run by .github/workflows/gtr-sources.yml (the workspace that edits this repo
 cannot reach sec.gov). Output goes to tools/track-record/sources/<TICKER>/.
@@ -103,90 +104,29 @@ def pull_transcripts():
                 with urllib.request.urlopen(req, timeout=60) as r:
                     text = fetch.strip_html(r.read(4000000).decode("utf-8", "ignore"))
                 text = re.sub(r"[ \t]+", " ", text)
-                save(tk, name, "SOURCE: %s\nCALL: %s\n\n%s\n" % (c["url"], c["call"], text))
+                save(tk, name, "SOURCE: %s\nCALL: %s\nGuidance sentences only (excerpt of a copyrighted transcript)\n\n%s\n"
+                     % (c["url"], c["call"], guidance_excerpt(text)))
                 print("  %s %s (%d chars)" % (tk, c["call"], len(text)))
             except Exception as e:
                 print("  %s %s FAILED: %s" % (tk, c["call"], e))
             time.sleep(1.5)
 
 
-HOSTS = ("fool.com", "insidermonkey.com", "finance.yahoo.com", "investing.com", "seekingalpha.com")
+GUIDE_WORDS = re.compile(r"(?i)\b(expect|guid|anticipat|project|forecast|outlook|target|reaffirm|reiterat)")
+GUIDE_TOPIC = re.compile(r"(?i)clos|deliver|gross margin|margin|revenue|homes")
 
 
-def _search(q):
-    """Web results (title, link) for a query, from DuckDuckGo's HTML page."""
-    out = []
-    for attempt in range(2):
-        try:
-            data = urllib.parse.urlencode({"q": q, "kl": "us-en"}).encode()
-            req = urllib.request.Request("https://html.duckduckgo.com/html/", data=data, headers=fetch.YAHOO_HEADERS)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                x = r.read().decode("utf-8", "ignore")
-            for href, title in re.findall(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', x, re.S):
-                m = re.search(r"uddg=([^&]+)", href)
-                out.append((fetch.strip_html(title), urllib.parse.unquote(m.group(1)) if m else href))
-            if not out:
-                print("    duckduckgo returned no results (%d bytes)%s" % (len(x), " - challenge page" if "anomaly" in x.lower() else ""))
-            break
-        except Exception as e:
-            print("    duckduckgo failed: %s" % e)
-            time.sleep(5)
-    return out
-
-
-def _get_text(url):
-    req = urllib.request.Request(url, headers=fetch.YAHOO_HEADERS)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        text = fetch.strip_html(r.read(4000000).decode("utf-8", "ignore"))
-    return re.sub(r"[ \t]+", " ", text)
-
-
-def find_transcripts():
-    """Search for and save each call listed in transcripts_wanted.json."""
-    want = json.load(open(os.path.join(ROOT, "transcripts_wanted.json")))
-    for w in want:
-        if TICKERS and w["tk"] not in TICKERS:
-            continue
-        name = "transcript_%s.txt" % w["label"].replace(" ", "_")
-        if os.path.exists(os.path.join(OUT, w["tk"], name)):
-            continue
-        q, y = w["label"].split()
-        pat = re.compile(r"%s[ -]?(?:FY)?\s?%s|%s\s+%s" % (q, y, q, y[2:]), re.I)
-        first = w["name"].split()[0].lower()
-        got = None
-        for query in ('%s %s earnings call transcript' % (w["name"], w["label"]),
-                      '%s (%s) %s earnings call transcript' % (w["name"], w["tk"], w["label"])):
-            res = _search(query)
-            print("    %d results for %r: %s" % (len(res), query, "; ".join(urllib.parse.urlparse(l).netloc + " " + t[:50] for t, l in res[:4])))
-            for title, link in res:
-                host = urllib.parse.urlparse(link).netloc.lower()
-                if not any(h in host for h in HOSTS) or first not in (title + link).lower():
-                    continue
-                if not (pat.search(title) or pat.search(link.replace("-", " "))):
-                    continue
-                try:
-                    text = _get_text(link)
-                except Exception as e:
-                    print("    %s fetch failed: %s" % (host, e))
-                    continue
-                if len(text) > 15000 and re.search(r"\bOperator\b", text):
-                    got = (link, text)
-                    break
-            if got:
-                break
-            time.sleep(2)
-        if got:
-            save(w["tk"], name, "SOURCE: %s\nCALL: %s %s (release filed %s)\n\n%s\n" % (got[0], w["tk"], w["label"], w["date"], got[1]))
-            print("  %s %s: %s (%d chars)" % (w["tk"], w["label"], got[0], len(got[1])))
-        else:
-            print("  %s %s: NOT FOUND" % (w["tk"], w["label"]))
-        time.sleep(2)
+def guidance_excerpt(text):
+    """Only the sentences that state guidance or a reported figure against it.
+    Transcripts are a transcription service's copyrighted text, so the repo keeps
+    short excerpts, never the whole call."""
+    sents = re.split(r"(?<=[.!?]) (?=[A-Z])", re.sub(r"\s+", " ", text))
+    keep = [x.strip() for x in sents if GUIDE_WORDS.search(x) and GUIDE_TOPIC.search(x) and re.search(r"\d", x)
+            and len(x) < 600]
+    return "\n".join("- " + x for x in keep[:60])
 
 
 def main():
-    if MODE == "find":
-        find_transcripts()
-        return
     if MODE in ("filings", "both"):
         tick = fetch.get_json("https://www.sec.gov/files/company_tickers.json", headers={"User-Agent": fetch.SEC_UA})
         ciks = {v["ticker"].upper(): v["cik_str"] for v in tick.values()}

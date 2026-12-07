@@ -293,19 +293,44 @@ the balance drops below $2 (`X_LOW_BALANCE` in fetch.py).
 
 ## Guidance Track Record
 
-Scores how reliably each public builder does what it tells investors. The ledger is
-`guidance.json` (hand-checked: one row per promise with the guided range, the reported
-result, both sources and a `verified` flag). Each nightly run reads it, scores every
-builder and writes the result to `data.json` under `track_record`; the method is written
-out above `pull_track_record()` in `fetch.py`. No paid API is involved: it is arithmetic on
-the ledger, so it costs nothing to run. The section renders that block on the board (after
-the Builder brief) and in the app (Builders tab) through the shared component in
-`summary.js` (`gtrHtml` builds it, `gtrMount` wires charts and the tap tooltip).
+Scores how reliably each public builder does what it tells investors. It covers every
+public homebuilder with California operations: Toll Brothers, KB Home, D.R. Horton,
+Lennar, PulteGroup, Meritage, Hovnanian, Century Communities, LGI Homes and Dream Finders
+(in California since buying Beazer, October 2026). Checked Dec 7, 2026: NVR, M/I Homes,
+Green Brick and Smith Douglas have no California operations; Tri Pointe, Taylor Morrison,
+Landsea and Beazer are no longer public.
+
+The ledger is `guidance.json` (hand-checked: one row per promise with the guided range, the
+reported result, both sources and a `verified` flag). Each nightly run reads it, scores
+every builder and writes the result to `data.json` under `track_record`; the method is
+written out above `pull_track_record()` in `fetch.py`. No paid API is involved: it is
+arithmetic on the ledger, so it costs nothing to run. The section renders that block on
+the board (after the Builder brief) and in the app (Builders tab) through the shared
+component in `summary.js` (`gtrHtml` builds it, `gtrMount` wires charts and the tap tooltip).
+
+Scoring rules worth knowing:
+- Quarters line up by the calendar quarter they end in (each row's `period_end`), since
+  fiscal years differ. Next-quarter promises are scored over the last 12 calendar quarters
+  that hold a promise, the same 12 the grids show.
+- A builder is scored on the promises it makes. A part it gives no number for (no
+  next-quarter guidance, as with Dream Finders, or no margin number, as with Century) is
+  left out and the other parts are scaled up to 100. Ranked once it has four scored
+  next-quarter promises or two finished years.
+- Margin uses the figure the company itself compares with its guide (adjusted when it says
+  so); otherwise the reported figure. Each exception is written in the row's `note`.
 
 To add a quarter when a builder reports: set `actual` (and `act_src`, `act_type`,
-`act_verified`) on that quarter's two rows (volume and margin), add the next quarter's two
-rows with the new guidance and `actual: null`, append any new full-year guide to
-`annual_guides`, and set the year's `annual_actuals` entry when a fiscal year closes. Only
-mark a figure verified once it has been checked against an SEC filing, a company release
-or a verbatim call transcript. A broken ledger shows as a board error and leaves the rest
-of the run untouched.
+`act_verified`) on that quarter's rows, add the next quarter's rows with the new guidance
+and `actual: null`, append any new full-year guide to `annual_guides`, and set the year's
+`annual_actuals` entry when a fiscal year closes. Only mark a figure verified once it has
+been checked against an SEC filing, a company release or a verbatim call transcript. A
+broken ledger shows as a board error and leaves the rest of the run untouched.
+
+Where to find the guidance: Lennar, Hovnanian, LGI, Century (full year) and Dream Finders
+print it in the earnings release; Pulte and Meritage (mostly) and Century's next-quarter
+delivery ranges are given on the call. The manual workflow **Track record source pull**
+(`.github/workflows/gtr-sources.yml`, run from the Actions tab) saves earnings releases
+from SEC EDGAR, the California passages of each 10-K, and the guidance sentences from
+transcripts listed in `tools/track-record/transcripts.json` (roic.ai addresses follow
+`/quote/TICKER/transcripts/YEAR-year/Q-quarter`) into `tools/track-record/sources/`. It
+keeps excerpts only, never a whole transcript, since transcripts are copyrighted.

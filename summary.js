@@ -538,6 +538,9 @@ function callSourceHtml(c){
 const gtrEsc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const GTR_OUT = {beat: 'beat the promise', on: 'on target', short: 'fell short', pending: 'not reported yet'};
 const gtrSgn = (v, d) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d);
+const gtrNum = (v, d, u) => v == null ? 'n/a' : v.toFixed(d) + (u || '');
+const gtrSgnN = (v, d, u) => v == null ? 'n/a' : gtrSgn(v, d) + (u || '');
+const gtrVolWord = b => b.vol_unit === 'homes' ? 'Homes' : 'Revenue';
 const GTR_METRICS = [
   {k: 'kept_pct', a: 'kept_pct', lab: 'Promises kept', u: '%', d: 0, lower: false},
   {k: 'vol_gap', a: 'vol_gap', lab: 'Volume miss', u: '%', d: 1, lower: true},
@@ -595,6 +598,10 @@ const GTR_CSS = `
 .gtr-pg{display:grid;grid-template-columns:56px repeat(4,minmax(0,1fr)) 4px repeat(4,minmax(0,1fr)) 4px repeat(4,minmax(0,1fr));gap:3px 2px;align-items:center}
 .gtr-pg .gtr-ml{font-size:12px;color:var(--g-dim)}
 .gtr-pg .gtr-sp{width:4px}
+.gtr-pg .gtr-nil{grid-column:2 / -1;font-size:11.5px;color:var(--g-dim);font-style:italic;padding:2px 0}
+.gtr-pg .gtr-yr{grid-column:span 4;font-size:10px;color:var(--g-dim);text-align:center;border-top:1px solid var(--g-line);padding-top:3px;letter-spacing:.04em}
+.gtr-none{font-size:12.5px;color:var(--g-dim);font-style:italic;margin:0}
+.gtr-basis{font-size:11px;color:var(--g-dim);line-height:1.4}
 .gtr-pg .gtr-c{display:block;width:100%;max-width:18px;aspect-ratio:1;justify-self:center;border:0;padding:0;background:none;cursor:pointer}
 .gtr-pg .gtr-c svg{display:block;width:100%;height:100%}
 .gtr-pg .gtr-c:focus-visible,.gtr-sw button:focus-visible{outline:2px solid var(--g-acc);outline-offset:2px}
@@ -648,7 +655,7 @@ function gtrGlyph(c){
 function gtrTipCell(b, m, c){
   const lab = m === 'volume' ? b.vol_label : 'Gross margin';
   const g = c.gap != null ? ' (' + GTR_OUT[c.out] + ', ' + (m === 'volume' ? gtrSgn(c.gap, 1) + '%' : gtrSgn(c.gap, 2) + ' pt') + ')' : ' (' + GTR_OUT[c.out] + ')';
-  return '<b>' + gtrEsc(b.name) + ' &middot; ' + gtrEsc(c.fq) + '</b><br>' + gtrEsc(lab) + '<br>Promised ' + gtrEsc(c.promised)
+  return '<b>' + gtrEsc(b.name) + ' &middot; ' + gtrEsc(c.fq) + '</b>' + (c.pe ? ' <span style="opacity:.75">(ended ' + gtrEsc(c.pe) + ')</span>' : '') + '<br>' + gtrEsc(lab) + '<br>Promised ' + gtrEsc(c.promised)
     + '<br>Reported ' + gtrEsc(c.reported) + gtrEsc(g) + '<span class="gtr-s">Promise: ' + gtrEsc(c.src_g)
     + (c.src_a ? '<br>Result: ' + gtrEsc(c.src_a) : '') + (c.ver ? '' : '<br>Source check pending. ' + gtrEsc(c.note)) + '</span>';
 }
@@ -657,19 +664,27 @@ function gtrLegend(){
   return '<div class="gtr-legend"><span>' + g('beat') + 'Beat the promise</span><span>' + g('on') + 'On target</span><span>' + g('short')
     + 'Fell short</span><span>' + g('pending') + 'Not reported yet</span><span>' + gtrGlyph({out: 'pending', ver: false}).replace('stroke-dasharray="3 2.5"', 'stroke="none"') + 'Source check pending</span></div>';
 }
-function gtrGrid(b){
+function gtrGrid(b, T){
+  if(!b.promises && !(b.rows.volume || []).some(Boolean)) return '<p class="gtr-none">Gives no next-quarter guidance. Scored on its full-year forecasts below.</p>';
   let h = '<div class="gtr-pg">';
   ['volume', 'margin'].forEach(m => {
-    h += '<span class="gtr-ml">' + (m === 'volume' ? (b.vol_unit === 'usd_b' ? 'Revenue' : 'Homes') : 'Margin') + '</span>';
-    (b.rows[m] || []).forEach((c, i) => {
+    const cells = b.rows[m] || [];
+    h += '<span class="gtr-ml">' + (m === 'volume' ? gtrVolWord(b) : 'Margin') + '</span>';
+    if(!cells.some(Boolean)){ h += '<span class="gtr-nil">' + (m === 'margin' ? 'No numeric margin guidance' : 'No next-quarter guidance') + '</span>'; return; }
+    cells.forEach((c, i) => {
       if(i && i % 4 === 0) h += '<span class="gtr-sp"></span>';
       h += c ? '<button type="button" class="gtr-c" data-gtr-tip="' + gtrEsc(gtrTipCell(b, m, c)) + '" aria-label="' + gtrEsc(b.name + ' ' + c.fq + ' ' + m + ': ' + GTR_OUT[c.out]) + '">' + gtrGlyph(c) + '</button>' : '<span></span>';
     });
   });
+  const yl = (T && T.col_labels) || [];
+  if(yl.length){
+    h += '<span></span>';
+    for(let g = 0; g < yl.length; g += 4){ if(g) h += '<span class="gtr-sp"></span>'; h += '<span class="gtr-yr">' + gtrEsc(yl[g].q === 1 ? yl[g].y : yl[g].y + ' Q' + yl[g].q + '+') + '</span>'; }
+  }
   return h + '</div>';
 }
 function gtrBar(b){
-  const p = b.parts, q = +(p.volume + p.margin).toFixed(1);
+  const p = {kept: b.parts.kept || 0, volume: b.parts.volume || 0, margin: b.parts.margin || 0, full_year: b.parts.full_year || 0}, q = +(p.volume + p.margin).toFixed(1);
   const seg = (cls, v, lab) => v > 0 ? '<i class="' + cls + '" style="width:' + v + '%" title="' + gtrEsc(lab + ': ' + v.toFixed(1) + ' points') + '">' + (v >= 7 ? v.toFixed(0) : '') + '</i>' : '';
   return '<div class="gtr-bar" role="img" aria-label="' + gtrEsc(b.name + ' index ' + b.score + ': kept ' + p.kept + ', close each quarter ' + q + ', full-year ' + p.full_year) + '">'
     + seg('gtr-k', p.kept, 'Kept the promise') + seg('gtr-q', q, 'Close each quarter') + seg('gtr-f', p.full_year, 'Full-year forecast held') + '</div>';
@@ -696,7 +711,7 @@ function gtrTiles(T){
   B.forEach(b => {
     const dv = b.score - A.score;
     h += '<div class="gtr-box gtr-tile"><div class="gtr-top"><span class="gtr-t">' + gtrEsc(b.name) + '</span><span class="gtr-rank">#' + b.rank + ' of ' + n + '</span></div>'
-      + '<div class="gtr-big">' + b.score.toFixed(1) + '<small>index</small></div>'
+      + '<div class="gtr-big">' + b.score.toFixed(1) + '<small>index</small></div>' + (b.basis ? '<div class="gtr-basis">' + gtrEsc(b.basis) + '</div>' : '')
       + '<div class="gtr-vs" style="color:' + (dv >= 0 ? 'var(--g-acc)' : 'var(--g-dim)') + '">' + gtrSgn(dv, 1) + ' vs the ' + n + '-builder average of ' + A.score.toFixed(1) + '</div>'
       + '<div class="gtr-pos" aria-hidden="true">' + B.filter(o => o !== b).map(o => '<i style="left:' + o.score + '%"></i>').join('')
       + '<em style="left:' + A.score + '%"></em><b style="left:' + b.score + '%"></b><span style="left:0">0</span><span style="right:0">100</span></div>'
@@ -706,30 +721,31 @@ function gtrTiles(T){
   h += '<div class="gtr-box gtr-tile gtr-avg"><div class="gtr-top"><span class="gtr-t">' + n + '-builder average</span><span class="gtr-rank">composite</span></div><div class="gtr-big">' + A.score.toFixed(1) + '<small>index</small></div>'
     + '<div class="gtr-vs" style="color:var(--g-dim)">' + A.kept_pct + '% of all promises kept</div><dl class="gtr-rel">'
     + GTR_METRICS.slice(1).map(m => A[m.a] == null ? '' : '<div><dt>' + m.lab + '</dt><dd>' + A[m.a].toFixed(m.d) + m.u + '</dd></div>').join('')
-    + '</dl><div class="gtr-foot"><span>Becomes the full composite as the other builders are added.</span></div></div>';
+    + '</dl><div class="gtr-foot"><span>Builders with no number for a part are averaged without it.</span></div></div>';
   return h + '</div>';
 }
 function gtrCards(T){
-  return gtrLegend() + '<div class="gtr-cards">' + T.builders.map(b => '<article class="gtr-box gtr-card"><div class="gtr-top"><div><div class="gtr-nm">' + gtrEsc(b.name) + '</div><div class="gtr-src">Kept '
-    + b.kept + ' of ' + b.promises + ' &middot; ' + gtrEsc(b.label) + '</div></div><div class="gtr-val"><b>' + b.score.toFixed(1) + '</b><small>index of 100</small></div></div>'
-    + gtrGrid(b) + gtrBar(b) + '<div class="gtr-lab">Full-year forecast, first guide to final</div>' + gtrFyBars(b)
-    + '<div class="gtr-read">' + gtrEsc(b.finding) + '</div><div class="gtr-foot"><span>FY ends ' + gtrEsc(b.fye) + '</span><span>' + T.builders.length + '-builder avg ' + T.avg.score.toFixed(1) + '</span></div></article>').join('')
+  return gtrLegend() + '<div class="gtr-cards">' + T.builders.map(b => '<article class="gtr-box gtr-card"><div class="gtr-top"><div><div class="gtr-nm">' + gtrEsc(b.name) + '</div><div class="gtr-src">'
+    + (b.promises ? 'Kept ' + b.kept + ' of ' + b.promises + ' &middot; ' : '') + gtrEsc(b.label) + '</div></div><div class="gtr-val"><b>' + b.score.toFixed(1) + '</b><small>index of 100</small></div></div>'
+    + gtrGrid(b, T) + gtrBar(b) + '<div class="gtr-lab">Full-year forecast, first guide to final</div>' + gtrFyBars(b)
+    + '<div class="gtr-read">' + gtrEsc(b.finding) + '</div><div class="gtr-foot"><span>FY ends ' + gtrEsc(b.fye) + (b.note ? ' &middot; ' + gtrEsc(b.note) : '') + '</span><span>' + T.builders.length + '-builder avg ' + T.avg.score.toFixed(1) + '</span></div></article>').join('')
     + '</div><div style="margin-top:12px">' + GTR_SCORE_LEGEND + '</div>';
 }
 function gtrAnalyst(T){
   const B = T.builders;
   const btns = (id, extra) => '<div class="gtr-sw" data-gtr-sw="' + id + '">' + B.map((b, i) => '<button type="button" data-v="' + i + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + gtrEsc(b.name) + '</button>').join('') + '</div>' + (extra || '');
   let h = '<div class="gtr-blk"><div class="gtr-subh">The numbers behind the index</div><div class="gtr-tbl"><table><thead><tr><th>Builder</th><th class="gtr-n">Index</th><th class="gtr-n">Kept pts</th><th class="gtr-n">Quarter pts</th><th class="gtr-n">Full-year pts</th><th class="gtr-n">Met or beaten</th><th class="gtr-n">Beat / on / short</th><th class="gtr-n">Volume miss</th><th class="gtr-n">Margin miss</th><th class="gtr-n">Lean, volume</th><th class="gtr-n">Lean, margin</th><th>Full-year gap by year</th></tr></thead><tbody>'
-    + B.map(b => '<tr><td>' + gtrEsc(b.name) + '</td><td class="gtr-n">' + b.score.toFixed(1) + '</td><td class="gtr-n">' + b.parts.kept.toFixed(1) + '</td><td class="gtr-n">' + (b.parts.volume + b.parts.margin).toFixed(1)
-      + '</td><td class="gtr-n">' + b.parts.full_year.toFixed(1) + '</td><td class="gtr-n">' + b.kept + ' of ' + b.promises + '</td><td class="gtr-n">' + b.beat + ' / ' + b.on + ' / ' + b.short
-      + '</td><td class="gtr-n">' + b.vol_gap.toFixed(1) + '%</td><td class="gtr-n">' + b.gm_gap.toFixed(2) + ' pt</td><td class="gtr-n">' + gtrSgn(b.lean_vol, 1) + '%</td><td class="gtr-n">' + gtrSgn(b.lean_gm, 2) + ' pt</td><td>'
-      + b.fy.map(f => gtrEsc(f.fy) + ' ' + gtrSgn(f.gap, 1) + '%' + (f.open ? ' open' : '')).join(', ') + '</td></tr>').join('') + '</tbody></table></div></div>';
+    + B.map(b => { const qp = b.parts.volume == null && b.parts.margin == null ? null : (b.parts.volume || 0) + (b.parts.margin || 0); return '<tr><td>' + gtrEsc(b.name) + '</td><td class="gtr-n">' + b.score.toFixed(1) + '</td><td class="gtr-n">' + gtrNum(b.parts.kept, 1) + '</td><td class="gtr-n">' + gtrNum(qp, 1)
+      + '</td><td class="gtr-n">' + gtrNum(b.parts.full_year, 1) + '</td><td class="gtr-n">' + (b.promises ? b.kept + ' of ' + b.promises : 'n/a') + '</td><td class="gtr-n">' + (b.promises ? b.beat + ' / ' + b.on + ' / ' + b.short : 'n/a')
+      + '</td><td class="gtr-n">' + gtrNum(b.vol_gap, 1, '%') + '</td><td class="gtr-n">' + gtrNum(b.gm_gap, 2, ' pt') + '</td><td class="gtr-n">' + gtrSgnN(b.lean_vol, 1, '%') + '</td><td class="gtr-n">' + gtrSgnN(b.lean_gm, 2, ' pt') + '</td><td>'
+      + b.fy.map(f => gtrEsc(f.fy) + ' ' + gtrSgn(f.gap, 1) + '%' + (f.open ? ' open' : '')).join(', ') + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
   h += '<div class="gtr-blk"><div class="gtr-subh">Promised range against the result</div>' + btns('rc-b', '<div class="gtr-sw" data-gtr-sw="rc-m"><button type="button" data-v="volume" aria-pressed="true">Homes or revenue</button><button type="button" data-v="margin" aria-pressed="false">Gross margin</button></div>')
-    + '<div class="gtr-fig" data-gtr-rc="0:volume"></div><p class="gtr-note">Band: the promised range (a tick where the builder gave a single number). Dot: the reported result, gold above, slate inside, hollow below. Tap a quarter for its sources.</p></div>';
+    + '<div class="gtr-fig" data-gtr-rc="0:volume"></div><p class="gtr-note">Band: the promised range (a tick where the builder gave a single number). Dot: the reported result, gold above, slate inside, hollow below. Quarters are labeled by the calendar quarter they end in. Tap a quarter for its sources.</p></div>';
   h += '<div class="gtr-blk"><div class="gtr-subh">How each full-year forecast moved</div>' + btns('fp-b') + '<div class="gtr-fig" data-gtr-fp="0"></div><p class="gtr-note">Each line is one fiscal year: the forecast midpoint after every update, as a change from the first forecast, ending at the final count. A hollow end means the year is still open.</p></div>';
   h += '<div class="gtr-blk"><div class="gtr-subh">Every promise and its source</div><details class="gtr-all"><summary>Show all ' + T.ledger.length + ' promises</summary><div class="gtr-tbl"><table><thead><tr><th>Builder</th><th>Quarter</th><th>Metric</th><th>Promised</th><th>Reported</th><th>Promise source</th><th>Result source</th><th>Checked</th></tr></thead><tbody>'
     + T.ledger.map(r => '<tr>' + r.map((v, j) => '<td' + (j === 3 || j === 4 ? ' class="gtr-n"' : '') + '>' + gtrEsc(v) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div></details></div>';
   h += '<div class="gtr-blk gtr-method"><div class="gtr-subh">How the index works</div><p>Index = 40 &times; share of promises met or beaten + 20 &times; volume accuracy + 20 &times; margin accuracy + 20 &times; full-year accuracy. Volume accuracy is 1 minus the average miss from the promised midpoint over 10%; margin accuracy is 1 minus the average miss over 1.0 point; full-year accuracy compares the first full-year forecast with the final count, finished years only. A beat counts as a miss in the accuracy terms, so guiding low on purpose costs points; the signed average (lean) is shown on its own so that habit stays visible.</p>'
+    + '<p>Builders guide different things. Where a builder gives no number for a part (no next-quarter guidance, or no margin figure), that part is left out and the rest are scaled up to 100, so each builder is judged on the promises it actually makes; its card says when that applies. Fiscal years differ, so quarters are lined up by the calendar quarter they end in, and next-quarter promises are scored over the last 12 calendar quarters shown in the grids. A builder is ranked once it has four scored next-quarter promises or two finished years. The set is every public homebuilder with California operations.</p>'
     + '<p>Every figure comes from an SEC filing, a company release or a verbatim call transcript; ' + T.unverified + ' of ' + T.ledger.length + ' rows still await a primary-source check and are marked. The data is <code>guidance.json</code> in the board’s repository, checked ' + gtrEsc(T.updated) + '. Operating guidance only: not a stock call and not investment advice.</p></div>';
   return h;
 }
@@ -744,18 +760,19 @@ function gtrHtml(opts){
     + '<div class="gtr-blk"><div class="gtr-subh">How the builders compare</div>' + gtrTiles(T) + '</div>'
     + '<div class="gtr-blk"><div class="gtr-subh">Builder by builder</div>' + gtrCards(T) + '</div>'
     + '<details class="gtr-more"><summary>For the analysts: the full data</summary><div style="padding-top:8px">' + gtrAnalyst(T) + '</div></details>'
-    + '<p class="gtr-note" style="margin-top:18px">Land bankers come next: Millrose (an AFFO run rate) and Forestar (lots delivered and revenue), scored on their own promises with their own average.</p></div>';
+    + '<p class="gtr-note" style="margin-top:18px">Covers every public homebuilder with California operations. Land bankers come next: Millrose (an AFFO run rate) and Forestar (lots delivered and revenue), scored on their own promises with their own average.</p></div>';
 }
 
 function gtrRange(el){
   const T = D.track_record, [bi, m] = el.dataset.gtrRc.split(':'), b = T.builders[+bi]; if(!b) return;
   const cs = (b.rows[m] || []).map((c, i) => c ? Object.assign({i}, c) : null).filter(Boolean);
-  const W = el.clientWidth, H = el.clientHeight; if(!W || !H || !cs.length) return;
+  const W = el.clientWidth, H = el.clientHeight; if(!W || !H) return;
+  if(!cs.length){ el.innerHTML = '<p class="gtr-none" style="padding-top:90px;text-align:center">' + gtrEsc(b.name) + (m === 'margin' ? ' gives no numeric margin guidance.' : ' gives no next-quarter guidance.') + '</p>'; return; }
   const nc = b.rows[m].length, small = W < 520, L = small ? 34 : 46, R = 8, T0 = 10, Bm = 22;
   const vals = cs.flatMap(c => [c.lo, c.hi, c.act]).filter(v => v != null);
   let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * .12 || 1; lo -= pad; hi += pad;
   const cw = (W - L - R) / nc, x = i => L + (i + .5) * cw, y = v => T0 + (hi - v) / (hi - lo) * (H - T0 - Bm);
-  const fv = v => m === 'margin' ? v.toFixed(1) + '%' : (b.vol_unit === 'usd_b' ? '$' + v.toFixed(2) + 'B' : (v / 1000).toFixed(1) + 'k');
+  const fv = v => m === 'margin' ? v.toFixed(1) + '%' : (b.vol_unit === 'usd_b' ? '$' + v.toFixed(2) + 'B' : b.vol_unit === 'usd_m' ? '$' + v.toFixed(0) + 'M' : (v / 1000).toFixed(1) + 'k');
   let s = '';
   for(let k = 0; k <= 3; k++){ const v = lo + (hi - lo) * k / 3; s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--g-line)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + fv(v) + '</text>'; }
   const bw = Math.max(6, cw * .5);
@@ -768,7 +785,7 @@ function gtrRange(el){
       s += '<circle cx="' + cx + '" cy="' + y(c.act) + '" r="' + (small ? 4.5 : 5.5) + '" fill="' + f + '" stroke="' + (c.out === 'beat' ? 'var(--g-panel)' : 'var(--g-paper)') + '" stroke-width="' + (c.out === 'beat' ? 2 : 1.6) + '"/>';
     }
     s += '<rect x="' + (cx - cw / 2) + '" y="' + T0 + '" width="' + cw + '" height="' + (H - T0 - Bm) + '" fill="transparent" data-gtr-tip="' + gtrEsc(gtrTipCell(b, m, c)) + '"/>';
-    const yy = c.fq.slice(2, 4), qq = c.fq.slice(-2), lab = cw >= 66 ? 'FY ' + yy + ' ' + qq : qq + ' ’' + yy;
+    const cl = (T.col_labels || [])[c.i] || {y: '', q: ''}, lab = cw >= 66 ? 'Q' + cl.q + ' ' + cl.y : 'Q' + cl.q + ' ’' + String(cl.y).slice(2);
     if(cw >= 40 || c.i % 2 === 0) s += '<text x="' + cx + '" y="' + (H - 6) + '" text-anchor="middle">' + lab + '</text>';
   });
   el.innerHTML = '<svg role="img" aria-label="' + gtrEsc(b.name + ' ' + m + ': promised ranges and results') + '">' + s + '</svg>';

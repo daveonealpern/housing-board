@@ -2665,9 +2665,18 @@ def narrative_for_page(state):
 #       + 20 x margin accuracy   (1 - avg miss in points / 1.0 pt)
 #       + 20 x full-year accuracy (1 - avg |final - first full-year midpoint| / 10%, finished years)
 # A beat counts as a miss in the accuracy terms; the signed average (lean) is reported apart.
+#
+# Builders guide different things. A part a builder gives no guidance for (no
+# next-quarter numbers, or no margin number) is left out and the remaining parts
+# are scaled up to 100, so each builder is scored on the promises it actually makes.
+# Fiscal years differ (Toll ends in October, Pulte in December), so quarters are
+# lined up by the calendar quarter they end in. The window is the last 12 calendar
+# quarters that hold a promise; next-quarter promises outside it are not scored.
 # ---------------------------------------------------------------------------
 GUIDANCE_PATH = os.environ.get("GUIDANCE_PATH", "guidance.json")
-GTR_COLS = 12   # quarters shown in each builder's promise grid
+GTR_COLS = 12   # calendar quarters shown in each builder's promise grid, and scored
+GTR_WEIGHTS = {"kept": 40, "volume": 20, "margin": 20, "full_year": 20}
+_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
 def _gtr_outcome(lo, hi, act):
@@ -2681,6 +2690,8 @@ def _gtr_fmt(v, unit):
         return "{:,.0f}".format(v)
     if unit == "usd_b":
         return ("$%.3fB" % v) if round(v, 2) != v else ("$%.2fB" % v)
+    if unit == "usd_m":
+        return ("$%.0fM" % v) if round(v) == v else ("$%.1fM" % v)
     return ("%.2f" % v).rstrip("0").rstrip(".") + "%"
 
 
@@ -2688,14 +2699,19 @@ def _gtr_range(lo, hi, unit):
     return _gtr_fmt(lo, unit) if lo == hi else "%s to %s" % (_gtr_fmt(lo, unit), _gtr_fmt(hi, unit))
 
 
-def _gtr_fq_key(fq):
-    m = re.match(r"FY(\d+) Q(\d)", fq)
-    return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+def _gtr_cq(period_end):
+    """Calendar quarter a fiscal quarter ends in, e.g. '2024-01' -> '2024 Q1'."""
+    y, m = int(period_end[:4]), int(period_end[5:7])
+    return "%d Q%d" % (y, (m - 1) // 3 + 1)
+
+
+def _gtr_pe(period_end):
+    return "%s %s" % (_MON[int(period_end[5:7]) - 1], period_end[:4])
 
 
 def _gtr_company(L, tk, cols):
     co = L["companies"][tk]
-    q = [r for r in L["quarters"] if r["co"] == tk]
+    q = [r for r in L["quarters"] if r["co"] == tk and _gtr_cq(r["period_end"]) in cols]
     done = [r for r in q if r["actual"] is not None]
     cnt = {"beat": 0, "on": 0, "short": 0}
     gaps = {"volume": [], "margin": []}
@@ -2715,18 +2731,17 @@ def _gtr_company(L, tk, cols):
             signed[r["metric"]].append(gap)
         else:
             o = "pending"
-        if r["fq"] in cols:
-            rows[r["metric"]][cols.index(r["fq"])] = {
-                "fq": r["fq"], "lo": r["lo"], "hi": r["hi"], "act": r["actual"], "out": o,
-                "gap": None if gap is None else round(gap, 1 if r["metric"] == "volume" else 2),
-                "promised": _gtr_range(r["lo"], r["hi"], unit),
-                "reported": _gtr_fmt(r["actual"], unit) if r["actual"] is not None else "not reported yet",
-                "src_g": r.get("guide_src") or "", "src_a": r.get("act_src") or "",
-                "ver": bool(r.get("guide_verified") and (r["actual"] is None or r.get("act_verified"))),
-                "note": r.get("note", "")}
+        rows[r["metric"]][cols.index(_gtr_cq(r["period_end"]))] = {
+            "fq": r["fq"], "pe": _gtr_pe(r["period_end"]), "lo": r["lo"], "hi": r["hi"], "act": r["actual"], "out": o,
+            "gap": None if gap is None else round(gap, 1 if r["metric"] == "volume" else 2),
+            "promised": _gtr_range(r["lo"], r["hi"], unit),
+            "reported": _gtr_fmt(r["actual"], unit) if r["actual"] is not None else "not reported yet",
+            "src_g": r.get("guide_src") or "", "src_a": r.get("act_src") or "",
+            "ver": bool(r.get("guide_verified") and (r["actual"] is None or r.get("act_verified"))),
+            "note": r.get("note", "")}
     avg = lambda xs: sum(xs) / len(xs) if xs else 0.0
     n = len(done)
-    hit = (cnt["beat"] + cnt["on"]) / n if n else 0.0
+    hit = (cnt["beat"] + cnt["on"]) / n if n else None
     aunit = co["annual"]["unit"]
     fy = []
     for a in sorted([a for a in L["annual_actuals"] if a["co"] == tk], key=lambda a: a["fy"]):
@@ -2748,43 +2763,81 @@ def _gtr_company(L, tk, cols):
     fy_gap = avg([abs(f.pop("gap_raw")) for f in closed])   # unrounded; display values stay rounded
     for f in fy:
         f.pop("gap_raw", None)
-    vol_gap, gm_gap = avg(gaps["volume"]), avg(gaps["margin"])
-    parts = {"kept": 40 * hit, "volume": 20 * max(0.0, 1 - vol_gap / 10),
-             "margin": 20 * max(0.0, 1 - gm_gap / 1.0), "full_year": 20 * max(0.0, 1 - fy_gap / 10)}
-    lean_v, lean_g = avg(signed["volume"]), avg(signed["margin"])
-    if n and cnt["short"] / n >= 0.30:
+    vol_gap = avg(gaps["volume"]) if gaps["volume"] else None
+    gm_gap = avg(gaps["margin"]) if gaps["margin"] else None
+    raw = {"kept": None if hit is None else 40 * hit,
+           "volume": None if vol_gap is None else 20 * max(0.0, 1 - vol_gap / 10),
+           "margin": None if gm_gap is None else 20 * max(0.0, 1 - gm_gap / 1.0),
+           "full_year": 20 * max(0.0, 1 - fy_gap / 10) if closed else None}
+    have = [k for k, v in raw.items() if v is not None]
+    scale = 100.0 / sum(GTR_WEIGHTS[k] for k in have) if have else 0.0
+    parts = {k: (None if raw[k] is None else raw[k] * scale) for k in raw}   # each part's share of the 100
+    lean_v = avg(signed["volume"]) if signed["volume"] else None
+    lean_g = avg(signed["margin"]) if signed["margin"] else None
+    missing = [k for k in GTR_WEIGHTS if raw[k] is None]
+    if not n:
+        basis = "Scored on full-year forecasts only: no next-quarter guidance"
+    elif "margin" in missing and "full_year" in missing:
+        basis = "Scored on next-quarter volume only"
+    elif "margin" in missing:
+        basis = "No numeric margin guidance: scored on volume and full-year forecasts"
+    elif "full_year" in missing:
+        basis = "No finished full-year forecast yet: scored on next-quarter promises"
+    else:
+        basis = ""
+    if not n:
+        label = "Full-year guide only"
+    elif cnt["short"] / n >= 0.30:
         label = "Misses often"
-    elif n and cnt["beat"] / n >= 0.5 and lean_v > 0 and lean_g > 0:
+    elif cnt["beat"] / n >= 0.5 and (lean_v or 0) > 0 and (lean_g is None or lean_g > 0):
         label = "Guides conservatively"
     else:
         label = "Close to the line"
     vlab = co["volume"]["label"].lower()
-    if cnt["short"] == 0:
-        finding = ("Never fell short. Beat its margin promise in %d of %d quarters, by %.1f points on average: "
-                   "a reliable floor, a conservative number." % (by_metric["margin"]["beat"],
-                   sum(by_metric["margin"].values()), abs(lean_g)))
+    pr = lambda v: _gtr_fmt(v, aunit)
+    sgn = lambda v, d: (("%+." + str(d) + "f") % v).replace("-", "−")
+    if not n:
+        finding = ("Gives no next-quarter numbers. Its first full-year forecast was off by %.1f%% on average: %s."
+                   % (fy_gap, ", ".join("%s %s%%" % (f["fy"], sgn(f["gap"], 1)) for f in closed))) if closed else \
+                  "Gives no next-quarter numbers and has no finished full-year forecast yet."
+    elif cnt["short"] == 0:
+        if lean_g is not None:
+            finding = ("Never fell short. Beat its margin promise in %d of %d quarters, by %.1f points on average: "
+                       "a reliable floor, a conservative number." % (by_metric["margin"]["beat"],
+                       sum(by_metric["margin"].values()), abs(lean_g)))
+        else:
+            finding = "Never fell short on its %d %s promises." % (n, vlab)
     elif label == "Misses often":
-        finding = ("Fell short on %d of %d promises, %d on %s and %d on margin. Its margin calls average out "
-                   "almost exactly (%s points)." % (cnt["short"], n, by_metric["volume"]["short"], vlab,
-                   by_metric["margin"]["short"], ("%+.2f" % lean_g).replace("-", "−")))
+        finding = "Fell short on %d of %d promises" % (cnt["short"], n)
+        if lean_g is not None:
+            finding += (", %d on %s and %d on margin. Its margin calls average %s points against the midpoint."
+                        % (by_metric["volume"]["short"], vlab, by_metric["margin"]["short"], sgn(lean_g, 2)))
+        else:
+            finding += ", all on %s; it gives no margin number." % vlab
     elif closed:
         w = max(closed, key=lambda f: abs(f["gap"]))
-        pr = (lambda v: "$%.2fB" % v) if aunit == "usd_b" else (lambda v: "{:,.0f}".format(v))
-        finding = ("Closest on the next quarter (off %.1f%% on %s, %.1f points on margin), but its full-year "
-                   "forecast slid: %s started at a %s midpoint and ended at %s, %.0f%% %s."
-                   % (vol_gap, vlab, gm_gap, w["fy"], pr(w["first_mid"]), pr(w["final_v"]), abs(w["gap"]),
-                      "lower" if w["gap"] < 0 else "higher"))
+        near = "%.1f%% on %s" % (vol_gap or 0, vlab) + (" and %.1f points on margin" % gm_gap if gm_gap is not None else "")
+        finding = ("Next-quarter results landed %s from the promised midpoint, on average. Its biggest full-year "
+                   "miss: %s started at a %s midpoint and ended at %s, %.0f%% %s." % (near, w["fy"], pr(w["first_mid"]),
+                   pr(w["final_v"]), abs(w["gap"]), "lower" if w["gap"] < 0 else "higher"))
     else:
         finding = "Kept %d of %d promises." % (cnt["beat"] + cnt["on"], n)
-    return {"co": tk, "name": co["name"], "fye": co["fye"], "vol_label": co["volume"]["label"],
-            "vol_unit": co["volume"]["unit"], "gm_label": co["margin"]["label"],
-            "score": round(sum(parts.values()), 1), "parts": {k: round(v, 1) for k, v in parts.items()},
+    rnd = lambda v, d: None if v is None else round(v, d)
+    return {"co": tk, "name": co["name"], "fye": co["fye"], "note": co.get("note", ""),
+            "vol_label": co["volume"]["label"], "vol_unit": co["volume"]["unit"], "gm_label": co["margin"]["label"],
+            "score": round(sum(v for v in parts.values() if v is not None), 1),
+            "parts": {k: rnd(v, 1) for k, v in parts.items()}, "basis": basis,
             "promises": n, "beat": cnt["beat"], "on": cnt["on"], "short": cnt["short"],
-            "kept": cnt["beat"] + cnt["on"], "kept_pct": round(100.0 * hit, 1),
-            "vol_gap": round(vol_gap, 2), "gm_gap": round(gm_gap, 2),
-            "lean_vol": round(lean_v, 2), "lean_gm": round(lean_g, 2),
-            "fy_avg_gap": round(fy_gap, 1) if closed else None,
+            "kept": cnt["beat"] + cnt["on"], "kept_pct": rnd(None if hit is None else 100.0 * hit, 1),
+            "vol_gap": rnd(vol_gap, 2), "gm_gap": rnd(gm_gap, 2),
+            "lean_vol": rnd(lean_v, 2), "lean_gm": rnd(lean_g, 2),
+            "fy_avg_gap": round(fy_gap, 1) if closed else None, "fy_closed": len(closed),
             "label": label, "finding": finding, "rows": rows, "fy": fy}
+
+
+def _gtr_col_label(c):
+    y, qn = c.split(" Q")
+    return {"y": y, "q": int(qn)}
 
 
 def pull_track_record():
@@ -2794,41 +2847,49 @@ def pull_track_record():
     except FileNotFoundError:
         return None
     try:
-        fqs = sorted({r["fq"] for r in L["quarters"]}, key=_gtr_fq_key)
-        cols = fqs[-GTR_COLS:]
+        cols = sorted({_gtr_cq(r["period_end"]) for r in L["quarters"]})[-GTR_COLS:]
         builders = [_gtr_company(L, tk, cols) for tk, c in L["companies"].items()
                     if c.get("group", "builder") == "builder"]
-        builders = [b for b in builders if b["promises"]]
+        # Ranked only with enough evidence: four scored next-quarter promises or two finished years.
+        builders = [b for b in builders if b["promises"] >= 4 or b["fy_closed"] >= 2]
         builders.sort(key=lambda b: -b["score"])
         for i, b in enumerate(builders):
             b["rank"] = i + 1
         n = len(builders)
+        mean = lambda xs: sum(xs) / len(xs) if xs else None
+        vg = [b["vol_gap"] for b in builders if b["vol_gap"] is not None]
+        gg = [b["gm_gap"] for b in builders if b["gm_gap"] is not None]
         fyg = [b["fy_avg_gap"] for b in builders if b["fy_avg_gap"] is not None]
         tot = sum(b["promises"] for b in builders)
-        avg = {"score": round(sum(b["score"] for b in builders) / n, 1) if n else None,
+        avg = {"score": round(mean([b["score"] for b in builders]), 1) if n else None,
                "kept_pct": round(100.0 * sum(b["kept"] for b in builders) / tot) if tot else None,
-               "vol_gap": round(sum(b["vol_gap"] for b in builders) / n, 1) if n else None,
-               "gm_gap": round(sum(b["gm_gap"] for b in builders) / n, 2) if n else None,
-               "fy_gap": round(sum(fyg) / len(fyg), 1) if fyg else None}
+               "vol_gap": round(mean(vg), 1) if vg else None,
+               "gm_gap": round(mean(gg), 2) if gg else None,
+               "fy_gap": round(mean(fyg), 1) if fyg else None}
         headline = ""
         if n >= 2:
             best, worst = builders[0], builders[-1]
-            kept = ("kept all %d promises" % best["promises"]) if best["short"] == 0 else \
-                   ("kept %d of %d promises" % (best["kept"], best["promises"]))
-            headline = "%s %s. %s fell short on %d of %d." % (best["name"], kept, worst["name"],
-                                                             worst["short"], worst["promises"])
+            kept = ("kept all %d of its next-quarter promises" % best["promises"]) if best["short"] == 0 else \
+                   ("kept %d of %d next-quarter promises" % (best["kept"], best["promises"]))
+            if worst["promises"]:
+                tail = "%s trails at %.1f, short on %d of %d." % (worst["name"], worst["score"], worst["short"],
+                                                                  worst["promises"])
+            else:
+                tail = "%s trails at %.1f on full-year forecasts alone." % (worst["name"], worst["score"])
+            headline = "%s leads at %.1f and %s. %s" % (best["name"], best["score"], kept, tail)
         ledger = []
         names = {tk: c["name"] for tk, c in L["companies"].items()}
-        for q in sorted(L["quarters"], key=lambda q: (q["co"], q["period_end"], q["metric"])):
+        for q in sorted([q for q in L["quarters"] if _gtr_cq(q["period_end"]) in cols],
+                        key=lambda q: (names[q["co"]], q["period_end"], q["metric"])):
             unit = L["companies"][q["co"]][q["metric"]]["unit"]
             ok = q.get("guide_verified") and (q["actual"] is None or q.get("act_verified"))
-            ledger.append([names[q["co"]], q["fq"],
-                           "Homes" if unit == "homes" else ("Revenue" if unit == "usd_b" else "Margin"),
+            ledger.append([names[q["co"]], q["fq"] + " (" + _gtr_pe(q["period_end"]) + ")",
+                           "Homes" if unit == "homes" else ("Revenue" if unit.startswith("usd") else "Margin"),
                            _gtr_range(q["lo"], q["hi"], unit),
                            _gtr_fmt(q["actual"], unit) if q["actual"] is not None else "pending",
                            q.get("guide_src") or "", q.get("act_src") or "", "yes" if ok else "check"])
-        out = {"updated": L.get("updated"), "cols": cols, "builders": builders, "avg": avg,
-               "headline": headline, "ledger": ledger,
+        out = {"updated": L.get("updated"), "cols": cols, "col_labels": [_gtr_col_label(c) for c in cols],
+               "builders": builders, "avg": avg, "headline": headline, "ledger": ledger,
                "unverified": sum(1 for r in ledger if r[-1] == "check")}
         print("  %d builders scored: %s" % (n, ", ".join("%s %.1f" % (b["co"], b["score"]) for b in builders)))
         return out

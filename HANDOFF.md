@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 6, 2026. Start any new chat about the board by reading this
+State as of December 7, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -37,7 +37,8 @@ every chat session lives in its commit history.
 | `worker/` | The live quotes Worker |
 | `SETUP.md` | Setup steps and a section per feature |
 | `guidance.json` | Guidance Track Record ledger: every builder promise, result and source; scored nightly into `data.json` (`track_record`) |
-| `tools/track-record/` | Reference scoring and the layout preview generator used to design the Guidance Track Record (the shipped component is in `summary.js`) |
+| `tools/track-record/` | Reference scoring, the layout preview generator, and `pull_sources.py` with its saved sources (`sources/`: releases, 10-K California passages, transcript guidance excerpts), the audit trail for `guidance.json` |
+| `.github/workflows/gtr-sources.yml` | Manual source pull for the Track Record (SEC releases and transcript excerpts) |
 
 ## Features, in brief
 
@@ -61,8 +62,10 @@ every chat session lives in its commit history.
 - **Phone app:** collapsible sections remembered per phone, Collapse all, Show N more,
   updates load on the next launch.
 - **Guidance Track Record:** how reliably each builder does what it tells investors,
-  0 to 100, from the hand-checked ledger `guidance.json` (Toll, KB Home, D.R. Horton so
-  far). Builder tiles, builder cards, then the analyst layer. On the board after the
+  0 to 100, from the hand-checked ledger `guidance.json`, for every public homebuilder
+  with California operations (10: Toll, PulteGroup, Hovnanian, Lennar, KB Home,
+  D.R. Horton, Meritage, Dream Finders, LGI, Century). Builder tiles, builder cards, then
+  the analyst layer. On the board after the
   Builder brief; in the app's Builders tab after "What management is saying".
 
 ## Costs (as of Dec 4)
@@ -83,6 +86,28 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 7
+
+- **Guidance Track Record now covers all ten public builders operating in California**
+  (David's request). Added Lennar, PulteGroup, Meritage, Hovnanian, Century Communities,
+  LGI Homes and Dream Finders (in California through Beazer since Oct 20, 2026). Not
+  included, checked: NVR, M/I Homes, Green Brick, Smith Douglas (no California); Tri Pointe,
+  Taylor Morrison, Landsea, Beazer (no longer public). 105 new quarterly rows and 74 new
+  full-year guides, every figure read from the SEC release or a verbatim call transcript,
+  then machine-checked against the saved source text (460 figures, all found; Meritage's
+  2026 full-year guides were worded against 2025 and converted, as noted on those rows).
+- **Scoring changes needed for ten builders:** quarters line up by calendar quarter (fiscal
+  years differ); next-quarter promises are scored over the 12 calendar quarters the grids
+  show; a builder with no number for a part (Dream Finders gives no next-quarter guidance,
+  Century no margin number) is scored on the parts it has, scaled to 100. Toll (75.1) and
+  KB (61.8) are unchanged; D.R. Horton moved 58.5 to 59.8 because its fiscal Q1 2024
+  (Oct to Dec 2023) now sits outside the window. Hovnanian's revenue shows in millions.
+- **Source pull:** manual workflow `gtr-sources.yml` saves releases, 10-K California
+  passages and transcript guidance excerpts under `tools/track-record/sources/`. The first
+  transcript pull briefly committed whole transcripts; they were cut to excerpts in the
+  same session (whole copies remain in git history only).
+- Service worker v13.
 
 ## Changes on Dec 6
 
@@ -127,9 +152,12 @@ every chat session lives in its commit history.
 - **Transcript search** through Bing occasionally returns malformed RSS; the summary
   then falls back to the earnings release (and now retries for 10 days). No action
   needed unless it becomes common.
-- **Guidance Track Record next steps:** add Toll's FY26 Q4 to `guidance.json` after it
-  reports Dec 7 (steps in SETUP.md), then KB's when it reports; verify D.R. Horton's FY24 Q4
-  guide against a verbatim transcript; later, automatic guidance extraction (confirm the
-  cost with David first), all 10 builders, the land banker panel. With many more builders,
-  revisit the phone length of the builder tiles. Full state in the project doc
+- **Guidance Track Record next steps:** results due soon: Toll FY26 Q4 (Dec 7), Lennar
+  FY26 Q4 (mid-December), KB FY26 Q4 (mid-December); Pulte, Meritage, Century, LGI, Dream
+  Finders Q4 2026 in late January to February (steps in SETUP.md). Hovnanian and Meritage
+  gave no guidance for their next quarter. Verify D.R. Horton's FY24 Q4 guide against a
+  verbatim transcript. The phone layout is long with ten builders (about 8,700px on the
+  board's phone view); David has rendered options for a compact phone layout to choose
+  from. Later: automatic guidance extraction (confirm the cost with David first), the land
+  banker panel. Full state in the project doc
   `claude/Guidance-Track-Record-HANDOFF-2026-12-06.md`.
