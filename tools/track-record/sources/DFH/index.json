@@ -1,0 +1,93 @@
+[
+ {
+  "filed": "2023-11-02",
+  "acc": "0001825088-23-000066",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508823000066/dream-20231102.htm",
+  "file": "2023-11-02_release_0001825088-23-000066.txt",
+  "chars": 18366
+ },
+ {
+  "filed": "2024-02-29",
+  "acc": "0001825088-24-000013",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508824000013/dream-20240229.htm",
+  "file": "2024-02-29_release_0001825088-24-000013.txt",
+  "chars": 20399
+ },
+ {
+  "filed": "2024-05-02",
+  "acc": "0001825088-24-000028",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508824000028/dream-20240502.htm",
+  "file": "2024-05-02_release_0001825088-24-000028.txt",
+  "chars": 17436
+ },
+ {
+  "filed": "2024-08-01",
+  "acc": "0001825088-24-000053",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508824000053/dream-20240801.htm",
+  "file": "2024-08-01_release_0001825088-24-000053.txt",
+  "chars": 19360
+ },
+ {
+  "filed": "2024-10-31",
+  "acc": "0001825088-24-000064",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508824000064/dream-20241031.htm",
+  "file": "2024-10-31_release_0001825088-24-000064.txt",
+  "chars": 21140
+ },
+ {
+  "filed": "2025-02-25",
+  "acc": "0001825088-25-000010",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508825000010/dream-20250225.htm",
+  "file": "2025-02-25_release_0001825088-25-000010.txt",
+  "chars": 23421
+ },
+ {
+  "filed": "2025-05-06",
+  "acc": "0001825088-25-000029",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508825000029/dream-20250506.htm",
+  "file": "2025-05-06_release_0001825088-25-000029.txt",
+  "chars": 21104
+ },
+ {
+  "filed": "2025-07-31",
+  "acc": "0001825088-25-000050",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000182508825000050/dream-20250731.htm",
+  "file": "2025-07-31_release_0001825088-25-000050.txt",
+  "chars": 22056
+ },
+ {
+  "filed": "2025-10-30",
+  "acc": "0001628280-25-047364",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828025047364/dream-20251030.htm",
+  "file": "2025-10-30_release_0001628280-25-047364.txt",
+  "chars": 20861
+ },
+ {
+  "filed": "2026-02-23",
+  "acc": "0001628280-26-010399",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026010399/dream-20260223.htm",
+  "file": "2026-02-23_release_0001628280-26-010399.txt",
+  "chars": 21711
+ },
+ {
+  "filed": "2026-04-30",
+  "acc": "0001628280-26-028624",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026028624/dream-20260430.htm",
+  "file": "2026-04-30_release_0001628280-26-028624.txt",
+  "chars": 18868
+ },
+ {
+  "filed": "2026-07-30",
+  "acc": "0001628280-26-050841",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026050841/dream-20260730.htm",
+  "file": "2026-07-30_release_0001628280-26-050841.txt",
+  "chars": 21357
+ },
+ {
+  "filed": "2026-10-29",
+  "acc": "0001628280-26-068063",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026068063/dream-20261029.htm",
+  "file": "2026-10-29_release_0001628280-26-068063.txt",
+  "chars": 22193
+ }
+]
