@@ -1,0 +1,284 @@
+[
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q3 2023",
+  "date": "2023-10-24"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q4 2023",
+  "date": "2024-01-30"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q1 2024",
+  "date": "2024-04-23"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q2 2024",
+  "date": "2024-07-23"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q3 2024",
+  "date": "2024-10-22"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q4 2024",
+  "date": "2025-01-30"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q1 2025",
+  "date": "2025-04-22"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q2 2025",
+  "date": "2025-07-22"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q3 2025",
+  "date": "2025-10-21"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q4 2025",
+  "date": "2026-01-29"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q1 2026",
+  "date": "2026-04-23"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q2 2026",
+  "date": "2026-07-22"
+ },
+ {
+  "tk": "PHM",
+  "name": "PulteGroup",
+  "label": "Q3 2026",
+  "date": "2026-10-22"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q3 2023",
+  "date": "2023-10-31"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q4 2023",
+  "date": "2024-01-31"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q1 2024",
+  "date": "2024-04-24"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q2 2024",
+  "date": "2024-07-24"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q3 2024",
+  "date": "2024-10-29"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q4 2024",
+  "date": "2025-01-29"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q1 2025",
+  "date": "2025-04-23"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q2 2025",
+  "date": "2025-07-23"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q3 2025",
+  "date": "2025-10-28"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q4 2025",
+  "date": "2026-01-28"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q1 2026",
+  "date": "2026-04-22"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q2 2026",
+  "date": "2026-07-29"
+ },
+ {
+  "tk": "MTH",
+  "name": "Meritage Homes",
+  "label": "Q3 2026",
+  "date": "2026-10-28"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q3 2023",
+  "date": "2023-10-25"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q4 2023",
+  "date": "2024-01-31"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q1 2024",
+  "date": "2024-04-24"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q2 2024",
+  "date": "2024-07-24"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q3 2024",
+  "date": "2024-10-23"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q4 2024",
+  "date": "2025-01-29"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q1 2025",
+  "date": "2025-04-23"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q2 2025",
+  "date": "2025-07-23"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q3 2025",
+  "date": "2025-10-22"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q4 2025",
+  "date": "2026-01-28"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q1 2026",
+  "date": "2026-04-22"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q2 2026",
+  "date": "2026-07-22"
+ },
+ {
+  "tk": "CCS",
+  "name": "Century Communities",
+  "label": "Q3 2026",
+  "date": "2026-10-28"
+ },
+ {
+  "tk": "LEN",
+  "name": "Lennar",
+  "label": "Q1 2025",
+  "date": "2025-03-20"
+ },
+ {
+  "tk": "LEN",
+  "name": "Lennar",
+  "label": "Q2 2025",
+  "date": "2025-06-17"
+ },
+ {
+  "tk": "LEN",
+  "name": "Lennar",
+  "label": "Q3 2025",
+  "date": "2025-09-19"
+ },
+ {
+  "tk": "LEN",
+  "name": "Lennar",
+  "label": "Q1 2026",
+  "date": "2026-03-12"
+ },
+ {
+  "tk": "LGIH",
+  "name": "LGI Homes",
+  "label": "Q1 2024",
+  "date": "2024-04-30"
+ },
+ {
+  "tk": "LGIH",
+  "name": "LGI Homes",
+  "label": "Q4 2024",
+  "date": "2025-02-25"
+ },
+ {
+  "tk": "DFH",
+  "name": "Dream Finders Homes",
+  "label": "Q1 2024",
+  "date": "2024-05-02"
+ },
+ {
+  "tk": "DFH",
+  "name": "Dream Finders Homes",
+  "label": "Q2 2025",
+  "date": "2025-07-31"
+ }
+]
