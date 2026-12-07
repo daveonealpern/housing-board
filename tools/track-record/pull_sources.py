@@ -114,31 +114,23 @@ HOSTS = ("fool.com", "insidermonkey.com", "finance.yahoo.com", "investing.com", 
 
 
 def _search(q):
-    """Web results (title, link) for a query: Bing's RSS output, then DuckDuckGo's HTML page."""
+    """Web results (title, link) for a query, from DuckDuckGo's HTML page."""
     out = []
-    try:
-        url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": q, "format": "rss", "count": "30"})
-        req = urllib.request.Request(url, headers=fetch.YAHOO_HEADERS)
-        with urllib.request.urlopen(req, timeout=30) as r:
-            x = r.read().decode("utf-8", "ignore")
-        for it in re.findall(r"<item>(.*?)</item>", x, re.S):
-            t = re.search(r"<title>(.*?)</title>", it, re.S)
-            l = re.search(r"<link>(.*?)</link>", it, re.S)
-            if t and l:
-                out.append((fetch.strip_html(t.group(1)), l.group(1).strip()))
-    except Exception as e:
-        print("    bing failed: %s" % e)
-    if not out:
+    for attempt in range(2):
         try:
-            url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": q})
-            req = urllib.request.Request(url, headers=fetch.YAHOO_HEADERS)
+            data = urllib.parse.urlencode({"q": q, "kl": "us-en"}).encode()
+            req = urllib.request.Request("https://html.duckduckgo.com/html/", data=data, headers=fetch.YAHOO_HEADERS)
             with urllib.request.urlopen(req, timeout=30) as r:
                 x = r.read().decode("utf-8", "ignore")
             for href, title in re.findall(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', x, re.S):
                 m = re.search(r"uddg=([^&]+)", href)
                 out.append((fetch.strip_html(title), urllib.parse.unquote(m.group(1)) if m else href))
+            if not out:
+                print("    duckduckgo returned no results (%d bytes)%s" % (len(x), " - challenge page" if "anomaly" in x.lower() else ""))
+            break
         except Exception as e:
             print("    duckduckgo failed: %s" % e)
+            time.sleep(5)
     return out
 
 
