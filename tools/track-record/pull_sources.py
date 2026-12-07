@@ -164,7 +164,9 @@ def find_transcripts():
         got = None
         for query in ('%s %s earnings call transcript' % (w["name"], w["label"]),
                       '%s (%s) %s earnings call transcript' % (w["name"], w["tk"], w["label"])):
-            for title, link in _search(query):
+            res = _search(query)
+            print("    %d results for %r: %s" % (len(res), query, "; ".join(urllib.parse.urlparse(l).netloc + " " + t[:50] for t, l in res[:4])))
+            for title, link in res:
                 host = urllib.parse.urlparse(link).netloc.lower()
                 if not any(h in host for h in HOSTS) or first not in (title + link).lower():
                     continue
