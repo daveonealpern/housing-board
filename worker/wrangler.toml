@@ -16,4 +16,4 @@ enabled = true
 # (5:20 in summer), so the board is fresh before the morning; 01:30 UTC = 5:30pm
 # Pacific in winter, which picks up results released after the market close.
 [triggers]
-crons = ["20 12 * * *", "30 1 * * *"]
+crons = ["20 12 * * *", "30 1 * * *", "0 16 * * *"]  # 16:00 = one-time test on Dec 8, removed after
