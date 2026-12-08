@@ -46,7 +46,7 @@ export default {
     ctx.waitUntil(dispatchUpdate(env, event.cron));
   },
 
-  async fetch(request) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const cors = corsHeaders(request.headers.get('Origin'));
 
@@ -54,7 +54,9 @@ export default {
     if (request.method !== 'GET') return new Response('Method not allowed', { status: 405, headers: cors });
 
     if (url.pathname === '/' || url.pathname === '') {
-      return new Response('Housing Signal Board live quotes. GET /quotes\n',
+      // Says only whether the update trigger's secret is present, never its value.
+      const trig = 'Data update trigger: GH_DISPATCH_TOKEN ' + (env && env.GH_DISPATCH_TOKEN ? 'is set' : 'is NOT set') + '\n';
+      return new Response('Housing Signal Board live quotes. GET /quotes\n' + trig,
         { headers: { ...cors, 'Content-Type': 'text/plain; charset=utf-8' } });
     }
     if (url.pathname !== '/quotes') return new Response('Not found', { status: 404, headers: cors });
