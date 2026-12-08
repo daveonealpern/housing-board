@@ -2,18 +2,23 @@ name: Update housing data
 
 on:
   schedule:
-    # 03:37 UTC daily = ~8:37pm Pacific in summer, ~7:37pm in winter, the night before.
-    # Set this early on purpose. GitHub starts scheduled runs late under load:
-    # through October and November 2026 the old 13:07 UTC slot never ran on time and
-    # started 3 to 10 hours late (between 16:19 and 22:57 UTC), so the board often
-    # wasn't refreshed until midday Pacific. Starting at 03:37 UTC, a run that is that
-    # late still finishes by about 5:30am Pacific. Off the :00 and :30 marks on purpose,
-    # since on-the-hour slots compete with everyone else's jobs.
+    # Fallback only. The on-time starts come from the hsb-live Cloudflare Worker's cron
+    # triggers (worker/wrangler.toml: 12:20 and 01:30 UTC), which call this workflow
+    # through workflow_dispatch. GitHub starts scheduled runs late under load: the
+    # 03:37 UTC slot below started 9 to 11 hours late in early December 2026 (the Dec 8
+    # run began at 14:51 UTC, 6:51am Pacific). A late fallback run that finds nothing
+    # new costs nothing: the narrative only calls Claude when there is new evidence.
     - cron: "37 3 * * *"
   workflow_dispatch:        # adds a "Run workflow" button you can press any time
 
 permissions:
   contents: write
+
+# Runs that overlap (a Worker start and a late fallback) wait their turn instead of
+# racing to push.
+concurrency:
+  group: housing-data
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -43,4 +48,5 @@ jobs:
           git config user.email "actions@github.com"
           git add data.json brief.json narrative.json
           git diff --staged --quiet || git commit -m "Housing data update $(date -u +'%Y-%m-%d')"
-          git push
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

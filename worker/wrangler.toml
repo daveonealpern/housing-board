@@ -10,3 +10,10 @@ workers_dev = true
 
 [observability]
 enabled = true
+
+# Start the board's data update at fixed times (UTC). GitHub's own schedule in
+# update-housing-data.yml stays as a fallback. 12:20 UTC = 4:20am Pacific in winter
+# (5:20 in summer), so the board is fresh before the morning; 01:30 UTC = 5:30pm
+# Pacific in winter, which picks up results released after the market close.
+[triggers]
+crons = ["20 12 * * *", "30 1 * * *"]

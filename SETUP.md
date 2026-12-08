@@ -129,6 +129,28 @@ GitHub disables scheduled workflows on repos with no commits for sixty days.
 This one commits `data.json` whenever the data moves, so it keeps itself alive.
 If the sheet ever goes stale, press Run workflow once.
 
+### When it runs
+
+GitHub's own scheduler starts runs late under load (9 to 11 hours late in early
+December 2026), so the on-time starts come from the `hsb-live` Cloudflare Worker: its cron
+triggers (`worker/wrangler.toml`) ask GitHub to run the workflow at 12:20 UTC (4:20am
+Pacific in winter) and 01:30 UTC (5:30pm Pacific, after the market close). The GitHub
+schedule stays as a fallback; overlapping runs queue, and a run that finds nothing new
+makes no Claude calls.
+
+One-time setup, needed before the Worker can start runs:
+
+1. GitHub: Settings > Developer settings > Personal access tokens > Fine-grained tokens >
+   Generate new token. Repository access: only `daveonealpern/housing-board`.
+   Permissions: Actions, read and write. Pick the longest expiry offered and note the date.
+2. Cloudflare: Workers & Pages > `hsb-live` > Settings > Variables and Secrets > Add.
+   Type Secret, name `GH_DISPATCH_TOKEN`, value the token. Save and deploy. Never paste the
+   token anywhere else.
+3. Check: the Worker's Logs show "Data update started" at the next trigger time, and the
+   Actions tab shows a run started by workflow_dispatch. Without the secret the logs say
+   "GH_DISPATCH_TOKEN is not set". When the token expires, runs fall back to GitHub's late
+   schedule until a new token is added the same way.
+
 ---
 
 ## What still needs a human, four times a year

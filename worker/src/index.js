@@ -37,6 +37,15 @@ const YAHOO_HEADERS = {
 let cached = null;   // { at, promise }
 
 export default {
+  // Cron triggers (wrangler.toml) start the board's daily data update on time.
+  // GitHub's own scheduler has been starting it 3 to 11 hours late, so this Worker
+  // asks GitHub to run the workflow at fixed times instead. Needs the Worker secret
+  // GH_DISPATCH_TOKEN (a fine-grained GitHub token for this repo with Actions: read
+  // and write). Without it the trigger only logs that it skipped.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(dispatchUpdate(env, event.cron));
+  },
+
   async fetch(request) {
     const url = new URL(request.url);
     const cors = corsHeaders(request.headers.get('Origin'));
@@ -135,4 +144,28 @@ function marketState(quotes) {
   if (!q) return { open: false, start: null, end: null };
   const now = Math.floor(Date.now() / 1000);
   return { open: now >= q.regular.start && now < q.regular.end, start: q.regular.start, end: q.regular.end };
+}
+
+
+const REPO = 'daveonealpern/housing-board';
+const WORKFLOW = 'update-housing-data.yml';
+
+async function dispatchUpdate(env, cron) {
+  if (!env.GH_DISPATCH_TOKEN) {
+    console.log('Data update not started (' + cron + '): GH_DISPATCH_TOKEN is not set on this Worker.');
+    return;
+  }
+  const res = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/' + WORKFLOW + '/dispatches', {
+    method: 'POST',
+    headers: {
+      'Authorization': 'Bearer ' + env.GH_DISPATCH_TOKEN,
+      'Accept': 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'hsb-live-cron',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ ref: 'main' }),
+  });
+  if (res.status === 204) console.log('Data update started (' + cron + ').');
+  else console.log('Data update not started (' + cron + '): GitHub answered ' + res.status + ' ' + (await res.text()).slice(0, 300));
 }

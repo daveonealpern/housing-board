@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 7, 2026. Start any new chat about the board by reading this
+State as of December 8, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -14,9 +14,12 @@ every chat session lives in its commit history.
 
 ## How it runs
 
-- `.github/workflows/update-housing-data.yml` runs `fetch.py` daily at 03:37 UTC
-  (about 7:37 PM Pacific the night before; GitHub often starts it hours late, which is
-  why it is set early). "Run workflow" on the Actions tab runs it on demand.
+- `.github/workflows/update-housing-data.yml` runs `fetch.py`. On-time starts come from
+  the `hsb-live` Worker's cron triggers at 12:20 UTC (4:20 AM Pacific in winter) and
+  01:30 UTC (5:30 PM Pacific), which call the workflow through workflow_dispatch using the
+  Worker secret `GH_DISPATCH_TOKEN` (setup in SETUP.md, "When it runs"). GitHub's own
+  03:37 UTC schedule stays as a fallback; it has started 9 to 11 hours late. Overlapping
+  runs queue. "Run workflow" on the Actions tab runs it on demand.
 - Each run writes and commits `data.json` (everything the pages show), `brief.json`
   (the filing brief) and `narrative.json` (running state: narrative, claims ledger,
   X accounts, news screen cache, earnings-call summaries).
@@ -86,6 +89,16 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 8
+
+- **Late updates fixed (pending one setup step).** David saw the Dec 7 board at 6:54 AM
+  Pacific on Dec 8: GitHub had started the scheduled run at 6:51 AM, 11 hours late (the
+  four runs before were 9 to 11 hours late too), and it landed at 6:57 AM. The `hsb-live`
+  Worker now has cron triggers that start the workflow at 4:20 AM and 5:30 PM Pacific
+  through the GitHub API; they need the Worker secret `GH_DISPATCH_TOKEN`, which David
+  adds (SETUP.md, "When it runs"). The data workflow now queues overlapping runs and
+  retries its push after a rebase.
 
 ## Changes on Dec 7
 
