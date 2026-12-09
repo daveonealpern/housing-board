@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-08",
-  "fail_count": 0,
+  "checked": "2026-12-09",
+  "fail_count": 1,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -1800,9 +1800,9 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2129961651545800773",
+    "LEN": "2130324021153575151",
     "PHM": "2083285617983545601",
-    "TOL": "2130090075698713046",
+    "TOL": "2130467541554442341",
     "KBH": "2129561496422117863",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -1815,8 +1815,8 @@
     "richmond": "2129395658075377716",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2129991235607642314",
-    "blackstone": "2129611760378249544",
+    "apollo": "2130347756103299233",
+    "blackstone": "2130369097841992149",
     "bam": "2129991445968806113",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -1824,17 +1824,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-07",
-    "brookfield": "2026-12-07",
-    "olson": "2026-12-07",
-    "risewell": "2026-12-07",
-    "rmv": "2026-12-07",
-    "MRP": "2026-12-07",
-    "FOR": "2026-12-07",
-    "FPH": "2026-12-07",
-    "varde": "2026-12-07",
-    "kennedy": "2026-12-07",
-    "walton": "2026-12-07"
+    "taylor": "2026-12-09",
+    "brookfield": "2026-12-09",
+    "olson": "2026-12-09",
+    "risewell": "2026-12-09",
+    "rmv": "2026-12-09",
+    "MRP": "2026-12-09",
+    "FOR": "2026-12-09",
+    "FPH": "2026-12-09",
+    "varde": "2026-12-09",
+    "kennedy": "2026-12-09",
+    "walton": "2026-12-09"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -4588,6 +4588,174 @@
     "orangecountystudenthousinginsecurityhits33000adecadeplushigh": [
       0,
       "2026-12-08"
+    ],
+    "tollbrothersseessofterdemandforecastslowerdeliveriesin2027": [
+      1,
+      "2026-12-09"
+    ],
+    "nvidiamicronspacexteslachartertollbrothersandmorestocksthate": [
+      0,
+      "2026-12-09"
+    ],
+    "evenluxurybuyersarehittingpauseamidratevolatilitytollbrother": [
+      1,
+      "2026-12-09"
+    ],
+    "tollbrothersoutlookfor2027pointstochoppydemand": [
+      1,
+      "2026-12-09"
+    ],
+    "buythedipintollbrothersstockafterearningsorisittoosoon": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrothersearningsanalysisquestionsansweredandnextcatalyst": [
+      0,
+      "2026-12-09"
+    ],
+    "evenwealthierbuyersarepausingtheirhomebuyingplanstollbrother": [
+      1,
+      "2026-12-09"
+    ],
+    "tollbrothersearningsshowsthatnopartofthehomebuildingindustry": [
+      1,
+      "2026-12-09"
+    ],
+    "tollbrothersstocktanksnearly10asitseesupto19fewerhomesalesne": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrotherscitesperfectstormasluxuryhomebuyerspullback": [
+      1,
+      "2026-12-09"
+    ],
+    "tollbrotherssaysspring2027housingrecoveryremainspossible": [
+      1,
+      "2026-12-09"
+    ],
+    "watchattslipsonq4subscribernumberstollbrothersfallsonhomedem": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrothersbigmissshowcasesweakhousingdemand8keyitemsshapin": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrothersq426earningsconferencecallat830amet": [
+      1,
+      "2026-12-09"
+    ],
+    "didlowerhomedeliveryguidancejustshifttollbrotherstolinvestme": [
+      0,
+      "2026-12-09"
+    ],
+    "whytollbrothersearningsaresignificantforthefomc": [
+      0,
+      "2026-12-09"
+    ],
+    "223plunkettdrhortonal35980": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrothersq42026earningsdeclinerevenueup4": [
+      1,
+      "2026-12-09"
+    ],
+    "lennarcorpclastockunderperformstuesdaywhencomparedtocompetit": [
+      0,
+      "2026-12-09"
+    ],
+    "tollbrothersq42026earningscallislive": [
+      1,
+      "2026-12-09"
+    ],
+    "tollbrotherspostsfy2026resultslaysoutfy2027deliveryandmargin": [
+      1,
+      "2026-12-09"
+    ],
+    "centurycommunitiesannouncesgrandopeningofthecoveinhermitaget": [
+      1,
+      "2026-12-09"
+    ],
+    "kbhometoreleaseq4fy26resultsondecember222026": [
+      1,
+      "2026-12-09"
+    ],
+    "kbhomekbhstockdeclineswhilemarketimprovessomeinformationfori": [
+      0,
+      "2026-12-09"
+    ],
+    "alivecallwillcoverkbhomes2026resultswiththereplayonlinefor30": [
+      1,
+      "2026-12-09"
+    ],
+    "centurycommunitiesopensthecoveinhermitagedec12": [
+      1,
+      "2026-12-09"
+    ],
+    "centurycommunitieslaunchesthecoveinhermitagewithgrandopening": [
+      1,
+      "2026-12-09"
+    ],
+    "lgihomesexpandsterratahomesintonortherncoloradowithaspenknol": [
+      1,
+      "2026-12-09"
+    ],
+    "lovelandrankedno12onlivabilitys2026bestplaceslistlgihomespla": [
+      0,
+      "2026-12-09"
+    ],
+    "developerslaunchjointventuretobuild73newhomesinglendoralakew": [
+      1,
+      "2026-12-09"
+    ],
+    "jllarrangessalefinancingof168unitseniorshousingcommunityinso": [
+      1,
+      "2026-12-09"
+    ],
+    "remohomeshostsgovernmentandindustryleadersatsupremofactoryre": [
+      0,
+      "2026-12-09"
+    ],
+    "statessidewithhomebuildersingametoquashlocalimpactfees": [
+      1,
+      "2026-12-09"
+    ],
+    "topluxuryhomebuilderinusseesslowdownfromrichbuyers": [
+      1,
+      "2026-12-09"
+    ],
+    "sanbernardinocommunitycollegedistrictandpartnersunveilplansf": [
+      1,
+      "2026-12-09"
+    ],
+    "brighthorizonsaimstofillriversidespostbirthhousinggap": [
+      0,
+      "2026-12-09"
+    ],
+    "jointventuretodevelop260unitaffordablehousingprojectinmesqui": [
+      0,
+      "2026-12-09"
+    ],
+    "landmarkpeninsulacomplete700bedstudenthousingprojectnearbing": [
+      0,
+      "2026-12-09"
+    ],
+    "polkcountynonprofitseeks3mforsupportivehousing": [
+      0,
+      "2026-12-09"
+    ],
+    "summitcountytransithqinfriscoaddsworkerhousing": [
+      0,
+      "2026-12-09"
+    ],
+    "pulteeyes70yearoldsanfordflowerfarmforhousingexpansion": [
+      0,
+      "2026-12-09"
+    ],
+    "recordbreakingrainfallfloodscaliforniahomesbusinessesandfarm": [
+      0,
+      "2026-12-09"
     ]
   },
   "calls": {
@@ -5029,43 +5197,44 @@
       "acc": "0000794170-26-000118",
       "filed": "2026-12-07",
       "release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-20261207.htm",
-      "transcript_url": null,
-      "transcript_source": null,
-      "source": "release",
+      "transcript_url": "https://finance.yahoo.com/real-estate/articles/toll-tol-q4-2026-earnings-200055937.html",
+      "transcript_source": "finance.yahoo.com",
+      "source": "call",
       "period": "Q4 FY2026",
-      "headline": "Buyer demand slowed meaningfully in the fourth quarter as mortgage rates jumped; management is balancing price and pace and staying disciplined on land.",
-      "west": "",
+      "headline": "Management said demand slowed sharply as mortgage rates neared 7.5%, but it holds margin discipline, expects deferred demand to return, and calls its balance sheet a strength.",
+      "west": "Management said Las Vegas, Reno and Boise were recent strong spots, while the Pacific Northwest remained weak. It cited negative mix in the Pacific and Mid-Atlantic regions as a pressure on FY2027 margin. It gave no California-specific comments.",
       "points": [
         {
           "topic": "demand",
-          "text": "Management said demand slowed meaningfully as mortgage rates rapidly rose, with economic uncertainty and weak sentiment adding pressure. Net contracts were 2,217 homes versus 2,598; contracts per community were 4.6 versus 6.0."
+          "text": "Q4 net signed contracts fell 15% in units to 2,217 and 16% in dollars to $2.1 billion. Management said demand was weakest in October and stayed very challenging into early Q1 FY2027."
+        },
+        {
+          "topic": "rates",
+          "text": "Management tied the slowdown to mortgage rates rising to about 7.5%, a roughly 10% S&P 500 drop and weak sentiment. Rates have since eased to about 7.2%, and management called demand deferred, not lost."
         },
         {
           "topic": "pricing",
-          "text": "Management said it is balancing price and pace. Average delivered price was about $1,034,000, and backlog average price was $1,173,500 versus $1,182,300 a year earlier. The release gave no incentive figures."
+          "text": "Management said incentives averaged about 9% of gross price in Q4, up from 8%, mainly to clear finished specs. Order ASP was about $953,000. Management assumes 9% incentives for fiscal 2027."
         },
         {
           "topic": "margins_costs",
-          "text": "Adjusted home sales gross margin was 25.3% versus 27.1% a year ago, and GAAP margin was 23.0% versus 25.5%. Inventory impairments were $48.0 million versus $16.4 million. No cycle times were given."
-        },
-        {
-          "topic": "land",
-          "text": "Management said its land mix of owned and optioned lots supports planned 8% to 10% community growth in fiscal 2027 and lets it be highly selective. It controlled 73,900 lots and spent $622.9 million on about 2,820 lots."
-        },
-        {
-          "topic": "capital",
-          "text": "Management said the balance sheet is very strong. Cash was $1.66 billion and net debt to capital was 10.9%. It repurchased 2.0 million shares for $276.2 million in the quarter."
+          "text": "Q4 adjusted gross margin was 25.3%, 70 basis points below guidance on incentives, mix and insurance and land development accruals. Management guides about 25.0% for Q1 and the full year. Build-to-order margins stayed at 28% to 30%."
         },
         {
           "topic": "guidance",
-          "text": "Fiscal 2027 guidance is 8,500 to 9,500 deliveries, about 25.0% adjusted gross margin, and 525 to 535 communities. First quarter deliveries are guided to 1,600 to 1,700 homes."
+          "text": "Management guides FY2027 deliveries of 8,500 to 9,500 homes at $1.0 million to $1.01 million, with Q1 at 1,600 to 1,700. It said ranges are wider than normal and it feels good about the midpoint."
         },
         {
-          "topic": "west",
-          "text": "Management gave no California-specific commentary. Reported Pacific segment (California, Oregon, Washington) contracts fell to 235 homes from 285, and backlog fell to 300 from 521. Average delivered price was about $1.78 million."
+          "topic": "land",
+          "text": "Management controlled about 73,900 lots at year-end, 59% optioned, and plans 8% to 10% community count growth. It expects lower land spend than the $3.1 billion in FY2026 and has renegotiated several deals."
+        },
+        {
+          "topic": "capital",
+          "text": "Management had $3.9 billion of liquidity and 10.9% net debt-to-capital. It budgets $600 million of FY2027 buybacks and about $700 million of operating cash flow, and is open to opportunistic land deals and bolt-on acquisitions."
         }
       ],
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09",
+      "upgraded": true
     },
     "MTH": {
       "ticker": "MTH",
