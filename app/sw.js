@@ -7,7 +7,7 @@
 // Icons, logo and fonts: served from the cache straight away and refreshed in
 // the background, since they rarely change.
 // Bump VERSION whenever the app changes, so phones drop the old copies.
-const VERSION = 'hsb-app-v14';
+const VERSION = 'hsb-app-v15';
 const SHELL = [
   './',
   './index.html',

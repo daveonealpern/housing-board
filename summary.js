@@ -599,7 +599,7 @@ const GTR_CSS = `
 .gtr-pg .gtr-ml{font-size:12px;color:var(--g-dim)}
 .gtr-pg .gtr-sp{width:4px}
 .gtr-pg .gtr-nil{grid-column:2 / -1;font-size:11.5px;color:var(--g-dim);font-style:italic;padding:2px 0}
-.gtr-pg .gtr-yr{grid-column:span 4;font-size:10px;color:var(--g-dim);text-align:center;border-top:1px solid var(--g-line);padding-top:3px;letter-spacing:.04em}
+.gtr-pg .gtr-yr{grid-column:span 4;font-size:10px;color:var(--g-dim);text-align:center;white-space:nowrap;border-top:1px solid var(--g-line);padding-top:3px;letter-spacing:.04em}
 .gtr-none{font-size:12.5px;color:var(--g-dim);font-style:italic;margin:0}
 .gtr-basis{font-size:11px;color:var(--g-dim);line-height:1.4}
 .gtr-pg .gtr-c{display:block;width:100%;max-width:18px;aspect-ratio:1;justify-self:center;border:0;padding:0;background:none;cursor:pointer}
@@ -666,20 +666,24 @@ function gtrLegend(){
 }
 function gtrGrid(b, T){
   if(!b.promises && !(b.rows.volume || []).some(Boolean)) return '<p class="gtr-none">Gives no next-quarter guidance. Scored on its full-year forecasts below.</p>';
-  let h = '<div class="gtr-pg">';
+  // Columns group by calendar year (a year can be partial at either end of the 12-quarter window)
+  const yl = (T && T.col_labels) || [], runs = [];
+  yl.forEach((c, i) => { if(i && c.y === yl[i - 1].y) runs[runs.length - 1].n++; else runs.push({y: c.y, n: 1}); });
+  const brk = i => yl.length ? (i > 0 && yl[i] && yl[i - 1] && yl[i].y !== yl[i - 1].y) : (i && i % 4 === 0);
+  const cols = runs.length ? '56px ' + runs.map(r => 'repeat(' + r.n + ',minmax(0,1fr))').join(' 4px ') : '';
+  let h = '<div class="gtr-pg"' + (cols ? ' style="grid-template-columns:' + cols + '"' : '') + '>';
   ['volume', 'margin'].forEach(m => {
     const cells = b.rows[m] || [];
     h += '<span class="gtr-ml">' + (m === 'volume' ? gtrVolWord(b) : 'Margin') + '</span>';
     if(!cells.some(Boolean)){ h += '<span class="gtr-nil">' + (m === 'margin' ? 'No numeric margin guidance' : 'No next-quarter guidance') + '</span>'; return; }
     cells.forEach((c, i) => {
-      if(i && i % 4 === 0) h += '<span class="gtr-sp"></span>';
+      if(brk(i)) h += '<span class="gtr-sp"></span>';
       h += c ? '<button type="button" class="gtr-c" data-gtr-tip="' + gtrEsc(gtrTipCell(b, m, c)) + '" aria-label="' + gtrEsc(b.name + ' ' + c.fq + ' ' + m + ': ' + GTR_OUT[c.out]) + '">' + gtrGlyph(c) + '</button>' : '<span></span>';
     });
   });
-  const yl = (T && T.col_labels) || [];
-  if(yl.length){
+  if(runs.length){
     h += '<span></span>';
-    for(let g = 0; g < yl.length; g += 4){ if(g) h += '<span class="gtr-sp"></span>'; h += '<span class="gtr-yr">' + gtrEsc(yl[g].q === 1 ? yl[g].y : yl[g].y + ' Q' + yl[g].q + '+') + '</span>'; }
+    runs.forEach((r, k) => { if(k) h += '<span class="gtr-sp"></span>'; h += '<span class="gtr-yr" style="grid-column:span ' + r.n + '">' + gtrEsc(r.y) + '</span>'; });
   }
   return h + '</div>';
 }
