@@ -356,3 +356,31 @@ from SEC EDGAR, the California passages of each 10-K, and the guidance sentences
 transcripts listed in `tools/track-record/transcripts.json` (roic.ai addresses follow
 `/quote/TICKER/transcripts/YEAR-year/Q-quarter`) into `tools/track-record/sources/`. It
 keeps excerpts only, never a whole transcript, since transcripts are copyrighted.
+
+## Colton Lee website (coltonlee.net)
+
+What goes on the site, all from this repository:
+- **Market data tiles:** `embed/markets/` (FRED rates, BLS producer prices, EIA crude,
+  TradingView's free delayed quote widgets for builders and land banks). Never add the
+  board's Yahoo prices or ICE spreads here: their terms bar republishing.
+- **Summary:** `embed/summary/?full=<address>` shows the headline and the National and
+  West lead paragraphs; the link opens `<address>` (the Colton blog).
+- **Weekly post:** `.github/workflows/weekly-post.yml` runs after every data update and
+  acts on the first successful one each Monday (Pacific). `tools/website/weekly_post.py`
+  builds the post (Claude recap of the week's board changes, market tables, the full
+  summary with numbered sources, disclaimer) into `website/posts/<date>.json`, and
+  `tools/website/publish_wix.py` saves it as a **draft** on the Colton Wix blog (author:
+  David's site member). David publishes it in Wix. A post file with `wix_draft_id`
+  is never sent twice. Claude cost: a few cents a week.
+
+One-time setup:
+1. Wix Blog is installed on the Colton site (done Dec 8, 2026).
+2. Create a Wix API key in the API Keys Manager (https://manage.wix.com/account/api-keys):
+   site access limited to Colton Lee Communities, permission Wix Blog. Wix may text a
+   verification code.
+3. Add it as repository secret `WIX_API_KEY` (Settings > Secrets and variables >
+   Actions). Without it the workflow builds the post and skips Wix.
+
+Run by hand: Actions > Weekly website post > Run workflow (leave "file" empty and tick
+"force" to build today's post; or give a post file, such as
+`website/samples/2026-12-07.json`, to send that one as a draft).

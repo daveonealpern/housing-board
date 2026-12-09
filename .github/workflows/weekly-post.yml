@@ -1,0 +1,74 @@
+name: Weekly website post
+
+# Builds the weekly Colton Lee market post and saves it as a DRAFT on the
+# coltonlee.net blog. Runs after each data update; acts only on the first
+# successful update of a Monday (Pacific), so the post covers the last seven
+# days of board changes. David reviews and publishes the draft in Wix.
+on:
+  workflow_run:
+    workflows: ["Update housing data"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Publish this existing post file as a draft (e.g. website/samples/2026-12-07.json); leave empty to build this week's post"
+        required: false
+        default: ""
+      force:
+        description: "Build and draft even if today is not Monday"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decide
+        id: d
+        run: |
+          TODAY=$(TZ=America/Los_Angeles date +%F)
+          DOW=$(TZ=America/Los_Angeles date +%u)
+          ASOF=$(python -c "import json;print(json.load(open('data.json'))['narrative']['as_of'])")
+          FILE="${{ inputs.file }}"
+          if [ -n "$FILE" ]; then echo "go=1" >> $GITHUB_OUTPUT; echo "file=$FILE" >> $GITHUB_OUTPUT; echo "build=0" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ "$DOW" != "1" ] && [ "${{ inputs.force }}" != "true" ]; then echo "Not Monday in Pacific time; nothing to do."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ "$ASOF" != "$TODAY" ] && [ "${{ inputs.force }}" != "true" ]; then echo "Board summary is dated $ASOF, not $TODAY; waiting for today's update."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          F="website/posts/$ASOF.json"
+          if [ -f "$F" ] && grep -q '"wix_draft_id": "' "$F"; then echo "This week's draft already exists ($F)."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          echo "go=1" >> $GITHUB_OUTPUT; echo "file=$F" >> $GITHUB_OUTPUT; echo "build=1" >> $GITHUB_OUTPUT; echo "date=$ASOF" >> $GITHUB_OUTPUT
+      - name: Build the post
+        if: steps.d.outputs.go == '1' && steps.d.outputs.build == '1'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/website/weekly_post.py --date "${{ steps.d.outputs.date }}"
+      - name: Save as a draft on coltonlee.net
+        if: steps.d.outputs.go == '1'
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+        run: |
+          if [ -z "$WIX_API_KEY" ]; then echo "::warning::WIX_API_KEY is not set; the post was built but not sent to Wix."; exit 0; fi
+          python tools/website/publish_wix.py "${{ steps.d.outputs.file }}"
+      - name: Commit
+        if: steps.d.outputs.go == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add website/
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly website post: ${{ steps.d.outputs.file }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1
