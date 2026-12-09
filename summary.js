@@ -570,12 +570,12 @@ const GTR_CSS = `
 .gtr-big{font-size:32px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
 .gtr-big small{font-size:12px;font-weight:400;color:var(--g-dim);margin-left:6px}
 .gtr-vs{font-size:12.5px;font-variant-numeric:tabular-nums}
-.gtr-pos{position:relative;height:16px;margin:2px 0 4px}
-.gtr-pos::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--g-line);border-radius:1px}
-.gtr-pos i{position:absolute;top:3px;width:2px;height:10px;background:var(--g-line2);margin-left:-1px}
-.gtr-pos b{position:absolute;top:2px;width:12px;height:12px;border-radius:50%;background:var(--g-acc);border:2px solid var(--g-panel);margin-left:-6px}
-.gtr-pos em{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--g-dim);margin-left:-.5px}
-.gtr-pos span{position:absolute;top:17px;font-size:10px;color:var(--g-dim)}
+.gtr-cap{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--g-dim);margin:2px 0 -4px}
+.gtr-strip{display:block;overflow:visible}
+.gtr-strip text{font-family:inherit}
+.gtr-strip .gtr-dot{cursor:pointer}
+.gtr-leg{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:11px;color:var(--g-dim);margin:-2px 0 2px}
+.gtr-leg span{display:inline-flex;align-items:center;gap:5px}
 .gtr-rel{display:grid;gap:5px;margin:8px 0 0;font-size:12.5px}
 .gtr-rel div{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--g-line);padding-top:5px}
 .gtr-rel dt{color:var(--g-dim);margin:0}
@@ -703,6 +703,26 @@ function gtrFyBars(b){
 }
 const GTR_SCORE_LEGEND = '<div class="gtr-legend"><span><i style="background:var(--gtr-beat)"></i>Kept the promise (up to 40)</span><span><i style="background:var(--gtr-on)"></i>Close each quarter (up to 40)</span><span><i style="background:var(--gtr-fy)"></i>Full-year forecast held (up to 20)</span></div>';
 
+// Where one builder sits among all of them: a labeled strip zoomed to the range the
+// scores actually span (whole tens), the average marked, a key under it. Tap a circle
+// for that builder.
+function gtrStrip(b, T){
+  const B = T.builders, A = T.avg, n = B.length, vals = B.map(o => o.score).concat([A.score]);
+  let lo = Math.max(0, Math.floor(Math.min(...vals) / 10) * 10), hi = Math.min(100, Math.ceil(Math.max(...vals) / 10) * 10);
+  if(hi - lo < 20){ hi = Math.min(100, lo + 20); lo = Math.max(0, hi - 20); }
+  const X = v => 10 + (v - lo) / (hi - lo) * 250;
+  const tip = o => gtrEsc('<b>' + gtrEsc(o.name) + '</b><br>Index ' + o.score.toFixed(1) + ' &middot; #' + o.rank + ' of ' + n + '<br>' + gtrSgn(o.score - A.score, 1) + ' vs the average of ' + A.score.toFixed(1));
+  let s = '<div class="gtr-cap">All ' + n + ' builders, index ' + lo + ' to ' + hi + '</div><svg class="gtr-strip" viewBox="0 0 270 50" width="100%" role="img" aria-label="' + gtrEsc(b.name + ' at ' + b.score.toFixed(1) + ', #' + b.rank + ' of ' + n + '; average ' + A.score.toFixed(1)) + '">';
+  for(let v = lo; v <= hi; v += 10) s += '<line x1="' + X(v) + '" x2="' + X(v) + '" y1="22" y2="30" stroke="var(--g-line)" stroke-width="1"/><text x="' + X(v) + '" y="44" font-size="9.5" fill="var(--g-dim)" text-anchor="middle">' + v + '</text>';
+  s += '<line x1="10" x2="260" y1="26" y2="26" stroke="var(--g-line)" stroke-width="2" stroke-linecap="round"/>'
+    + '<line x1="' + X(A.score) + '" x2="' + X(A.score) + '" y1="4" y2="33" stroke="var(--g-dim)" stroke-width="1" stroke-dasharray="2 2"/>'
+    + '<text x="' + (X(A.score) + (A.score > (lo + hi) / 2 + 12 ? -4 : 4)) + '" y="10" font-size="9.5" fill="var(--g-dim)" text-anchor="' + (A.score > (lo + hi) / 2 + 12 ? 'end' : 'start') + '">avg ' + A.score.toFixed(1) + '</text>';
+  B.filter(o => o !== b).forEach(o => { s += '<circle class="gtr-dot" data-gtr-tip="' + tip(o) + '" cx="' + X(o.score).toFixed(1) + '" cy="26" r="3.5" fill="var(--g-panel)" stroke="var(--g-line2)" stroke-width="1.5"/>'; });
+  s += '<circle class="gtr-dot" data-gtr-tip="' + tip(b) + '" cx="' + X(b.score).toFixed(1) + '" cy="26" r="6.5" fill="var(--g-acc)" stroke="var(--g-panel)" stroke-width="2"/></svg>';
+  return s + '<div class="gtr-leg"><span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="var(--g-acc)"/></svg>' + gtrEsc(b.name) + '</span>'
+    + '<span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="var(--g-line2)" stroke-width="1.5"/></svg>the other ' + (n - 1) + '</span>'
+    + '<span><svg width="6" height="12" aria-hidden="true"><line x1="3" x2="3" y1="0" y2="12" stroke="var(--g-dim)" stroke-dasharray="2 2"/></svg>average</span></div>';
+}
 function gtrTiles(T){
   const A = T.avg, B = T.builders, n = B.length;
   const cmp = (v, a, lower) => Math.abs(v - a) < 1e-9 ? 'level' : ((lower ? v < a : v > a) ? 'better' : 'worse');
@@ -713,8 +733,7 @@ function gtrTiles(T){
     h += '<div class="gtr-box gtr-tile"><div class="gtr-top"><span class="gtr-t">' + gtrEsc(b.name) + '</span><span class="gtr-rank">#' + b.rank + ' of ' + n + '</span></div>'
       + '<div class="gtr-big">' + b.score.toFixed(1) + '<small>index</small></div>' + (b.basis ? '<div class="gtr-basis">' + gtrEsc(b.basis) + '</div>' : '')
       + '<div class="gtr-vs" style="color:' + (dv >= 0 ? 'var(--g-acc)' : 'var(--g-dim)') + '">' + gtrSgn(dv, 1) + ' vs the ' + n + '-builder average of ' + A.score.toFixed(1) + '</div>'
-      + '<div class="gtr-pos" aria-hidden="true">' + B.filter(o => o !== b).map(o => '<i style="left:' + o.score + '%"></i>').join('')
-      + '<em style="left:' + A.score + '%"></em><b style="left:' + b.score + '%"></b><span style="left:0">0</span><span style="right:0">100</span></div>'
+      + gtrStrip(b, T)
       + '<dl class="gtr-rel">' + GTR_METRICS.map(m => { const v = b[m.k], av = A[m.a]; if(v == null || av == null) return '';
           return '<div><dt>' + m.lab + '</dt><dd>' + v.toFixed(m.d) + m.u + tag(cmp(v, av, m.lower)) + '<small>avg ' + av.toFixed(m.d) + m.u + '</small></dd></div>'; }).join('') + '</dl></div>';
   });

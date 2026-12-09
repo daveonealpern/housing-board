@@ -92,6 +92,16 @@ every chat session lives in its commit history.
 
 ## Changes on Dec 8
 
+- **Track Record tiles: labeled strip** (David chose option A of three rendered options,
+  https://claude.ai/artifact/Jm5JmkVUtKzS9wEx7ZNXb5). Each tile's position strip now has a
+  caption ("All 10 builders, index 30 to 80"), a scale zoomed to the whole tens the scores
+  span, a labeled average and a key (gold dot = this builder, open circles = the others,
+  dashed line = average); tap a circle for that builder. `gtrStrip()` in `summary.js`.
+  Service worker v14.
+- **Worker start attempts are recorded.** The 5:30 PM trigger on Dec 8 did not start a run;
+  the reason was only in Worker logs. Each attempt's outcome (GitHub's answer, never the
+  token) now goes to the KV namespace `hsb-live-status` (binding `STATUS`) and shows on the
+  Worker's home page, https://hsb-live.plain-meadow-0e5d.workers.dev/.
 - **Late updates fixed (pending one setup step).** David saw the Dec 7 board at 6:54 AM
   Pacific on Dec 8: GitHub had started the scheduled run at 6:51 AM, 11 hours late (the
   four runs before were 9 to 11 hours late too), and it landed at 6:57 AM. The `hsb-live`
