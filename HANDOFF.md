@@ -110,6 +110,27 @@ every chat session lives in its commit history.
   adds (SETUP.md, "When it runs"). The data workflow now queues overlapping runs and
   retries its push after a rebase.
 
+- **Token test result (Dec 8, 7:10 PM Pacific):** the Worker reached GitHub, which answered
+  401 "Bad credentials", so the saved `GH_DISPATCH_TOKEN` is not a valid token (most likely a
+  partial or wrong paste). Fix: regenerate the token in GitHub, paste the full `github_pat_...`
+  value over the Worker secret. The Worker now trims spaces and quotes from the token. The
+  one-time 03:10 UTC test trigger is removed; the 4:20 AM run is the next test.
+- **Colton Lee website integration (in progress, awaiting David's approval of the preview).**
+  Plan David approved: market tiles and a lead-and-link summary embedded on coltonlee.net,
+  plus a weekly blog post (drafts first) for SEO. Built so far, all `noindex`:
+  `embed/markets/` (FRED rates; BLS producer prices for lumber, steel, concrete, drywall,
+  copper, plastics; EIA crude; TradingView free widgets for builder and land bank quotes,
+  delayed), `embed/summary/` (headline plus the National and West lead paragraphs,
+  `?full=` sets the "Read the full summary" target), `embed/preview/` (the section as it
+  would sit on a page), and `tools/website/weekly_post.py` (recap by Claude, market tables,
+  full summary, sources; sample in `website/samples/2026-12-07.html`). Licensing rule: the
+  board's Yahoo stock and futures prices and the ICE credit spreads never go on the website
+  (their terms bar republishing); only public government data and TradingView's widgets do.
+  Still to do after approval: install Wix Blog on the Colton site (not installed today),
+  a Wix API key as GitHub secret `WIX_API_KEY`, the Monday workflow that posts the draft,
+  and a handoff for the website project (embed heights per breakpoint, page placement).
+  GTR stays off the website for now (Warden and CLC separation).
+
 ## Changes on Dec 7
 
 - **Guidance Track Record now covers all ten public builders operating in California**
