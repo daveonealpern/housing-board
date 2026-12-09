@@ -16,7 +16,7 @@ enabled = true
 # (5:20 in summer), so the board is fresh before the morning; 01:30 UTC = 5:30pm
 # Pacific in winter, which picks up results released after the market close.
 [triggers]
-crons = ["20 12 * * *", "30 1 * * *", "20 4 * * *"]  # 04:20 = one-time token test on Dec 8 evening, removed after
+crons = ["20 12 * * *", "30 1 * * *"]
 
 # Remembers the outcome of the latest data update start (shown on the Worker's home page).
 [[kv_namespaces]]

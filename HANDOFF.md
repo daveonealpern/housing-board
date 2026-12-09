@@ -114,7 +114,9 @@ every chat session lives in its commit history.
   401 "Bad credentials", so the saved `GH_DISPATCH_TOKEN` is not a valid token (most likely a
   partial or wrong paste). Fix: regenerate the token in GitHub, paste the full `github_pat_...`
   value over the Worker secret. The Worker now trims spaces and quotes from the token. The
-  one-time 03:10 UTC test trigger is removed; the 4:20 AM run is the next test.
+  one-time 03:10 UTC test trigger is removed. David regenerated the token at 7:43 PM; a
+  one-time 04:20 UTC test started the workflow (GitHub answered 204), so on-time starts work.
+  That test trigger is removed too.
 - **Colton Lee website integration (in progress, awaiting David's approval of the preview).**
   Plan David approved: market tiles and a lead-and-link summary embedded on coltonlee.net,
   plus a weekly blog post (drafts first) for SEO. Built so far, all `noindex`:
