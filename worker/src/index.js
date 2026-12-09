@@ -170,7 +170,7 @@ async function dispatchUpdate(env, cron) {
   const res = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/' + WORKFLOW + '/dispatches', {
     method: 'POST',
     headers: {
-      'Authorization': 'Bearer ' + env.GH_DISPATCH_TOKEN,
+      'Authorization': 'Bearer ' + String(env.GH_DISPATCH_TOKEN).trim().replace(/^["']|["']$/g, ''),
       'Accept': 'application/vnd.github+json',
       'X-GitHub-Api-Version': '2022-11-28',
       'User-Agent': 'hsb-live-cron',

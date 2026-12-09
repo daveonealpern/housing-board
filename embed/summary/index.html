@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colton Lee Communities: market summary</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Embedded on the Colton Lee Communities website: the board's daily summary, lead
+   paragraphs only, the same height every day. "Read the full summary" opens the
+   address given as ?full=... (the latest weekly post on the Colton Lee blog). */
+:root{--gold:#B8823A;--gold-ink:#8E6B2E;--slate:#5C707B;--slate-dark:#3D4F58;--char:#2C3035;--white:#FAF8F5;--stone:#E8E2D9}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--white);color:var(--char);font-family:Inter,-apple-system,sans-serif}
+.wrap{padding:4px 2px 8px}
+.eyebrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--stone);padding-bottom:10px;margin-bottom:18px}
+.eyebrow b{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:13px;letter-spacing:.18em;color:var(--gold-ink)}
+.eyebrow span{font-size:12px;color:var(--slate)}
+.head{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:26px;line-height:1.3;color:var(--slate-dark);margin:0 0 22px}
+@media (max-width:600px){.head{font-size:21px}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media (max-width:700px){.cols{grid-template-columns:1fr;gap:22px}}
+.sec{border-top:2px solid var(--gold);padding-top:12px}
+h3{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:13px;letter-spacing:.16em;color:var(--slate-dark);margin:0 0 8px;text-transform:uppercase}
+.lead{font-size:15px;line-height:1.65;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
+.lead sup{font-size:9.5px;line-height:0}.lead sup a{color:var(--gold-ink);text-decoration:none}
+a.more{font-size:13px;color:var(--gold-ink);text-decoration:none;font-weight:500}
+.foot{border-top:1px solid var(--stone);margin-top:18px;padding-top:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--slate)}
+.foot a{color:var(--gold-ink);text-decoration:none;font-weight:500}
+</style></head><body><div class="wrap" id="m"></div>
+<script>
+const FULL = new URLSearchParams(location.search).get('full') || '../../';
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'});
+fetch('../../data.json', {cache: 'no-cache'}).then(r => r.json()).then(D => {
+  const N = D.narrative, map = {}, order = [];
+  const cited = t => esc(t).replace(/\s*\[(\d+)\]/g, (m, k) => { const s = N.sources[k]; if(!s) return ''; if(!map[k]){ order.push(k); map[k] = order.length; }
+    return '<sup>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener" title="' + esc(s.title) + '">' + map[k] + '</a>' : map[k]) + '</sup>'; });
+  const link = '<a class="more" href="' + esc(FULL) + '" target="_top">Read the full summary &rarr;</a>';
+  document.getElementById('m').innerHTML = '<div class="eyebrow"><b>MARKET INTELLIGENCE</b><span>Updated ' + fmtDate(N.as_of) + '</span></div>'
+    + '<p class="head">' + esc(N.headline) + '</p><div class="cols">'
+    + [['national', 'National'], ['west', 'California and the West']].map(([k, t]) => '<div class="sec"><h3>' + t + '</h3><p class="lead">' + cited((N.sections[k] || [''])[0]) + '</p>' + link + '</div>').join('')
+    + '</div><div class="foot"><span>Compiled daily from SEC filings, company releases and industry news. Not investment advice.</span>' + link + '</div>';
+});
+</script></body></html>
