@@ -100,6 +100,12 @@ every chat session lives in its commit history.
   above, inside or below the first range (`where` from `pull_track_record()`). David had read
   Toll's FY25 -0.9% as a miss although 11,292 sat inside 11,200 to 11,600; the figure is
   measured from the midpoint, and the label now says so. Service worker v16.
+- **Score bar replaced by three part boxes** (David's idea; he chose option B, stacked rows,
+  with box lengths proportional to each part's points). Each card now shows "Kept the
+  promise", "Close each quarter" and "Full year" on their own rows: a box filled to the
+  share earned, drawn as long as the part's maximum (a 20-point box is half a 40-point
+  one; scaled for builders that lack a part), and "36 out of 40" at the right. Replaces the
+  single stacked bar and the key added earlier the same morning. Service worker v17.
 
 ## Changes on Dec 8
 
