@@ -2756,6 +2756,7 @@ def _gtr_company(L, tk, cols):
                    "latest": _gtr_range(gs[-1]["lo"], gs[-1]["hi"], aunit),
                    "final": _gtr_fmt(a["actual"], aunit) if a["actual"] is not None else None,
                    "final_v": a["actual"], "gap": round((end - first) / first * 100, 1),
+                   "where": ("above" if end > gs[0]["hi"] else "below" if end < gs[0]["lo"] else "in"),
                    "gap_raw": (end - first) / first * 100,
                    "path": [{"date": g["date"], "pct": round(((g["lo"] + g["hi"]) / 2.0 - first) / first * 100, 2),
                              "range": _gtr_range(g["lo"], g["hi"], aunit), "src": g.get("src", "")} for g in gs]})

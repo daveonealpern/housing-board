@@ -613,6 +613,12 @@ const GTR_CSS = `
 .gtr-fyc{font-size:11.5px;color:var(--g-dim);text-align:center;line-height:1.35}
 .gtr-fyc.gtr-open{opacity:.55}
 .gtr-fyc .gtr-v{font-size:13px;color:var(--g-paper);font-variant-numeric:tabular-nums}
+.gtr-fyc .gtr-wh{display:block;font-size:10.5px;color:var(--g-dim);margin:1px 0 3px;letter-spacing:.01em}
+.gtr-bkey{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--g-dim);margin:6px 0 2px}
+.gtr-bkey span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.gtr-bkey b{color:var(--g-paper);font-weight:500;font-variant-numeric:tabular-nums}
+.gtr-bkey i{display:inline-block;width:10px;height:10px;border-radius:2px}
+.gtr-bkey i.gtr-k{background:var(--gtr-beat)}.gtr-bkey i.gtr-q{background:var(--gtr-on)}.gtr-bkey i.gtr-f{background:var(--gtr-fy)}
 .gtr-trk{position:relative;height:12px;margin:3px 0 5px}
 .gtr-trk::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--g-line)}
 .gtr-trk::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--g-line2)}
@@ -690,8 +696,14 @@ function gtrGrid(b, T){
 function gtrBar(b){
   const p = {kept: b.parts.kept || 0, volume: b.parts.volume || 0, margin: b.parts.margin || 0, full_year: b.parts.full_year || 0}, q = +(p.volume + p.margin).toFixed(1);
   const seg = (cls, v, lab) => v > 0 ? '<i class="' + cls + '" style="width:' + v + '%" title="' + gtrEsc(lab + ': ' + v.toFixed(1) + ' points') + '">' + (v >= 7 ? v.toFixed(0) : '') + '</i>' : '';
+  // Each part's maximum: its weight, scaled up when a builder has no number for another part
+  const W = {kept: 40, volume: 20, margin: 20, full_year: 20}, has = k => b.parts[k] != null;
+  const sc = 100 / Object.keys(W).filter(has).reduce((a, k) => a + W[k], 0);
+  const mx = {kept: has('kept') ? W.kept * sc : 0, q: ((has('volume') ? W.volume : 0) + (has('margin') ? W.margin : 0)) * sc, full_year: has('full_year') ? W.full_year * sc : 0};
+  const key = (cls, v, m, lab) => m ? '<span><i class="' + cls + '"></i>' + lab + ' <b>' + v.toFixed(0) + '</b> of ' + m.toFixed(0) + '</span>' : '';
   return '<div class="gtr-bar" role="img" aria-label="' + gtrEsc(b.name + ' index ' + b.score + ': kept ' + p.kept + ', close each quarter ' + q + ', full-year ' + p.full_year) + '">'
-    + seg('gtr-k', p.kept, 'Kept the promise') + seg('gtr-q', q, 'Close each quarter') + seg('gtr-f', p.full_year, 'Full-year forecast held') + '</div>';
+    + seg('gtr-k', p.kept, 'Kept the promise') + seg('gtr-q', q, 'Close each quarter') + seg('gtr-f', p.full_year, 'Full-year forecast held') + '</div>'
+    + '<div class="gtr-bkey">' + key('gtr-k', p.kept, mx.kept, 'Kept the promise') + key('gtr-q', q, mx.q, 'Close each quarter') + key('gtr-f', p.full_year, mx.full_year, 'Full year') + '</div>';
 }
 function gtrFyBars(b){
   // This builder's last three fiscal years, skipping a year that has only its first forecast so far.
@@ -701,7 +713,8 @@ function gtrFyBars(b){
     const w = Math.min(Math.abs(f.gap), 16) / 16 * 50, pos = f.gap >= 0;
     const txt = f.open ? 'first ' + f.first + ', latest ' + f.latest + ' (open)' : f.first + ' forecast, ended ' + f.final;
     return '<div class="gtr-fyc' + (f.open ? ' gtr-open' : '') + '"><div class="gtr-trk"><b style="' + (pos ? 'left:50%' : 'right:50%') + ';width:' + w.toFixed(1)
-      + '%;background:var(' + (pos ? '--gtr-beat' : '--gtr-on') + ')"></b></div><span class="gtr-v">' + gtrSgn(f.gap, 1) + '%</span>' + (f.open ? ' so far' : '') + '<br>' + gtrEsc(txt) + '</div>';
+      + '%;background:var(' + (pos ? '--gtr-beat' : '--gtr-on') + ')"></b></div><span class="gtr-v">' + gtrSgn(f.gap, 1) + '%</span>' + (f.open ? ' so far' : '')
+      + (f.where ? '<span class="gtr-wh">' + (f.where === 'in' ? 'inside' : f.where) + ' the range</span>' : '<br>') + gtrEsc(txt) + '</div>';
   };
   return '<div class="gtr-fyb">' + years.map(y => '<span class="gtr-h">' + gtrEsc(y) + '</span>').join('') + rows.map(cell).join('') + '</div>';
 }
@@ -750,7 +763,7 @@ function gtrTiles(T){
 function gtrCards(T){
   return gtrLegend() + '<div class="gtr-cards">' + T.builders.map(b => '<article class="gtr-box gtr-card"><div class="gtr-top"><div><div class="gtr-nm">' + gtrEsc(b.name) + '</div><div class="gtr-src">'
     + (b.promises ? 'Kept ' + b.kept + ' of ' + b.promises + ' &middot; ' : '') + gtrEsc(b.label) + '</div></div><div class="gtr-val"><b>' + b.score.toFixed(1) + '</b><small>index of 100</small></div></div>'
-    + gtrGrid(b, T) + gtrBar(b) + '<div class="gtr-lab">Full-year forecast, first guide to final</div>' + gtrFyBars(b)
+    + gtrGrid(b, T) + gtrBar(b) + '<div class="gtr-lab">Full-year forecast: final result vs the first guide\'s midpoint</div>' + gtrFyBars(b)
     + '<div class="gtr-read">' + gtrEsc(b.finding) + '</div><div class="gtr-foot"><span>FY ends ' + gtrEsc(b.fye) + (b.note ? ' &middot; ' + gtrEsc(b.note) : '') + '</span><span>' + T.builders.length + '-builder avg ' + T.avg.score.toFixed(1) + '</span></div></article>').join('')
     + '</div><div style="margin-top:12px">' + GTR_SCORE_LEGEND + '</div>';
 }

@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 8, 2026 (evening). Start any new chat about the board by reading this
+State as of December 9, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -89,6 +89,17 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 9
+
+- **Track Record cards easier to read** (David's request). Under each score bar, a key names
+  each color and shows points earned out of the maximum ("Kept the promise 36 of 40",
+  "Close each quarter 24 of 40", "Full year 15 of 20"; maxima scale up when a builder has no
+  number for a part, e.g. Dream Finders "Full year 45 of 100"). The full-year row now reads
+  "final result vs the first guide's midpoint" and each year says whether the result landed
+  above, inside or below the first range (`where` from `pull_track_record()`). David had read
+  Toll's FY25 -0.9% as a miss although 11,292 sat inside 11,200 to 11,600; the figure is
+  measured from the midpoint, and the label now says so. Service worker v16.
 
 ## Changes on Dec 8
 
