@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 8, 2026. Start any new chat about the board by reading this
+State as of December 8, 2026 (evening). Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -117,21 +117,26 @@ every chat session lives in its commit history.
   one-time 03:10 UTC test trigger is removed. David regenerated the token at 7:43 PM; a
   one-time 04:20 UTC test started the workflow (GitHub answered 204), so on-time starts work.
   That test trigger is removed too.
-- **Colton Lee website integration (in progress, awaiting David's approval of the preview).**
-  Plan David approved: market tiles and a lead-and-link summary embedded on coltonlee.net,
-  plus a weekly blog post (drafts first) for SEO. Built so far, all `noindex`:
-  `embed/markets/` (FRED rates; BLS producer prices for lumber, steel, concrete, drywall,
-  copper, plastics; EIA crude; TradingView free widgets for builder and land bank quotes,
-  delayed), `embed/summary/` (headline plus the National and West lead paragraphs,
-  `?full=` sets the "Read the full summary" target), `embed/preview/` (the section as it
-  would sit on a page), and `tools/website/weekly_post.py` (recap by Claude, market tables,
-  full summary, sources; sample in `website/samples/2026-12-07.html`). Licensing rule: the
-  board's Yahoo stock and futures prices and the ICE credit spreads never go on the website
-  (their terms bar republishing); only public government data and TradingView's widgets do.
-  Still to do after approval: install Wix Blog on the Colton site (not installed today),
-  a Wix API key as GitHub secret `WIX_API_KEY`, the Monday workflow that posts the draft,
-  and a handoff for the website project (embed heights per breakpoint, page placement).
-  GTR stays off the website for now (Warden and CLC separation).
+- **Track Record: Toll FY26 Q4 entered** (David asked, 9:39 PM). From the Dec 7 release
+  (SEC Ex. 99.1, saved under `tools/track-record/sources/TOL/`): Q4 3,432 homes against
+  3,450 to 3,550 and 25.3% adjusted margin against 26.0% (both short); FY26 10,484 homes;
+  new FY27 Q1 guide 1,600 to 1,700 at 25.0%; FY27 guide 8,500 to 9,500. The FY27 Q1
+  promise rolled the 12-quarter window to 2024 Q2 to 2027 Q1 for every builder (rule as
+  designed), which moved other scores by up to 2.6 points; Toll 75.1 to 74.8, average 57.1
+  to 57.6. `data.json` was rescored directly with `pull_track_record()`. The promise grid
+  now groups boxes by calendar year (partial years at the ends get narrower groups)
+  instead of fixed fours that read "2024 Q2+". Service worker v15.
+- **Colton Lee website integration.** Plan David approved: market tiles and a lead-and-link
+  summary embedded on coltonlee.net, plus a weekly blog post (drafts first) for SEO.
+  Built: `embed/markets/`, `embed/summary/`, `embed/preview/`, `tools/website/weekly_post.py`,
+  `tools/website/publish_wix.py`, `.github/workflows/weekly-post.yml` (details in SETUP.md,
+  "Colton Lee website"). Wix Blog installed on the Colton site Dec 8 by API. Waiting on
+  David: Wix API key as GitHub secret `WIX_API_KEY`; then send the Dec 7 sample
+  (`website/samples/2026-12-07.json`) as the first draft to check how Wix renders it.
+  Placement on the site belongs to the website project; its handoff is the project doc
+  `claude/Colton-Website-Market-Section-HANDOFF-2026-12-08.md`. Licensing rule: the
+  board's Yahoo prices and ICE spreads never go on the website. GTR stays off the website
+  for now (Warden and CLC separation).
 
 ## Changes on Dec 7
 
@@ -198,7 +203,7 @@ every chat session lives in its commit history.
 - **Transcript search** through Bing occasionally returns malformed RSS; the summary
   then falls back to the earnings release (and now retries for 10 days). No action
   needed unless it becomes common.
-- **Guidance Track Record next steps:** results due soon: Toll FY26 Q4 (Dec 7), Lennar
+- **Guidance Track Record next steps:** results due soon: Lennar
   FY26 Q4 (mid-December), KB FY26 Q4 (mid-December); Pulte, Meritage, Century, LGI, Dream
   Finders Q4 2026 in late January to February (steps in SETUP.md). Hovnanian and Meritage
   gave no guidance for their next quarter. Verify D.R. Horton's FY24 Q4 guide against a
