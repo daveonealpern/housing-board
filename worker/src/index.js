@@ -55,7 +55,9 @@ export default {
 
     if (url.pathname === '/' || url.pathname === '') {
       // Says only whether the update trigger's secret is present, never its value.
-      const trig = 'Data update trigger: GH_DISPATCH_TOKEN ' + (env && env.GH_DISPATCH_TOKEN ? 'is set' : 'is NOT set') + '\n';
+      let last = 'none recorded yet';
+      try { if (env && env.STATUS) last = (await env.STATUS.get('last_dispatch')) || last; } catch (e) { last = 'unreadable'; }
+      const trig = 'Data update trigger: GH_DISPATCH_TOKEN ' + (env && env.GH_DISPATCH_TOKEN ? 'is set' : 'is NOT set') + '\nLast start attempt: ' + last + '\n';
       return new Response('Housing Signal Board live quotes. GET /quotes\n' + trig,
         { headers: { ...cors, 'Content-Type': 'text/plain; charset=utf-8' } });
     }
@@ -152,9 +154,17 @@ function marketState(quotes) {
 const REPO = 'daveonealpern/housing-board';
 const WORKFLOW = 'update-housing-data.yml';
 
+// Keeps the outcome of the latest attempt in KV (binding STATUS) so the Worker's home
+// page can show it. Never stores the token.
+async function remember(env, cron, ok, detail) {
+  const line = new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC (' + cron + '): ' + (ok ? 'started' : 'NOT started') + (detail ? ', ' + detail : '');
+  console.log('Data update ' + line);
+  if (env.STATUS) { try { await env.STATUS.put('last_dispatch', line); } catch (e) { console.log('status write failed: ' + e); } }
+}
+
 async function dispatchUpdate(env, cron) {
   if (!env.GH_DISPATCH_TOKEN) {
-    console.log('Data update not started (' + cron + '): GH_DISPATCH_TOKEN is not set on this Worker.');
+    await remember(env, cron, false, 'GH_DISPATCH_TOKEN is not set on this Worker');
     return;
   }
   const res = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/' + WORKFLOW + '/dispatches', {
@@ -168,6 +178,10 @@ async function dispatchUpdate(env, cron) {
     },
     body: JSON.stringify({ ref: 'main' }),
   });
-  if (res.status === 204) console.log('Data update started (' + cron + ').');
-  else console.log('Data update not started (' + cron + '): GitHub answered ' + res.status + ' ' + (await res.text()).slice(0, 300));
+  if (res.status === 204) await remember(env, cron, true, 'GitHub answered 204');
+  else {
+    let msg = '';
+    try { msg = (JSON.parse(await res.text()).message || '').slice(0, 160); } catch (e) { msg = ''; }
+    await remember(env, cron, false, 'GitHub answered ' + res.status + (msg ? ' "' + msg + '"' : ''));
+  }
 }
