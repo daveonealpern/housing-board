@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "name": "Guidance Track Record",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "about": "Each row is one promise a public builder made to investors (next-quarter volume and margin guidance, and full-year guidance) and what it later reported. 'verified' means the figure was checked against an SEC filing, a company release or a verbatim call transcript. Operating guidance only; not investment advice.",
  "companies": {
   "TOL": {
@@ -1267,14 +1267,15 @@
    "metric": "margin",
    "lo": 26.0,
    "hi": 26.0,
-   "actual": null,
+   "actual": 25.3,
    "guide_src": "Q3 FY26 release 2026-08-18 (SEC Ex. 99.1; guidance table)",
    "guide_type": "filing",
    "guide_verified": true,
    "guide_checked": "2026-12-06",
-   "act_src": null,
-   "act_type": null,
-   "act_verified": false
+   "act_src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1)",
+   "act_type": "filing",
+   "act_verified": true,
+   "act_checked": "2026-12-08"
   },
   {
    "co": "TOL",
@@ -1283,11 +1284,44 @@
    "metric": "volume",
    "lo": 3450,
    "hi": 3550,
-   "actual": null,
+   "actual": 3432,
    "guide_src": "Q3 FY26 release 2026-08-18 (SEC Ex. 99.1; guidance table)",
    "guide_type": "filing",
    "guide_verified": true,
    "guide_checked": "2026-12-06",
+   "act_src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1)",
+   "act_type": "filing",
+   "act_verified": true,
+   "act_checked": "2026-12-08"
+  },
+  {
+   "co": "TOL",
+   "fq": "FY27 Q1",
+   "period_end": "2027-01",
+   "metric": "margin",
+   "lo": 25.0,
+   "hi": 25.0,
+   "actual": null,
+   "guide_src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1; guidance table)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-08",
+   "act_src": null,
+   "act_type": null,
+   "act_verified": false
+  },
+  {
+   "co": "TOL",
+   "fq": "FY27 Q1",
+   "period_end": "2027-01",
+   "metric": "volume",
+   "lo": 1600,
+   "hi": 1700,
+   "actual": null,
+   "guide_src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1; guidance table)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-08",
    "act_src": null,
    "act_type": null,
    "act_verified": false
@@ -3265,6 +3299,17 @@
    "verified": true
   },
   {
+   "co": "TOL",
+   "fy": "FY27",
+   "date": "2026-12-07",
+   "lo": 8500,
+   "hi": 9500,
+   "src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1; guidance table)",
+   "src_type": "filing",
+   "verified": true,
+   "checked": "2026-12-08"
+  },
+  {
    "co": "LEN",
    "fy": "FY24",
    "date": "2023-12-14",
@@ -3971,8 +4016,17 @@
   {
    "co": "TOL",
    "fy": "FY26",
+   "actual": 10484,
+   "src": "Q4 FY26 release 2026-12-07 (SEC Ex. 99.1)",
+   "src_type": "filing",
+   "verified": true,
+   "checked": "2026-12-08"
+  },
+  {
+   "co": "TOL",
+   "fy": "FY27",
    "actual": null,
-   "src": "Pending: Q4 FY26 report expected in December 2026",
+   "src": "Pending: Q4 FY27 report expected in December 2027",
    "src_type": null,
    "verified": false
   },
