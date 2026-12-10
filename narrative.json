@@ -579,7 +579,12 @@
     "https://www.housingwire.com/articles/austin-new-home-weslynn/",
     "https://www.housingwire.com/articles/low-commission-real-costs/",
     "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
-    "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/"
+    "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnFsQW0tTXVmcTh5T1RBbGNlanhxQ3RBd2xUNWZvaUROM0xHNnNSWDdUU21Bd2lNWkx5WGNCLTVOek52MlIwekdsTTV4ZldEcW1MQzljNkoxVHJ3YlNtVVVzNWg5TzFuMG1CQ1N5WkhaNXh1WVhqMTRIamZXWjZ3Z2JQckw1dm9NZmJsSTJCc0dWR3VjTXp6R2M3cDQxSm1HYU93?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEFsdXdvYUNucVp6UUxwam1MTnk4djBFejB4LVZ1UzBibnRJNWhaWXVxbjFubm1jX0lQa09HMzdnUm5tcDNUTmpKTXlJcUFkRDY4MFVpMVpGQS1uUzRPOXFhbkJnNjhwSUR4MUpwNGhEajlIYndMRENtTzVrd3NrOVljWlhTUjVNdV96dGlhRVN1eTRtcmlsZElnM1lkZFY5QnNBblk4LTFxXy1tcXNr?oc=5",
+    "https://www.housingwire.com/articles/new-home-sales-recruiting/",
+    "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
+    "https://www.housingwire.com/articles/lumber-drop-home-prices/"
   ],
   "brief_as_of": "2026-11-20",
   "marks": {
@@ -775,14 +780,14 @@
     "FOR": 21.9,
     "FPH": 4.48,
     "LBR=F": 550.5,
-    "HRC=F": 1454.0,
-    "HG=F": 5.5925,
-    "ALI=F": 2808.5,
-    "CL=F": 81.76,
-    "HO=F": 3.3647,
-    "NG=F": 3.681
+    "HRC=F": 1420.0,
+    "HG=F": 5.62,
+    "ALI=F": 2808.25,
+    "CL=F": 82.35,
+    "HO=F": 3.3506,
+    "NG=F": 3.784
   },
-  "next_id": 570,
+  "next_id": 575,
   "since": "2026-12-09",
   "as_of": "2026-12-10",
   "headline": "The Fed raised rates Dec 9 and HousingWire expects mortgages to stay above 7%, deepening Toll Brothers' demand warning.",
@@ -1980,7 +1985,7 @@
   "x_since": {
     "LEN": "2130731706055311579",
     "PHM": "2083285617983545601",
-    "TOL": "2130829913498481037",
+    "TOL": "2130860114680873107",
     "KBH": "2130648658810921261",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -5132,6 +5137,58 @@
       "2026-12-10"
     ],
     "elyrias122unitblackriverforgehousingprojectwinsconditionalus": [
+      0,
+      "2026-12-10"
+    ],
+    "mrpinvestorshaveopportunitytoleadmillrosepropertiesincsecuri": [
+      0,
+      "2026-12-10"
+    ],
+    "howinvestorsarereactingtolennarlenhighmortgageratepressure": [
+      0,
+      "2026-12-10"
+    ],
+    "pultegroupannouncescommunityingreencovesprings": [
+      1,
+      "2026-12-10"
+    ],
+    "tollbrotherssayshousingisfreezingandthefedissettoraiseratest": [
+      1,
+      "2026-12-10"
+    ],
+    "leveebreachfloodscaliforniapropertyhousingover1700animalslea": [
+      0,
+      "2026-12-10"
+    ],
+    "samabuildbringscustomcraftsmanshipandluxuryconstructionexper": [
+      0,
+      "2026-12-10"
+    ],
+    "thequesttomakeacenturyoldsocalhomesaferagainstwildfires": [
+      0,
+      "2026-12-10"
+    ],
+    "floridacountywaivespermitfeesforfloodedhomesbutweighs2545dra": [
+      0,
+      "2026-12-10"
+    ],
+    "landlordreportsupto40utilitysavingswithheatpumpsplansrollout": [
+      0,
+      "2026-12-10"
+    ],
+    "bloomingtoneyes13mbuyfor45unitbridgehousingonbloomfieldroad": [
+      0,
+      "2026-12-10"
+    ],
+    "worcesterplancutsparkingminimumsfornewhousing": [
+      0,
+      "2026-12-10"
+    ],
+    "pittsburghmayorpitches149mhousingplanfor2027": [
+      0,
+      "2026-12-10"
+    ],
+    "valiancecapitaltoacquiresixpropertyberkeleystudenthousingpor": [
       0,
       "2026-12-10"
     ]
