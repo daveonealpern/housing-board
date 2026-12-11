@@ -1354,19 +1354,48 @@ def load_brief():
                 "land": [], "socal": [], "ventura": [], "takeaway": []}
 
 
+def _quarter_end_after(prev_end, filed):
+    """The latest fiscal quarter end (prev_end plus a multiple of three months) that
+    closed at least 10 days before an earnings release was filed, or None."""
+    import calendar
+    d, cut, best = datetime.date.fromisoformat(prev_end), datetime.date.fromisoformat(filed), None
+    for _ in range(8):
+        y, m = d.year + (d.month + 2) // 12, (d.month + 2) % 12 + 1
+        nxt = datetime.date(y, m, calendar.monthrange(y, m)[1])
+        if nxt + datetime.timedelta(days=10) > cut:
+            break
+        best = d = nxt
+    return best.isoformat() if best else None
+
 def refresh_brief(builders):
+    """Rewrite the builder brief when a builder reports a quarter the brief has not read.
+    Two triggers: the earnings release (8-K Item 2.02, exhibit 99), the day results come
+    out, and the 10-Q or 10-K, two to four weeks later, which adds segment and land detail.
+    covered[ticker] is the last 10-Q/10-K period read; covered_releases[ticker] the last
+    release read, so the filing for the same quarter still triggers its own rewrite."""
     brief = load_brief()
     covered = brief.get("covered", {}) or {}
+    rel_cov = brief.get("covered_releases", {}) or {}
 
     fresh = [b for b in builders
              if b.get("period") and b["period"] > covered.get(b["ticker"], "")]
+    fresh_tk = {b["ticker"] for b in fresh}
+    for b in builders:
+        tk, e8k = b.get("ticker"), b.get("earnings_8k")
+        if not e8k or tk in fresh_tk or (rel_cov.get(tk) or {}).get("acc") == e8k.get("acc"):
+            continue
+        base = max(covered.get(tk, ""), (rel_cov.get(tk) or {}).get("period", ""), b.get("period") or "")
+        q = _quarter_end_after(base, e8k["filed"]) if base else None
+        if q:
+            fresh.append({**b, "period": q, "release": e8k})
 
     if not fresh:
         brief["stale"] = []
         return brief
 
-    names = ", ".join("%s (%s)" % (b["ticker"], b["period"]) for b in fresh)
-    print("  new filings since last brief: %s" % names)
+    names = ", ".join("%s (%s%s)" % (b["ticker"], b["period"], ", release" if b.get("release") else "")
+                      for b in fresh)
+    print("  new since last brief: %s" % names)
 
     if not ANTHROPIC_KEY:
         brief["stale"] = [{"ticker": b["ticker"], "period": b["period"], "url": b.get("url")}
@@ -1377,21 +1406,33 @@ def refresh_brief(builders):
 
     extracts = []
     for b in fresh:
-        if not b.get("url"):
+        rel = b.get("release")
+        if not rel and not b.get("url"):
             continue
         try:
-            req = urllib.request.Request(b["url"], headers={"User-Agent": SEC_UA})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                raw = r.read()
-            if raw[:2] == b"\x1f\x8b":
-                raw = gzip.decompress(raw)
-            text = strip_html(raw.decode("utf-8", "ignore"))[:180000]
+            if rel:
+                text = eightk_text(rel["url"], limit=120000)
+                if text.startswith("(text unavailable"):
+                    raise RuntimeError(text)
+                period = "%s (from the earnings release filed %s; the 10-Q or 10-K is not out yet, " \
+                         "so leave segment or land detail it does not give as null)" % (b["period"], rel["filed"])
+            else:
+                req = urllib.request.Request(b["url"], headers={"User-Agent": SEC_UA})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    raw = r.read()
+                if raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+                text = strip_html(raw.decode("utf-8", "ignore"))[:180000]
+                period = b["period"]
             got = parse_json_reply(anthropic(EXTRACT_PROMPT.format(
-                name=b["name"], ticker=b["ticker"], period=b["period"], text=text), 2000))
+                name=b["name"], ticker=b["ticker"], period=period, text=text), 2000))
             if got:
-                got.update({"ticker": b["ticker"], "name": b["name"], "quarter": b["period"]})
+                got.update({"ticker": b["ticker"], "name": b["name"], "quarter": b["period"],
+                            "source": "earnings release" if rel else (b.get("form") or "10-Q/10-K")})
+                if rel:
+                    got["release_acc"], got["release_filed"] = rel["acc"], rel["filed"]
                 extracts.append(got)
-                print("    read %s" % b["ticker"])
+                print("    read %s%s" % (b["ticker"], " (release)" if rel else ""))
         except Exception as e:
             note("Could not read %s filing: %s" % (b["ticker"], e))
         time.sleep(1)
@@ -1429,8 +1470,11 @@ def refresh_brief(builders):
     history = brief.get("metric_history", {}) or {}
     for e in extracts:
         h = history.setdefault(e["ticker"], [])
-        if not any(x.get("quarter") == e["quarter"] for x in h):
-            h.append({"quarter": e["quarter"], **{k: e.get(k) for k in NUMFIELDS}})
+        same = [x for x in h if x.get("quarter") == e["quarter"]]
+        if same and same[0].get("source") == "earnings release" and e["source"] != "earnings release":
+            h.remove(same[0]); same = []          # the 10-Q/10-K supersedes the release
+        if not same:
+            h.append({"quarter": e["quarter"], "source": e["source"], **{k: e.get(k) for k in NUMFIELDS}})
             h.sort(key=lambda x: x["quarter"])
             history[e["ticker"]] = h[-8:]
 
@@ -1446,7 +1490,8 @@ def refresh_brief(builders):
             per = datetime.date.fromisoformat(e["quarter"]).strftime("%b %Y") + " qtr"
         except Exception:
             per = e["quarter"]
-        r.update({"period": per, "source": "Filing for period ending %s" % e["quarter"]})
+        r.update({"period": per, "source": ("Earnings release for the quarter ending %s" if e["source"] == "earnings release"
+                                            else "Filing for period ending %s") % e["quarter"]})
         if e.get("build_cost"):   r["build_cost"] = e["build_cost"]
         if e.get("cycle_time"):   r["cycle_time"] = e["cycle_time"]
         if e.get("cost_drivers"): r["drivers"] = e["cost_drivers"]
@@ -1472,12 +1517,17 @@ def refresh_brief(builders):
         "stale": [],
     })
     for e in extracts:
-        covered[e["ticker"]] = e["quarter"]
+        if e["source"] == "earnings release":
+            rel_cov[e["ticker"]] = {"acc": e["release_acc"], "filed": e["release_filed"], "period": e["quarter"]}
+        else:
+            covered[e["ticker"]] = e["quarter"]
     brief["covered"] = covered
+    brief["covered_releases"] = rel_cov
 
     with open(BRIEF_PATH, "w") as f:
         json.dump(brief, f, indent=2)
-    print("  brief rewritten from %d filing(s)" % len(extracts))
+    n_rel = sum(1 for e in extracts if e["source"] == "earnings release")
+    print("  brief rewritten from %d filing(s) and %d earnings release(s)" % (len(extracts) - n_rel, n_rel))
     return brief
 
 
