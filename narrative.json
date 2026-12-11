@@ -826,26 +826,26 @@
     ]
   },
   "px": {
-    "DHI": 148.04,
-    "LEN": 78.32,
-    "PHM": 128.03,
+    "DHI": 148.025,
+    "LEN": 78.33,
+    "PHM": 128.06,
     "NVR": 5507.0,
-    "TOL": 142.79,
-    "KBH": 45.09,
-    "MTH": 63.79,
-    "CCS": 49.705,
-    "LGIH": 37.015,
+    "TOL": 142.565,
+    "KBH": 45.245,
+    "MTH": 63.84,
+    "CCS": 50.0,
+    "LGIH": 37.23,
     "MHO": 128.05,
-    "MRP": 24.42,
-    "FOR": 21.5,
-    "FPH": 4.365,
-    "LBR=F": 549.5,
+    "MRP": 24.45,
+    "FOR": 21.485,
+    "FPH": 4.388,
+    "LBR=F": 548.0,
     "HRC=F": 1470.0,
-    "HG=F": 5.439,
+    "HG=F": 5.442,
     "ALI=F": 2764.5,
-    "CL=F": 76.3,
-    "HO=F": 3.2131,
-    "NG=F": 3.995
+    "CL=F": 76.2,
+    "HO=F": 3.215,
+    "NG=F": 4.006
   },
   "next_id": 635,
   "since": "2026-12-11",
@@ -5682,6 +5682,14 @@
       "2026-12-11"
     ],
     "californiastormfloodsabout1000propertiesbutstandardhomeinsur": [
+      0,
+      "2026-12-11"
+    ],
+    "forestargroupincsecfilingdec112026": [
+      0,
+      "2026-12-11"
+    ],
+    "forestargroup2027annualmeetingproxyfiled": [
       0,
       "2026-12-11"
     ]
