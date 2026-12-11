@@ -135,7 +135,7 @@ def fred(path, **params):
         except urllib.error.HTTPError as e:
             if attempt < 2 and e.code == 429:
                 time.sleep(20 * (attempt + 1)); continue
-            if attempt < 2 and e.code in (502, 503):
+            if attempt < 2 and e.code in (500, 502, 503, 504):
                 time.sleep(4 * (attempt + 1)); continue
             raise
         except Exception:
@@ -477,7 +477,7 @@ def pull_fred():
     out, release_of = {}, {}
     for sid, name, bucket, lead, units, good, read, search_text in SERIES:
         active = sid
-        obs = None
+        obs, fail = None, ""
         for _ in range(2):
             try:
                 r = fred("/series/observations", series_id=active,
@@ -492,16 +492,18 @@ def pull_fred():
                     alt, _title = resolve_series_id(active, search_text)
                     if alt and alt != active:
                         active = alt; continue
-                note("FRED %s failed: HTTP %s" % (active, e.code)); break
+                fail = "HTTP %s" % e.code; break
             except Exception as e:
-                note("FRED %s failed: %s" % (active, e)); break
+                fail = str(e); break
 
         if obs is None:
-            # Keep the last good values rather than showing an empty tile
+            # Keep the last good values rather than showing an empty tile; one issue line either way
             prev = _previous_series().get(sid) or {}
             if prev.get("obs"):
                 obs = prev["obs"]
-                note("FRED %s: showing the previous values (last %s)" % (active, obs[-1]["d"]))
+                note("FRED %s failed (%s); showing the previous values (last %s)" % (active, fail, obs[-1]["d"]))
+            else:
+                note("FRED %s failed: %s" % (active, fail))
         rec = {"name": name, "bucket": bucket, "lead": lead, "units": units,
                "good": good, "read": read, "sid": active, "obs": obs or []}
         if sid in EXAMPLES:
