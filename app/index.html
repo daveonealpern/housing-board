@@ -504,7 +504,10 @@ function renderBuilders(){
   const chips = [];
   if(b.as_of) chips.push('<span class="chip">Brief updated ' + esc(shortDate(b.as_of)) + '</span>');
   if((b.stale || []).length) chips.push('<span class="chip warn">' + b.stale.length + ' new filing' + (b.stale.length > 1 ? 's' : '') + ' to read</span>');
-  if((app.next_filings || []).length) chips.push('<span class="chip">Next: ' + esc(app.next_filings[0].name.replace(/ annual report$/, '') + ', ' + app.next_filings[0].when) + '</span>');
+  // Next results release, estimated from each builder's last release (data run); the brief's own list is the fallback
+  const nx = (D.next_reports || [])[0];
+  if(nx) chips.push('<span class="chip">Next results: ' + esc(nx.name) + ', about ' + esc(shortDate(nx.est)) + '</span>');
+  else if((app.next_filings || []).length) chips.push('<span class="chip">Next: ' + esc(app.next_filings[0].name.replace(/ annual report$/, '') + ', ' + app.next_filings[0].when) + '</span>');
   h += '<section class="sec"><p class="eyebrow">Public builders</p><div class="title-row"><h1 class="title">Builders</h1>' + FOLD_ALL + '</div>' + (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') + '</section>';
 
   const cr = rows.filter(r => r.cancel != null).sort((a, b) => b.cancel - a.cancel);

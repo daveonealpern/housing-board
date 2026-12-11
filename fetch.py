@@ -118,9 +118,30 @@ def get_json(url, headers=None, tries=3):
                 time.sleep(3); continue
             raise
 
+_FRED_LAST = [0.0]
+
 def fred(path, **params):
+    """FRED allows 120 requests a minute per key, and a run makes about 130 (three per
+    series). Calls are spaced 0.6 s apart, and a 429 waits 20 s, then 40 s, before retrying."""
     params.update({"api_key": FRED_KEY, "file_type": "json"})
-    return get_json(FRED_BASE + path + "?" + urllib.parse.urlencode(params))
+    url = FRED_BASE + path + "?" + urllib.parse.urlencode(params)
+    for attempt in range(3):
+        gap = 0.6 - (time.time() - _FRED_LAST[0])
+        if gap > 0:
+            time.sleep(gap)
+        _FRED_LAST[0] = time.time()
+        try:
+            return get_json(url, tries=1)
+        except urllib.error.HTTPError as e:
+            if attempt < 2 and e.code == 429:
+                time.sleep(20 * (attempt + 1)); continue
+            if attempt < 2 and e.code in (502, 503):
+                time.sleep(4 * (attempt + 1)); continue
+            raise
+        except Exception:
+            if attempt < 2:
+                time.sleep(3); continue
+            raise
 
 # ---------------------------------------------------------------------------
 # Indicator registry.  lead = months of forecasting lead (negative = lagging).
@@ -440,6 +461,18 @@ def resolve_series_id(sid, search_text):
         note("Search fallback failed for %s: %s" % (sid, e))
     return None, None
 
+_PREV_SERIES = []
+
+def _previous_series():
+    """Series from the last committed data.json, for falling back when a pull fails."""
+    if not _PREV_SERIES:
+        try:
+            with open(OUT_PATH) as fh:
+                _PREV_SERIES.append(json.load(fh).get("series", {}) or {})
+        except Exception:
+            _PREV_SERIES.append({})
+    return _PREV_SERIES[0]
+
 def pull_fred():
     out, release_of = {}, {}
     for sid, name, bucket, lead, units, good, read, search_text in SERIES:
@@ -463,6 +496,12 @@ def pull_fred():
             except Exception as e:
                 note("FRED %s failed: %s" % (active, e)); break
 
+        if obs is None:
+            # Keep the last good values rather than showing an empty tile
+            prev = _previous_series().get(sid) or {}
+            if prev.get("obs"):
+                obs = prev["obs"]
+                note("FRED %s: showing the previous values (last %s)" % (active, obs[-1]["d"]))
         rec = {"name": name, "bucket": bucket, "lead": lead, "units": units,
                "good": good, "read": read, "sid": active, "obs": obs or []}
         if sid in EXAMPLES:
@@ -2308,6 +2347,26 @@ def refresh_calls(state, builders, lb_filings):
         time.sleep(1)
     return calls
 
+def next_reports(calls, today=None):
+    """Next earnings release expected from each homebuilder: its latest results release
+    (SEC 8-K, Item 2.02) plus 91 days, as builders report on a steady quarterly rhythm.
+    Soonest first, skipping any more than a week overdue (likely already out under a
+    different filing). Replaces the brief's hand-written "next filings" in the app."""
+    today = today or datetime.date.today()
+    out = []
+    for c in calls or []:
+        if c.get("ticker") in LANDBANK_TICKERS or not c.get("filed"):
+            continue
+        try:
+            est = datetime.date.fromisoformat(c["filed"]) + datetime.timedelta(days=91)
+        except ValueError:
+            continue
+        if est < today - datetime.timedelta(days=7):
+            continue
+        out.append({"ticker": c["ticker"], "name": c.get("name", c["ticker"]), "est": est.isoformat(),
+                    "last": c["filed"], "last_period": c.get("period", "")})
+    return sorted(out, key=lambda r: r["est"])[:5]
+
 def calls_for_page(state):
     return sorted((state.get("calls") or {}).values(), key=lambda c: c.get("filed", ""), reverse=True)
 
@@ -2949,6 +3008,7 @@ def main():
         "news": news,
         "narrative": narrative_for_page(narrative),
         "calls": calls_for_page(narrative),
+        "next_reports": next_reports(calls_for_page(narrative)),
         "billing": BILLING,
         "resale": resale,
         "headlines": headlines,
