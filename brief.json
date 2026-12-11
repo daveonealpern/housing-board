@@ -140,10 +140,10 @@
     {
       "ticker": "TOL",
       "name": "Toll Brothers, Inc.",
-      "quarter": "2026-10-31",
+      "quarter": "Oct 2026",
       "deliveries": "3,432 (-0.3% YoY)",
       "orders": "2,217 units, $2.11 billion (-14.7% YoY units; value down from $2.53 billion)",
-      "margin": "Home sales gross margin 23.0% GAAP; adjusted (excludes interest and inventory write-downs) 25.3%",
+      "margin": "23.0% (25.3% adj)",
       "cancels": "8.4% of signed contracts in the quarter (3.8% of beginning-quarter backlog)",
       "lots_owned": "30,465 (approximately 30,500, about 41% of lots owned and optioned)",
       "lots_optioned": "43,440 optioned (approximately 73,900 owned and optioned in total)",

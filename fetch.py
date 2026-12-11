@@ -1269,7 +1269,7 @@ given, leave the unit field null.
   "orders": "net new orders with YoY change, or null",
   "orders_units": "net new orders this quarter as a bare integer, or null",
   "orders_yoy_pct": "YoY change in net orders as a signed number, or null",
-  "margin": "homebuilding gross margin percent, note if adjusted, or null",
+  "margin": "homebuilding gross margin as 'NN.N%' (as reported), then the adjusted figure in parentheses if the company gives one, e.g. '23.0% (25.3% adj)', or null",
   "margin_pct": "homebuilding gross margin as a bare number, or null",
   "cancels": "cancellation rate and its basis, or null",
   "cancel_rate_pct": "cancellation rate as a bare number, or null",
@@ -1353,6 +1353,21 @@ def load_brief():
         return {"as_of": None, "covered": {}, "national": [], "metrics": [],
                 "land": [], "socal": [], "ventura": [], "takeaway": []}
 
+
+def _brief_row(e):
+    """One builder row for the brief's table, in the display form the pages expect:
+    quarter as 'Oct 2026', margin as '23.0% (25.3% adj)'."""
+    row = {k: e.get(k) for k in ("ticker", "name", "quarter", "deliveries", "orders", "margin", "cancels",
+                                 "lots_owned", "lots_optioned", "communities", "incentives")}
+    try:
+        row["quarter"] = datetime.date.fromisoformat(e["quarter"]).strftime("%b %Y")
+    except Exception:
+        pass
+    m = str(row.get("margin") or "")
+    pcts = re.findall(r"\d+(?:\.\d+)?%", m)
+    if len(pcts) >= 2 and re.search(r"adj", m, re.I) and not re.match(r"^\s*\d", m):
+        row["margin"] = "%s (%s adj)" % (pcts[0], pcts[1])
+    return row
 
 def _quarter_end_after(prev_end, filed):
     """The latest fiscal quarter end (prev_end plus a multiple of three months) that
@@ -1458,10 +1473,7 @@ def refresh_brief(builders):
     # keep any builder row we did not refresh this run
     kept = [m for m in brief.get("metrics", [])
             if m.get("ticker") not in {e["ticker"] for e in extracts}]
-    rows = kept + [{k: e.get(k) for k in
-                    ("ticker", "name", "quarter", "deliveries", "orders", "margin", "cancels",
-                     "lots_owned", "lots_optioned", "communities", "incentives")}
-                   for e in extracts]
+    rows = kept + [_brief_row(e) for e in extracts]
 
     # Append this quarter to each builder's numeric history rather than
     # overwrite it, so charts can plot a trend once more than one quarter
