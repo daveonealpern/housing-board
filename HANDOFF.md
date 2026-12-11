@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 9, 2026. Start any new chat about the board by reading this
+State as of December 11, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -89,6 +89,25 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 11
+
+- **"1 issue" badge fixed** (David, 7:28 AM). FRED allows 120 requests a minute and a run
+  makes about 130 (three per series), so one late series hit HTTP 429 on Dec 10 (WPU137) and
+  Dec 11 (WPU1333) and showed empty. FRED calls are now spaced 0.6 s apart, retry 429 after
+  20 s then 40 s and 500 to 504 after 4 to 8 s, and a series that still fails keeps the last
+  run's values (one issue line, "showing the previous values"). Verified with two manual runs
+  (15:30 and 15:36 UTC): all 44 series, 0 issues.
+- **App "Next" chip now comes from data.** It showed "Next: Toll Brothers, December" after Toll
+  had reported Dec 7, because it came from the brief's hand-written list. `next_reports()` in
+  `fetch.py` estimates each builder's next results release as its last 8-K Item 2.02 plus 91
+  days ("Next results: Lennar, about Dec 16"). Service worker v18.
+- **Open, structural: the brief lags earnings by 2 to 4 weeks.** `refresh_brief()` rewrites only
+  when a new 10-Q or 10-K period appears in SEC data; builders file those 2 to 4 weeks after
+  the earnings release, so the brief still reads "updated Nov 20" though Toll reported Dec 7
+  (its 10-K is due later in December). Proposed to David: also rewrite from the earnings
+  release (Ex. 99.1) when it lands, then again when the 10-Q or 10-K adds segment detail.
+  Estimated cost under $1 a month. Awaiting his decision.
 
 ## Changes on Dec 9
 
