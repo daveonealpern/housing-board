@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-10",
-  "fail_count": 0,
+  "checked": "2026-12-11",
+  "fail_count": 1,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2114,7 +2114,7 @@
   "x_since": {
     "LEN": "2131041271405793716",
     "PHM": "2083285617983545601",
-    "TOL": "2131048835317407787",
+    "TOL": "2131192302613995931",
     "KBH": "2131068354580398232",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2124,7 +2124,7 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2130811484783378714",
+    "richmond": "2131180190906642723",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2130706996093506038",
@@ -2136,17 +2136,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-10",
-    "brookfield": "2026-12-10",
-    "olson": "2026-12-10",
-    "risewell": "2026-12-10",
-    "rmv": "2026-12-10",
-    "MRP": "2026-12-10",
-    "FOR": "2026-12-10",
-    "FPH": "2026-12-10",
-    "varde": "2026-12-10",
-    "kennedy": "2026-12-10",
-    "walton": "2026-12-10"
+    "taylor": "2026-12-11",
+    "brookfield": "2026-12-11",
+    "olson": "2026-12-11",
+    "risewell": "2026-12-11",
+    "rmv": "2026-12-11",
+    "MRP": "2026-12-11",
+    "FOR": "2026-12-11",
+    "FPH": "2026-12-11",
+    "varde": "2026-12-11",
+    "kennedy": "2026-12-11",
+    "walton": "2026-12-11"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -5416,6 +5416,54 @@
     "aocs30bhomesactrevivedamidhousingcrisis": [
       0,
       "2026-12-10"
+    ],
+    "giantluxuryhomebuildertollbrothersispositioningitselftoberea": [
+      1,
+      "2026-12-11"
+    ],
+    "isthereabubbleinlandbankingwhyonelenderexpectstroublewithin1": [
+      0,
+      "2026-12-11"
+    ],
+    "cityoflasvegasfinalizessaleofcashmancenterpropertytolennar": [
+      1,
+      "2026-12-11"
+    ],
+    "tollbrothersisreadytobuysmallerhomebuilderswithsomeofits16bi": [
+      0,
+      "2026-12-11"
+    ],
+    "whyiskbhomestockslidingtoday": [
+      0,
+      "2026-12-11"
+    ],
+    "kbhomewillscotmobileminiaaonrushenterprisesandgibraltarshare": [
+      0,
+      "2026-12-11"
+    ],
+    "tollbrotherseyessmallerhomebuildersandlandbuysashousingmarke": [
+      0,
+      "2026-12-11"
+    ],
+    "lennarhomesedgesgranvillehomesbyfewerthan20votesasfresnobusi": [
+      0,
+      "2026-12-11"
+    ],
+    "thousandoakscouncilvotestopurchasestalledqualityinnhousingsi": [
+      1,
+      "2026-12-11"
+    ],
+    "norfolkhousingauthoritygetshudtroubledrating": [
+      0,
+      "2026-12-11"
+    ],
+    "buckeyedowntownapartmentsmonteverdehousingplansadvance": [
+      0,
+      "2026-12-11"
+    ],
+    "californiasracetoprotectcoastalhomesputsbeachesatrisk": [
+      0,
+      "2026-12-11"
     ]
   },
   "calls": {
