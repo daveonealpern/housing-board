@@ -48,7 +48,8 @@ every chat session lives in its commit history.
 - **Data:** about 44 FRED series, 10 public builders' 10-Q/10-K metrics, Redfin resale
   for Ventura County, California and the US, 7 commodity futures with year-to-date
   charts, construction costs, land bankers (Millrose, Forestar, Five Point plus private).
-- **Filing brief:** rewritten by Claude whenever a builder files a 10-Q or 10-K.
+- **Filing brief:** rewritten by Claude when a builder's earnings release comes out, and
+  again when its 10-Q or 10-K adds the detail.
 - **Daily narrative:** national, California and the West, Ventura County. Follows on
   from the prior edition, tracks open claims, explains any reversal ("Revised call"),
   cites sources [n], at most 5 changes a day.
@@ -102,12 +103,15 @@ every chat session lives in its commit history.
   had reported Dec 7, because it came from the brief's hand-written list. `next_reports()` in
   `fetch.py` estimates each builder's next results release as its last 8-K Item 2.02 plus 91
   days ("Next results: Lennar, about Dec 16"). Service worker v18.
-- **Open, structural: the brief lags earnings by 2 to 4 weeks.** `refresh_brief()` rewrites only
-  when a new 10-Q or 10-K period appears in SEC data; builders file those 2 to 4 weeks after
-  the earnings release, so the brief still reads "updated Nov 20" though Toll reported Dec 7
-  (its 10-K is due later in December). Proposed to David: also rewrite from the earnings
-  release (Ex. 99.1) when it lands, then again when the 10-Q or 10-K adds segment detail.
-  Estimated cost under $1 a month. Awaiting his decision.
+- **Brief now follows earnings releases** (David approved, 8:04 AM: "keep information as
+  current as possible"). `refresh_brief()` rewrites when a builder's earnings release (8-K
+  Item 2.02, exhibit 99) covers a quarter it has not read, and again when the 10-Q or 10-K
+  for that quarter adds segment and land detail. `covered` tracks filings read,
+  `covered_releases` releases read; `_quarter_end_after()` works out the release's quarter
+  from the last period read. A filing's numbers replace a release's in `metric_history` for
+  the same quarter. Run at 16:07 UTC rewrote the brief from Toll's Dec 7 release ("Brief
+  updated Dec 11"). `_brief_row()` now formats rows as the pages expect (quarter "Oct 2026",
+  margin "23.0% (25.3% adj)"). About 40 extra rewrites a year, under $1 a month.
 
 ## Changes on Dec 9
 
