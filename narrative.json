@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-11",
-  "fail_count": 0,
+  "fail_count": 1,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2284,7 +2284,7 @@
   "x_since": {
     "LEN": "2131041271405793716",
     "PHM": "2083285617983545601",
-    "TOL": "2131411228786569726",
+    "TOL": "2131449220163055730",
     "KBH": "2131068354580398232",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -5760,6 +5760,62 @@
       "2026-12-11"
     ],
     "adalguisauretaobituaryreardonsimivalleyfuneralhomesimivalley": [
+      0,
+      "2026-12-11"
+    ],
+    "abudhabispresightpartnerswithlibertycityventurestoboostemplo": [
+      0,
+      "2026-12-11"
+    ],
+    "levikorsinskyremindsshareholdersofaleadplaintiffdeadlineofja": [
+      0,
+      "2026-12-11"
+    ],
+    "tollbrotherstripointetodevelopwatersongmpcincypress": [
+      1,
+      "2026-12-11"
+    ],
+    "tollbrothersluxurybuyershitpausemontcoshousingmarkethasnt": [
+      1,
+      "2026-12-11"
+    ],
+    "whatpushedkbhomenysekbhdownabout5afteranequalweightcallamidm": [
+      0,
+      "2026-12-11"
+    ],
+    "kbhomekbhstockpricetodayquotesnews": [
+      0,
+      "2026-12-11"
+    ],
+    "whyaremortgageratespullingkbhomenysekbhlowerafterabankshifte": [
+      0,
+      "2026-12-11"
+    ],
+    "whichofthe3housinglinkedstocksfeelsmortgageratesmostacutelyk": [
+      0,
+      "2026-12-11"
+    ],
+    "whichofthe3housingnamescarriesthemostmortgagerateriskkbhomen": [
+      0,
+      "2026-12-11"
+    ],
+    "southerncaliforniarenthikestostaymodestuscpredicts": [
+      1,
+      "2026-12-11"
+    ],
+    "californiariskslosingatleast10000homelesshousingunitsreports": [
+      1,
+      "2026-12-11"
+    ],
+    "californiaopensnewroundof140millioninvoucherfundingforelectr": [
+      0,
+      "2026-12-11"
+    ],
+    "clarkcountyohiohomelessnessplantargetshousingcrisis": [
+      0,
+      "2026-12-11"
+    ],
+    "chicagohousingunitsauthorizedbypermitsjump28in2026asnearnort": [
       0,
       "2026-12-11"
     ]
