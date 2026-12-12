@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 11, 2026. Start any new chat about the board by reading this
+State as of December 12, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -42,6 +42,7 @@ every chat session lives in its commit history.
 | `guidance.json` | Guidance Track Record ledger: every builder promise, result and source; scored nightly into `data.json` (`track_record`) |
 | `tools/track-record/` | Reference scoring, the layout preview generator, and `pull_sources.py` with its saved sources (`sources/`: releases, 10-K California passages, transcript guidance excerpts), the audit trail for `guidance.json` |
 | `.github/workflows/gtr-sources.yml` | Manual source pull for the Track Record (SEC releases and transcript excerpts) |
+| `gtr_auto.py`, `.github/workflows/gtr-auto-test.yml` | Automatic Track Record entry from each earnings release, and its manual self-test |
 
 ## Features, in brief
 
@@ -90,6 +91,28 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 12
+
+- **Track Record results now enter themselves** (David approved). `gtr_auto.py`, run by
+  `fetch.py` before scoring: on each new earnings release (8-K Item 2.02, exhibit 99) Claude
+  returns the reported figure for every pending promise, the final full-year figure, and any
+  new next-quarter and full-year guidance, each with its exact source line. A figure is
+  written only when its line is found in the source and carries the number; anything else
+  shows as one issue for a manual check. For builders that guide on the call (D.R. Horton,
+  Pulte, Century) it also reads the roic.ai transcript, for up to 10 days. Auto rows carry
+  `"auto": true`, the accession and the quoted line; release text is saved under
+  `tools/track-record/sources/` (transcripts as quoted lines only). Per-builder state in
+  `guidance.json` `auto`, seeded with the releases already entered by hand. The data
+  workflow now commits `guidance.json` and the sources. One Claude call per release, well
+  under $1 a month.
+- **Self-test** (manual workflow `gtr-auto-test.yml`, re-enters each builder's latest
+  release and compares): Toll 6 of 6, Meritage 2 of 2, LGI 1 of 1 matched. It caught a
+  hand-entry error: Hovnanian's FY26 Q4 margin is 13.6% (the domestic figure the release
+  compares with its guide), not 13.0% (total); corrected, Hovnanian 70.0 to 71.2. D.R.
+  Horton's Q4 margin is not stated in its release, so auto entry now reads the call when
+  results stay pending. Dream Finders' reiterated full-year guide is skipped by design.
+  First live run: Lennar, expected about Dec 16.
 
 ## Changes on Dec 11
 
