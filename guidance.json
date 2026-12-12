@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "name": "Guidance Track Record",
- "updated": "2026-12-08",
+ "updated": "2026-12-12",
  "about": "Each row is one promise a public builder made to investors (next-quarter volume and margin guidance, and full-year guidance) and what it later reported. 'verified' means the figure was checked against an SEC filing, a company release or a verbatim call transcript. Operating guidance only; not investment advice.",
  "companies": {
   "TOL": {
@@ -2011,13 +2011,15 @@
    "metric": "margin",
    "lo": 15.0,
    "hi": 16.5,
-   "actual": 13.0,
+   "actual": 13.6,
    "guide_src": "Q3 FY26 release 2026-08-20 (SEC Ex. 99.1, 0001753926-26-001568)",
    "guide_type": "filing",
    "guide_verified": true,
    "act_src": "Q4 FY26 release 2026-12-03 (SEC Ex. 99.1, 0001753926-26-002308)",
    "act_type": "filing",
-   "act_verified": true
+   "act_verified": true,
+   "act_checked": "2026-12-12",
+   "note": "Hovnanian compared its domestic homebuilding gross margin before interest and land charges (13.6%) with the guide in Q4 FY26 (\"below the guidance range we provided\"); total homebuilding was 13.0%. Corrected from 13.0% on Dec 12 after the auto-entry self-test flagged it."
   },
   {
    "co": "PHM",

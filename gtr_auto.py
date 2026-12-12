@@ -278,7 +278,8 @@ def run(F, builders, dry_run=False, only=None):
         has_q_guide = any(q["co"] == tk and q.get("period_end", "") > e["filed"][:7] for q in G["quarters"])
         guides_on_call = re.search(r"\bcall\b", c["volume"].get("basis", "") + json.dumps(
             [q.get("guide_src", "") for q in G["quarters"] if q["co"] == tk][-4:]), re.I)
-        if guides_on_call and not has_q_guide and fq:
+        still_pending = bool(_pending(G, tk, e["filed"])[0])
+        if guides_on_call and (not has_q_guide or still_pending) and fq:
             tx, url = _transcript(F, tk, fq)
             if tx:
                 qs2, fys2 = _pending(G, tk, e["filed"])
@@ -291,7 +292,8 @@ def run(F, builders, dry_run=False, only=None):
                 _save_source(tk, "transcript_%s_auto.txt" % fq.replace(" ", "_"),
                              "SOURCE: %s\nCALL: %s\nQuoted lines only (excerpt of a copyrighted transcript)\n\n%s\n"
                              % (url, fq, "\n".join("- " + q for q in quotes if q)))
-            st["need_call"] = not any(q["co"] == tk and q.get("period_end", "") > e["filed"][:7] for q in G["quarters"])
+            st["need_call"] = bool(_pending(G, tk, e["filed"])[0]) or \
+                not any(q["co"] == tk and q.get("period_end", "") > e["filed"][:7] for q in G["quarters"])
         else:
             st["need_call"] = False
         st.update({"acc": e["acc"], "filed": e["filed"], "checked": today,
