@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-11",
-  "fail_count": 1,
+  "checked": "2026-12-12",
+  "fail_count": 2,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2282,9 +2282,9 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2131041271405793716",
+    "LEN": "2131486680297222214",
     "PHM": "2083285617983545601",
-    "TOL": "2131449220163055730",
+    "TOL": "2131539552439570818",
     "KBH": "2131068354580398232",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2294,11 +2294,11 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2131180190906642723",
+    "richmond": "2131534246514688026",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2131402470773424296",
-    "blackstone": "2131063342215135348",
+    "blackstone": "2131532655048941739",
     "bam": "2129991445968806113",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -2306,17 +2306,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-11",
-    "brookfield": "2026-12-11",
-    "olson": "2026-12-11",
-    "risewell": "2026-12-11",
-    "rmv": "2026-12-11",
-    "MRP": "2026-12-11",
-    "FOR": "2026-12-11",
-    "FPH": "2026-12-11",
-    "varde": "2026-12-11",
-    "kennedy": "2026-12-11",
-    "walton": "2026-12-11"
+    "taylor": "2026-12-12",
+    "brookfield": "2026-12-12",
+    "olson": "2026-12-12",
+    "risewell": "2026-12-12",
+    "rmv": "2026-12-12",
+    "MRP": "2026-12-12",
+    "FOR": "2026-12-12",
+    "FPH": "2026-12-12",
+    "varde": "2026-12-12",
+    "kennedy": "2026-12-12",
+    "walton": "2026-12-12"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -5818,6 +5818,34 @@
     "chicagohousingunitsauthorizedbypermitsjump28in2026asnearnort": [
       0,
       "2026-12-11"
+    ],
+    "alittleknownlalawhaltsconstructiontoboostholidayshoppingsome": [
+      1,
+      "2026-12-12"
+    ],
+    "jllarranges636mfinancingforadaptivereusedevelopmentinnewjers": [
+      0,
+      "2026-12-12"
+    ],
+    "lacountyseekstostopstatefarminsurancefromendingeatonpalisade": [
+      1,
+      "2026-12-12"
+    ],
+    "youfillafistsizeddrywallholewithspacklebuttheusdepartmentofh": [
+      0,
+      "2026-12-12"
+    ],
+    "december1stormheavilydamagednewseniorhousingcomplexinventura": [
+      1,
+      "2026-12-12"
+    ],
+    "nevadahousingsupplyandaffordabilitypressuresconstrainbuyers": [
+      0,
+      "2026-12-12"
+    ],
+    "reliefcrewspumpfloodwaterfromcamarillomobilehomes": [
+      0,
+      "2026-12-12"
     ]
   },
   "calls": {
