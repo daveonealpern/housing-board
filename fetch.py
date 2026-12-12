@@ -3056,6 +3056,12 @@ def main():
     narrative = refresh_narrative(narrative, series, stocks, commodities, landbanks, builders, lb_filings,
                                   news, headlines, brief)
     save_narrative(narrative)
+    print("Track record entry...")
+    try:
+        import gtr_auto
+        gtr_auto.run(sys.modules[__name__], builders)
+    except Exception as e:
+        note("Track Record auto entry failed: %s" % e)
     print("Track record...");    track_record = pull_track_record()
 
     payload = {

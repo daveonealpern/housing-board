@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name  "housing-board-bot"
           git config user.email "actions@github.com"
-          git add data.json brief.json narrative.json
+          git add data.json brief.json narrative.json guidance.json tools/track-record/sources
           git diff --staged --quiet || git commit -m "Housing data update $(date -u +'%Y-%m-%d')"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1

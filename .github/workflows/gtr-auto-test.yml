@@ -1,0 +1,31 @@
+name: Track record auto-entry self-test
+
+# Re-enters each builder's latest earnings release as if it were new, without writing,
+# and compares with the hand-checked ledger. Manual only.
+on:
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Comma-separated tickers"
+        default: "TOL,HOV,DHI,LGIH,MTH,DFH"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Self-test
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          TICKERS: ${{ inputs.tickers }}
+        run: |
+          python - <<'PY'
+          import os, fetch, gtr_auto
+          b = fetch.pull_builders()
+          gtr_auto.selftest(fetch, b, [t.strip() for t in os.environ["TICKERS"].split(",") if t.strip()])
+          PY
