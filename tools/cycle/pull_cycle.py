@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Long-run housing cycle series, monthly from January 2000, for the board's cycle charts.
 
-All public U.S. government data (Census and HUD New Residential Sales and Construction, BLS CPI,
-NBER recession dates), retrieved from FRED. Writes cycle/series.json. Needs FRED_API_KEY.
+All public U.S. government data (Census and HUD New Residential Sales and Construction, BLS CPI
+and earnings, Census household income, NBER recession dates), retrieved from FRED. Writes cycle/series.json. Needs FRED_API_KEY.
 """
 import json, os, sys, time, urllib.parse, urllib.request
 
@@ -26,7 +26,11 @@ SERIES = {
     "NHSDPCS":    "New homes sold after completion (annual rate, thousands)",
     "MORTGAGE30US": "30-year fixed mortgage rate (percent)",
     "USREC":      "NBER recession indicator",
+    # Native frequency (FRED cannot turn annual or quarterly data into monthly)
+    "MEHOINUSA646N":  "Median household income, current dollars (annual)",
+    "LES1252881500Q": "Median usual weekly earnings, full-time workers, current dollars (quarterly)",
 }
+NATIVE = {"MEHOINUSA646N", "LES1252881500Q"}
 
 def fred(path, **p):
     p.update({"api_key": KEY, "file_type": "json"})
@@ -47,8 +51,8 @@ def main():
     for sid, label in SERIES.items():
         try:
             meta = fred("/series", series_id=sid)["seriess"][0]
-            obs = fred("/series/observations", series_id=sid, observation_start=START,
-                       frequency="m", aggregation_method="avg")["observations"]
+            q = {} if sid in NATIVE else {"frequency": "m", "aggregation_method": "avg"}
+            obs = fred("/series/observations", series_id=sid, observation_start=START, **q)["observations"]
             pts = [[o["date"][:7], float(o["value"])] for o in obs if o["value"] not in (".", "")]
             out["series"][sid] = {"label": label, "title": meta.get("title"), "units": meta.get("units_short"),
                                   "sa": meta.get("seasonal_adjustment_short"), "last_updated": meta.get("last_updated", "")[:10],
