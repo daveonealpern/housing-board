@@ -92,6 +92,25 @@ every chat session lives in its commit history.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
 
+## Long-view cycle charts (in review, Dec 12; not on the board yet)
+
+- Review page (private artifact): https://claude.ai/artifact/Bu7kHQaHr5e67u96m8SEdL. Round 3 has a
+  16-gauge "Better or worse?" scorecard (Jan 2007 / Jan 2008 / today, 3-month trend, range strip),
+  four housing relationship charts back to 2000 (David marked "Supply and price" and "Affordability"
+  to keep), three economy charts (jobs and credit, rates and the yield curve, lock-in), a five-year
+  close-up (NAHB incentives and price cuts, new homes for sale by stage) and nine Western metros
+  (ranking table plus price cards since 2000). A PDF of round 2 was delivered.
+- Data, all free, pulled by two manual workflows: `cycle-data.yml` -> `tools/cycle/pull_cycle.py` ->
+  `cycle/series.json` (Census, CPI, income, weekly earnings), and `cycle-extra.yml` ->
+  `tools/cycle/pull_extra.py` -> `cycle/extra.json`, `cycle/nmdb_outstanding_national.csv` (FHFA
+  National Mortgage Database) and `cycle/nahb_splq.txt` (NAHB special-question history, June 2026
+  report; Jul to Nov 2026 values typed in from NAHB releases in the page builder).
+- Page builder scripts live outside the repo for now (`build3.py`, `template3.html`, `assemble3.py`).
+  Move them into the repo when David picks what goes live.
+- David passed on the builder backfill (backlog, cancellations, builder incentive %) for now: free or
+  near-free data only until the specifics are settled. Ventura County permit and payroll series did not
+  resolve on FRED; the page shows n/a.
+
 ## Changes on Dec 12
 
 - **Track Record results now enter themselves** (David approved). `gtr_auto.py`, run by
