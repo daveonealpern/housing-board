@@ -676,7 +676,8 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBaSmlWbVVmYWlabWRIOTNaak5ldUVnZFFud2RQWm9Da0FKSVBxbHQwa2o1cUNNYUJRay1pQmg3UzVVWnlYM3hNbFZ3cFJJc2h3Q3BsYUZUQ185TGtUUlp3NjFCeGhYa1hqbjZjNmktMV9EUlNINnBGRWVQMzU4Vm5sYklaWHJPbTFLcUJQZWFweUkydVBvSGNjSzBvcGZKM0tWV1FleFlSc05E?oc=5",
     "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHpCaTIwVmNTcnI5V2UtMlM3V1NJRU1IVWxtcU50VEVMeFU3eTkwV016djFVMnh4dHFsTFZnNWFVODB3NFRRMXd6MVBvVjZDMWxPOVRuVExLVkNyQ3o2ZkZmVlJBUTFsN2xaTjl5Y19kNUcydUtrMkh0NC1QWDFxYjc0aThJRDhOaWluWXhFMnREN1Y5QWR4bkdld2FTMlNuNHNpSndiblZxbF9JV1lQQjVseDh5S2VDNXZNQk1YZW92ZzNVd0hHNDF2SXZ3OEpqM3VjZ0t3VC0?oc=5",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUU1TOC1EYkl0TWpVWE40N1JCX0hsQ1JZUmk0NXdlZ1g1ajdHa1ZRZDJEaEhJT1BPWXEtai1TMlMzNDhhLTRZYWdWLWFzaU5DY2piWEYzTzdOZ3JnbmtRaHRCdXRjMGwwc0lpOVVFMHZXOWJGT2o4MTF4Q1VXUF9EQ0d2MkJ2TzhSaE5tMF9IemN1R3VLb3dEeC1peEFBQXJuM1M4Y2xJTTc0RUxJQUFhOVlWaFhFekJobEFMZndtZi1yWVNkcUhmV0d4LXJMdnA0Z1hFOGVWMA?oc=5"
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUU1TOC1EYkl0TWpVWE40N1JCX0hsQ1JZUmk0NXdlZ1g1ajdHa1ZRZDJEaEhJT1BPWXEtai1TMlMzNDhhLTRZYWdWLWFzaU5DY2piWEYzTzdOZ3JnbmtRaHRCdXRjMGwwc0lpOVVFMHZXOWJGT2o4MTF4Q1VXUF9EQ0d2MkJ2TzhSaE5tMF9IemN1R3VLb3dEeC1peEFBQXJuM1M4Y2xJTTc0RUxJQUFhOVlWaFhFekJobEFMZndtZi1yWVNkcUhmV0d4LXJMdnA0Z1hFOGVWMA?oc=5",
+    "https://www.housingwire.com/articles/granular-housing-data-2027/"
   ],
   "brief_as_of": "2026-12-11",
   "marks": {
@@ -879,7 +880,7 @@
     "HO=F": 3.2193,
     "NG=F": 3.971
   },
-  "next_id": 667,
+  "next_id": 668,
   "since": "2026-12-12",
   "as_of": "2026-12-13",
   "headline": "Weekly pending home sales hit a three-year high after a small rate decline, HousingWire reported Dec 12, though builders still describe weak demand.",
@@ -2229,7 +2230,7 @@
   "x_since": {
     "LEN": "2131781122392576356",
     "PHM": "2083285617983545601",
-    "TOL": "2131866709489570283",
+    "TOL": "2132139760252801265",
     "KBH": "2131735823062012374",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -5897,6 +5898,26 @@
       "2026-12-13"
     ],
     "lennarcorpclastockunderperformsthursdaywhencomparedtocompeti": [
+      0,
+      "2026-12-13"
+    ],
+    "tollbrothersinc2026q4resultsearningscallpresentationtol20261": [
+      1,
+      "2026-12-13"
+    ],
+    "jobsmoverealestate": [
+      1,
+      "2026-12-13"
+    ],
+    "orleanscountynyhousingshortagethreatensworkforce": [
+      0,
+      "2026-12-13"
+    ],
+    "doaanacountyexpandsaffordablehousingeligibility": [
+      0,
+      "2026-12-13"
+    ],
+    "mikelevineobituaryconejomountainfuneralhomememorialparkcrema": [
       0,
       "2026-12-13"
     ]
