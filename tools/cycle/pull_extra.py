@@ -75,8 +75,17 @@ def search(text, must, monthly=True, prefer_sa=None):
         cands.sort(key=lambda s: s["seasonal_adjustment_short"] != prefer_sa)
     return cands[0] if cands else None
 
+OVERRIDES = {"Ventura County": {"payrolls": ["SMS06371000000000001"], "permits_1unit": ["OXNA106BP1FH", "OXNA106BP1FHSA", "OXNA111BP1FH"]}}
+
 def metro_series(name, cbsa, fhfa, short):
     out = {}
+    for k, ids in OVERRIDES.get(name, {}).items():
+        for sid in ids:
+            try:
+                out[k] = {"id": sid, "title": "override", "sa": "", "obs": obs(sid, monthly=False)}
+                LOG.append("%-14s %-15s %s override ok (%d)" % (name, k, sid, len(out[k]["obs"]))); break
+            except Exception as e:
+                LOG.append("%-14s %-15s %s override FAILED %s" % (name, k, sid, e))
     direct = {"listings": "ACTLISCOU" + cbsa, "price_reduced": "PRIREDCOU" + cbsa, "days_on_market": "MEDDAYONMAR" + cbsa,
               "list_price": "MEDLISPRI" + cbsa, "hpi": "ATNHPIUS" + (fhfa or cbsa) + "Q"}
     for k, sid in direct.items():
@@ -91,6 +100,8 @@ def metro_series(name, cbsa, fhfa, short):
         "payrolls": ("All Employees: Total Nonfarm in " + short, ["total nonfarm", short.split("-")[0], "msa"], "SA"),
     }
     for k, (text, must, sa) in finds.items():
+        if k in out:
+            continue
         try:
             s = search(text, must, prefer_sa=sa)
             if not s:
