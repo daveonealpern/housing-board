@@ -5,7 +5,7 @@ Sources: FRED (BLS, Census, Fed, Treasury, U. of Michigan, Realtor.com, FHFA, Fr
 Mortgage Database aggregate statistics, NAHB/Wells Fargo HMI special-question reports. Writes cycle/extra.json,
 cycle/nmdb_outstanding_national.csv and cycle/nahb_splq.txt. Needs FRED_API_KEY. Free; no paid APIs.
 """
-import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
+import csv, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
 
 KEY = os.environ.get("FRED_API_KEY", "").strip()
 UA = {"User-Agent": "Mozilla/5.0 (compatible; HousingSignalBoard/1.0; public-data research)"}
@@ -18,7 +18,11 @@ def get(url, timeout=90, binary=False):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
                 b = r.read()
                 return b if binary else b.decode("utf-8", "replace")
-        except Exception as e:
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 403, 404, 410) or i == 3:
+                raise
+            time.sleep(5 * (i + 1))
+        except Exception:
             if i == 3:
                 raise
             time.sleep(5 * (i + 1))
@@ -127,10 +131,11 @@ def nahb():
         import pdfplumber
     except ImportError:
         LOG.append("NAHB: pdfplumber missing"); return
-    months = ["December", "November", "October", "September", "August", "July", "June"]
+    months = ["November", "October", "September", "August", "July", "June"]
     tried = 0
     for m_i, mon in enumerate(months):
-        for up in ("2026/12", "2026/11", "2027/01", "2026/10", "2026/09", "2026/08", "2026/07"):
+        nxt = {"November": "2026/12", "October": "2026/11", "September": "2026/10", "August": "2026/09", "July": "2026/08", "June": "2026/07"}[mon]
+        for up in (nxt,):
             url = "https://eyeonhousing.org/wp-content/uploads/%s/HMI%s2026-SplQ-Survey-Report-EXTERNAL-FINAL.pdf" % (up, mon)
             tried += 1
             try:
