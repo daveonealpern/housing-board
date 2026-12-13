@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -670,7 +670,11 @@
     "https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/",
     "https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/",
     "https://www.housingwire.com/articles/minimum-agent-production-standards/",
-    "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/"
+    "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZE1YTDA5Q0wyVEhuTGp4UERBWUJHd3JsaklmOUxQYW5QdUpsOHVrc3JJaUctemh3VDBLcFpUUFg5M1k4dHpURThNNE15SDBuODItODh0ajVXZEtPSHZ3dGVSalVBUTVIdnd6eG5Yb08yanpHMGZ1cHNqQlFTWTFIUHE0YzRtU2U4Ulo2cWFlNjhhaXdQNVZUTXZHc1laYndmbGxENjJtNHgtbmtKaDZOUUVQYjBaUl9INDdnSFFHcThka1ZCRzNDLVJsRHBSWW9zRXRhYnJ5T0RtbTJma1ZDdTdGbnh6b2Vr?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTEM0R1YwTmFxWmhUNHBuelpJQkt1eUdpZXo4b0tjaFhOcGdTMnp0RTVsOGRuZ0p0OTktbHZGdW5WYndxYnBoMk1rNVd6YzQ3cmJmc3ZQeGxwdlprRGZRNWZCNnlWZkJHa1NzQg?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBaSmlWbVVmYWlabWRIOTNaak5ldUVnZFFud2RQWm9Da0FKSVBxbHQwa2o1cUNNYUJRay1pQmg3UzVVWnlYM3hNbFZ3cFJJc2h3Q3BsYUZUQ185TGtUUlp3NjFCeGhYa1hqbjZjNmktMV9EUlNINnBGRWVQMzU4Vm5sYklaWHJPbTFLcUJQZWFweUkydVBvSGNjSzBvcGZKM0tWV1FleFlSc05E?oc=5",
+    "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/"
   ],
   "brief_as_of": "2026-12-11",
   "marks": {
@@ -873,13 +877,13 @@
     "HO=F": 3.2193,
     "NG=F": 3.971
   },
-  "next_id": 661,
-  "since": "2026-12-11",
-  "as_of": "2026-12-12",
-  "headline": "Fast Company reports Toll Brothers is preparing to buy land from distressed builders, even as it cuts its own land spend.",
+  "next_id": 665,
+  "since": "2026-12-12",
+  "as_of": "2026-12-13",
+  "headline": "Weekly pending home sales hit a three-year high after a small rate decline, HousingWire reported Dec 12, though builders still describe weak demand.",
   "sections": {
     "national": [
-      "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3 [155][8]. On Dec 3, LGI reported 243 November closings and 152 active communities [354][357]. Residential construction lost 3,700 jobs in November [402]. M/I Homes will hold its fourth-quarter webcast on Jan 27, 2027 [587][588].",
+      "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3 [155][8]. On Dec 3, LGI reported 243 November closings and 152 active communities [354][357]. Residential construction lost 3,700 jobs in November [402]. HousingWire reported Dec 12 that weekly pending home sales hit a three-year high, but warned the data needs context [664]. M/I Homes will hold its fourth-quarter webcast on Jan 27, 2027 [587][588].",
       "Cancellations rose: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. A Dec 11 builder brief puts LGI's cancellations at 49%, so the sources differ on basis and this edition cannot say which is right [635]. The same brief says KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as price [635]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178]. Houston Agent Magazine reported Dec 11 that Toll and Tri Pointe will develop the Watersong master-planned community in Cypress, with no terms given [644].",
       "Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 and backlog to 4,097 from 4,647 [467][504][612]. A Dec 11 filing brief confirms the drop at 14.7%, puts cancellations at 8.4% and lots under option at 59% [635]. Its management said demand was weakest in October and saw 'green shoots' for spring [504][558]. Incentives averaged about 9% of gross price, and management assumes 9% for fiscal 2027 and lower land spend than fiscal 2026's $3.1 billion, with several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders, echoing earlier reports of a hunt with its $1.66 billion of cash [643][553][610][611].",
       "Margins are lower year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% [179], and Toll 25.3% against 27.1% [468]. The Fed raised rates Dec 9, with mortgage costs expected to stay above 7% and at least two more hikes in 2027 [569]. The 30-year was 7.23% on Dec 10 with the 10-year at 4.93%, a spread of 230 basis points, not the 231 given Dec 11, which used Dec 9's 10-year [575][641]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 11, diesel was up 55.0% and steel 56.4% year to date [608]. High yield spreads were 376 basis points on Dec 10 and SOFR's 30-day average 3.95% on Dec 11, the floor under floating land and construction loans [627][624]."
@@ -892,34 +896,20 @@
     "ventura": [
       "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
       "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%, with a 52-day median time on market and sales at 98.2% of list. The Ventura County Star also reported on Nov 18 that county home prices dipped to a two-year low in October [168]. The headline gives no figure, so it cannot be reconciled with Redfin's 0.5% gain. Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall, with no figures in the headline [398]. On Dec 10, the Star reported that county tenants got a break from rent increases and that Thousand Oaks rents are holding steady, with no figures [596][597].",
-      "AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. On Dec 10, Hoodline reported the Thousand Oaks Council voted to purchase the stalled Quality Inn housing site [616]. The headline gives no price, unit count or builder. Hoodline reported Dec 12 that a flood displaced 17 seniors from the brand-new Rancho Sierra housing in Camarillo [652], and KCLU reported Dec 11 that a Dec 1 storm heavily damaged a new senior housing complex in the county [653]. The headlines do not say if both describe one site, or who built it."
+      "AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. On Dec 10, Hoodline reported the Thousand Oaks Council voted to purchase the stalled Quality Inn housing site [616]. The headline gives no price, unit count or builder. Hoodline reported Dec 12 that a flood displaced 17 seniors from the brand-new Rancho Sierra housing in Camarillo [652], and KCLU reported Dec 11 that a Dec 1 storm heavily damaged a new senior housing complex in the county [653]. Wisevoter reported Dec 12 that floodwaters damaged 17 units at Camarillo senior apartments, likely Rancho Sierra [663]. No headline names the builder or confirms KCLU's site is the same."
     ]
   },
   "changes": [
     {
-      "text": "Fast Company reported Dec 12 that Toll Brothers is preparing to buy land from distressed builders, adding to the Dec 9 and Dec 10 reports of its hunt.",
+      "text": "HousingWire reported Dec 12 that weekly pending home sales hit a three-year high after a small decline in rates, while cautioning that the data needs context.",
       "refs": [
-        643
+        664
       ]
     },
     {
-      "text": "The 10-year was 4.93% on Dec 10, so the same-day mortgage spread was 230 basis points, correcting the 231 given Dec 11, which used Dec 9's 10-year.",
+      "text": "Wisevoter reported Dec 12 that floodwaters damaged 17 units at Camarillo senior apartments, adding a unit count to the Rancho Sierra flood story.",
       "refs": [
-        641,
-        575
-      ]
-    },
-    {
-      "text": "Houston Agent Magazine reported Dec 11 that Toll Brothers and Tri Pointe will develop the Watersong master-planned community in Cypress.",
-      "refs": [
-        644
-      ]
-    },
-    {
-      "text": "Hoodline (Dec 12) and KCLU (Dec 11) reported flood and storm damage to new senior housing in Ventura County, including 17 displaced seniors in Camarillo.",
-      "refs": [
-        652,
-        653
+        663
       ]
     }
   ],
@@ -1405,10 +1395,19 @@
     {
       "id": "c59",
       "section": "ventura",
-      "text": "The Camarillo flood at Rancho Sierra (Hoodline, Dec 12) and the Dec 1 storm damage to a new senior complex (KCLU, Dec 11) are worth tracking for the cause, the builder and the city's response, since drainage or construction defects in new projects can raise inspection and close-out scrutiny.",
+      "text": "The Camarillo flood at Rancho Sierra (Hoodline, Dec 12), which Wisevoter says damaged 17 units, and the Dec 1 storm damage to a new senior complex (KCLU, Dec 11) are worth tracking for the cause, the builder and the city's response, since drainage or construction defects in new projects can raise inspection and close-out scrutiny.",
       "status": "open",
       "made": "2026-12-12",
       "updated": "2026-12-12",
+      "note": ""
+    },
+    {
+      "id": "c60",
+      "section": "national",
+      "text": "HousingWire's Dec 12 report of a three-year high in weekly pending home sales needs confirmation from builder orders and later data before it is read into lot demand; until then, incentives near 9% and cautious land bids stand.",
+      "status": "open",
+      "made": "2026-12-13",
+      "updated": "2026-12-13",
       "note": ""
     },
     {
@@ -1724,6 +1723,17 @@
       "revisions": [
         "A Dec 11 builder brief puts LGI's cancellations at 49%."
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "headline": "Fast Company reports Toll Brothers is preparing to buy land from distressed builders, even as it cuts its own land spend.",
+      "changes": [
+        "Fast Company reported Dec 12 that Toll Brothers is preparing to buy land from distressed builders, adding to the Dec 9 and Dec 10 reports of its hunt.",
+        "The 10-year was 4.93% on Dec 10, so the same-day mortgage spread was 230 basis points, correcting the 231 given Dec 11, which used Dec 9's 10-year.",
+        "Houston Agent Magazine reported Dec 11 that Toll Brothers and Tri Pointe will develop the Watersong master-planned community in Cypress.",
+        "Hoodline (Dec 12) and KCLU (Dec 11) reported flood and storm damage to new senior housing in Ventura County, including 17 displaced seniors in Camarillo."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -2069,9 +2079,23 @@
       "source": "KCLU",
       "date": "2026-12-11",
       "kind": "news"
+    },
+    "663": {
+      "title": "Floodwaters Damage 17 Units and Displace 17 Residents at Camarillo Senior Apartments",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBaSmlWbVVmYWlabWRIOTNaak5ldUVnZFFud2RQWm9Da0FKSVBxbHQwa2o1cUNNYUJRay1pQmg3UzVVWnlYM3hNbFZ3cFJJc2h3Q3BsYUZUQ185TGtUUlp3NjFCeGhYa1hqbjZjNmktMV9EUlNINnBGRWVQMzU4Vm5sYklaWHJPbTFLcUJQZWFweUkydVBvSGNjSzBvcGZKM0tWV1FleFlSc05E?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-12",
+      "kind": "news"
+    },
+    "664": {
+      "title": "Did a small decline in rates really push housing demand higher last week?",
+      "url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
+      "source": "HousingWire",
+      "date": "2026-12-12",
+      "kind": "news"
     }
   },
-  "evidence_count": 22,
+  "evidence_count": 4,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2203,7 +2227,7 @@
   "x_since": {
     "LEN": "2131781122392576356",
     "PHM": "2083285617983545601",
-    "TOL": "2131773628325003461",
+    "TOL": "2131866709489570283",
     "KBH": "2131735823062012374",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2213,7 +2237,7 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2131534246514688026",
+    "richmond": "2131899911717208397",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2131402470773424296",
@@ -2225,17 +2249,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-12",
-    "brookfield": "2026-12-12",
-    "olson": "2026-12-12",
-    "risewell": "2026-12-12",
-    "rmv": "2026-12-12",
-    "MRP": "2026-12-12",
-    "FOR": "2026-12-12",
-    "FPH": "2026-12-12",
-    "varde": "2026-12-12",
-    "kennedy": "2026-12-12",
-    "walton": "2026-12-12"
+    "taylor": "2026-12-13",
+    "brookfield": "2026-12-13",
+    "olson": "2026-12-13",
+    "risewell": "2026-12-13",
+    "rmv": "2026-12-13",
+    "MRP": "2026-12-13",
+    "FOR": "2026-12-13",
+    "FPH": "2026-12-13",
+    "varde": "2026-12-13",
+    "kennedy": "2026-12-13",
+    "walton": "2026-12-13"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -5825,6 +5849,34 @@
     "camarilloflooddisplaces17seniorsfrombrandnewranchosierrahous": [
       1,
       "2026-12-12"
+    ],
+    "keithdahlenconstructionleads2027okanaganhousingawardfinalist": [
+      0,
+      "2026-12-13"
+    ],
+    "waymorobotaxishalthighwayoperationsafterenteringconstruction": [
+      0,
+      "2026-12-13"
+    ],
+    "henricocountyaffordablehousingglenwoodfarmsredevelopment": [
+      0,
+      "2026-12-13"
+    ],
+    "uabhousinglotterycapsspotsat900for20272028": [
+      0,
+      "2026-12-13"
+    ],
+    "floodwatersdamage17unitsanddisplace17residentsatcamarillosen": [
+      1,
+      "2026-12-13"
+    ],
+    "10montholdchildhospitalized2adultsinjuredinoxnardcrash": [
+      0,
+      "2026-12-13"
+    ],
+    "nyawards459mforsupportivehousingwherethemoneygoesandwhoquali": [
+      0,
+      "2026-12-13"
     ]
   },
   "calls": {
