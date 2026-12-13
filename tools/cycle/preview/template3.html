@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housing cycle charts: review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8823A;--gold-ink:#8E6B2E;--slate:#5C707B;--slate-dark:#3D4F58;--char:#2C3035;--white:#FAF8F5;--stone:#E8E2D9;--card:#FFFDF9;--worse:#9A5B2E;--better:#3D4F58}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--char);font-family:Inter,-apple-system,Segoe UI,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:26px 18px 60px}
+.kicker{font-family:Cinzel,Georgia,serif;font-size:12.5px;letter-spacing:.18em;color:var(--gold-ink)}
+h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;color:var(--slate-dark);margin:6px 0 6px}
+.lede{font-size:15px;line-height:1.6;color:var(--slate);margin:0 0 18px;max-width:820px}
+.today{background:var(--card);border:1px solid var(--stone);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 8px}
+.today h3{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--slate-dark);text-transform:uppercase}
+.today ul{margin:0;padding-left:18px}.today li{font-size:14.5px;line-height:1.55;margin:4px 0}
+.today p{margin:10px 0 0;font-size:14px;line-height:1.55;color:var(--char)}
+.part{margin:46px 0 0}
+.part>.pk{font-family:Cinzel,Georgia,serif;font-size:13px;letter-spacing:.2em;color:var(--gold-ink);border-bottom:1px solid var(--stone);padding-bottom:6px}
+.part>.pd{font-size:14.5px;line-height:1.55;color:var(--slate);margin:8px 0 0;max-width:820px}
+section.ch{border-top:2px solid var(--gold);padding-top:14px;margin:30px 0 10px}
+.num{font-family:Cinzel,Georgia,serif;font-size:12.5px;letter-spacing:.16em;color:var(--gold-ink)}
+.num span{font-family:Inter,sans-serif;letter-spacing:0;font-size:11px;color:#FAF8F5;background:var(--slate-dark);border-radius:9px;padding:1px 8px;margin-left:8px;vertical-align:1px}
+h2{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:22px;color:var(--slate-dark);margin:4px 0 4px}
+.q{font-size:14.5px;line-height:1.5;color:var(--slate);margin:0 0 12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--char);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{display:inline-block}.legend i.ln{width:16px;height:3px;border-radius:2px}.legend i.bx{width:11px;height:11px;border-radius:2px}
+.legend i.dt{width:9px;height:9px;border-radius:50%}
+.legend em{font-style:normal;color:var(--slate)}
+.toggle{display:inline-flex;border:1px solid var(--stone);border-radius:6px;overflow:hidden;margin:0 0 10px}
+.toggle button{font:inherit;font-size:12.5px;border:0;background:transparent;color:var(--slate-dark);padding:6px 12px;cursor:pointer}
+.toggle button.on{background:var(--slate-dark);color:#FAF8F5}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.tip{position:absolute;top:8px;pointer-events:none;background:var(--card);border:1px solid var(--stone);border-radius:4px;padding:7px 9px;font-size:12px;line-height:1.5;color:var(--char);display:none;min-width:180px;z-index:2}
+.tip b{font-weight:600}.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.tip .h{font-weight:600;margin-bottom:3px;color:var(--slate-dark)}
+.explain{margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.explain div{font-size:14px;line-height:1.6}
+.explain b{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);font-weight:600;margin-bottom:2px}
+.explain .now{background:var(--card);border:1px solid var(--stone);border-radius:4px;padding:10px 12px}
+/* scorecard */
+.verdict{margin:14px 0 10px;padding:12px 14px;background:var(--card);border:1px solid var(--stone);border-radius:4px;font-size:14.5px;line-height:1.55}
+.verdict .tally{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 6px;font-size:13px}
+.verdict .tally span{display:inline-flex;align-items:center;gap:6px}
+table.sc{width:100%;border-collapse:collapse;font-size:13.5px}
+table.sc th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);font-weight:600;text-align:right;padding:6px 8px;border-bottom:1px solid var(--stone);white-space:nowrap}
+table.sc th:first-child,table.sc td:first-child{text-align:left}
+table.sc td{white-space:nowrap;padding:8px 8px;border-bottom:1px solid var(--stone);vertical-align:middle;text-align:right;font-variant-numeric:tabular-nums}
+table.sc tr.g td{background:transparent;font-family:Cinzel,Georgia,serif;font-size:12px;letter-spacing:.16em;color:var(--gold-ink);padding-top:16px;text-align:left}
+table.sc td.lab{font-weight:500;color:var(--char);white-space:normal}
+table.sc td.lab small{display:block;font-weight:400;color:var(--slate);font-size:11.5px;margin-top:2px}
+table.sc td.nowc{font-weight:600}
+td.rng{width:150px}
+.trk{position:relative;height:18px;min-width:120px}
+.trk .ln{position:absolute;left:0;right:0;top:8px;height:2px;background:var(--stone)}
+.trk .tk{position:absolute;top:4px;width:1px;height:10px;background:#B9C3C9}
+.trk .dot{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--gold);border:2px solid var(--white)}
+.trk .lo,.trk .hi{position:absolute;top:-9px;font-size:9.5px;color:var(--slate)}.trk .lo{left:0}.trk .hi{right:0}
+.tr{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;white-space:nowrap}
+.tr i{display:inline-block;width:0;height:0}
+.tr.better i{border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid var(--slate-dark)}
+.tr.worse i{border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--gold)}
+.tr.flat i{width:10px;height:2px;background:#9AA8B0}
+.tr.worse{color:var(--gold-ink)}.tr.better{color:var(--slate-dark)}.tr.flat{color:var(--slate)}
+td.turn{white-space:normal!important;text-align:left!important;color:var(--slate);font-size:12.5px;max-width:200px}
+.sc-cards{display:none}
+/* metros */
+table.mt{width:100%;border-collapse:collapse;font-size:13px}
+table.mt th{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--slate);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--stone);vertical-align:bottom}
+table.mt th:first-child,table.mt td:first-child{text-align:left}
+table.mt td{padding:7px 6px;border-bottom:1px solid var(--stone);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.mt td.nm{font-weight:600;color:var(--slate-dark)}
+table.mt td small{color:var(--slate);font-size:11px}
+.hl{background:#F3EBDD}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--stone);border-radius:6px;padding:10px 12px 8px}
+.card h4{margin:0;font-family:Cinzel,Georgia,serif;font-weight:400;font-size:15px;color:var(--slate-dark)}
+.card .st{font-size:12px;color:var(--slate);margin:2px 0 6px;line-height:1.45}
+.card .st b{color:var(--char);font-weight:600}
+.card svg{display:block;width:100%;height:auto}
+.src{border-top:1px solid var(--stone);margin-top:34px;padding-top:12px;font-size:12px;color:var(--slate);line-height:1.6}
+.src p{margin:0 0 8px}
+.scroll{overflow-x:auto}
+@media (max-width:760px){.explain{grid-template-columns:1fr}h1{font-size:23px}h2{font-size:19px}.cards{grid-template-columns:1fr 1fr}
+  table.sc{display:none}.sc-cards{display:block}
+  .scc{border-bottom:1px solid var(--stone);padding:10px 0}.scc .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+  .scc .t b{font-weight:500;font-size:14px}.scc .t span{font-weight:600;font-variant-numeric:tabular-nums}
+  .scc .trk{margin-top:16px}
+  .scc .m{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--slate);margin:4px 0 2px}
+  .scc .gh{font-family:Cinzel,Georgia,serif;font-size:12px;letter-spacing:.16em;color:var(--gold-ink);margin:16px 0 0}}
+@media (max-width:480px){.cards{grid-template-columns:1fr}}
+</style></head><body><main>
+<div class="kicker">HOUSING SIGNAL BOARD &middot; FOR REVIEW</div>
+<h1>Better or worse? The long view and today</h1>
+<p class="lede">A scorecard of what moves the housing market, the long-run charts back to 2000, the economy behind housing, a five-year close-up on incentives and inventory, and the big Western markets. All free public data. Shaded bands are recessions. Hover or tap a chart to read any month. Nothing here is live on the board yet.</p>
+
+<div class="today"><h3>Today's read</h3>__TODAY__</div>
+
+<!-- ============ PART 1 ============ -->
+<div class="part"><div class="pk">PART 1 &middot; THE SCORECARD</div>
+<p class="pd">Sixteen gauges in four groups: demand (can people buy?), supply (how much is for sale?), stress (how hard are sellers pushing?) and one economy-wide warning light. Each row shows today's reading, the same reading a year before the 2008 recession and when it began, which way it has moved over the last three months, and where today sits against its own range.</p></div>
+<div class="verdict" id="verdict"></div>
+<div class="scroll"><table class="sc" id="sc"></table></div>
+<div class="sc-cards" id="scc"></div>
+
+<!-- ============ PART 2 ============ -->
+<div class="part"><div class="pk">PART 2 &middot; HOUSING, 2000 TO TODAY</div>
+<p class="pd">The four relationship charts from the last round. The first two are the ones you marked to keep.</p></div>
+__HOUSING__
+
+<!-- ============ PART 3 ============ -->
+<div class="part"><div class="pk">PART 3 &middot; THE ECONOMY BEHIND HOUSING</div>
+<p class="pd">Housing turns on jobs, rates and credit. These three charts show the forces outside housing that decide whether a soft market stays a slow grind or becomes a 2008-style collapse.</p></div>
+__ECONOMY__
+
+<!-- ============ PART 4 ============ -->
+<div class="part"><div class="pk">PART 4 &middot; THE LAST FIVE YEARS, CLOSE UP</div>
+<p class="pd">Monthly detail since late 2021 on how hard sellers are pushing and what is sitting unsold. Builder-reported backlog and cancellations are left out for now, since they need the paid backfill.</p></div>
+__DETAIL__
+
+<!-- ============ PART 5 ============ -->
+<div class="part"><div class="pk">PART 5 &middot; THE BIG WESTERN MARKETS</div>
+<p class="pd">Nine Western metros, ranked from strongest to weakest on four measures together: price change over the past year, homes listed compared with 2019, the share of listings with a price cut, and the change in unemployment. New-home sales are not published by metro, so these use the measures that are.</p></div>
+__METROS__
+
+<div class="src">__SOURCES__</div>
+</main>
+<script>
+const D = __DATA__;
+const M = D.months, N = M.length;
+const C = {gold: '#B8823A', goldFill: '#ECDECC', dark: '#3D4F58', slate: '#5C707B', mid: '#8A9BA4', light: '#CBD3D8', supply: '#D3DADE', supplyEdge: '#8A9BA4', underFill: '#E1E3E2', grid: '#E8E2D9', lab: '#5C707B', rec: '#EFEAE2', surf: '#FAF8F5', flag: '#E9D9BF'};
+const IX = Object.fromEntries(M.map((m, i) => [m, i]));
+const recs = []; D.USREC.forEach((v, i) => { if(v === 1 && (i === 0 || D.USREC[i - 1] !== 1)) recs.push([i, i]); if(v === 1) recs[recs.length - 1][1] = i; });
+const ym = i => { const [y, m] = M[i].split('-'); return new Date(+y, +m - 1, 1).toLocaleDateString('en-US', {month: 'short', year: 'numeric'}); };
+const fK = v => v == null ? 'n/a' : Math.round(v).toLocaleString('en-US') + 'k';
+const f$ = v => v == null ? 'n/a' : '$' + Math.round(v / 1000).toLocaleString('en-US') + 'k';
+const f$m = v => v == null ? 'n/a' : '$' + Math.round(v).toLocaleString('en-US');
+const fP = (v, d = 1) => { if(v == null) return 'n/a'; const r = +v.toFixed(d); return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r).toFixed(d) + '%'; };
+const fR = (v, d = 1) => v == null ? 'n/a' : v.toFixed(d) + '%';
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); for(const a in attrs) e.setAttribute(a, attrs[a]); if(text != null) e.textContent = text; if(parent) parent.appendChild(e); return e; }
+function legend(id, items){ document.getElementById(id).innerHTML = items.map(it => '<span><i class="' + ({line: 'ln', dot: 'dt'}[it.k] || 'bx') + '" style="background:' + it.c + (it.edge ? ';border:1px solid ' + it.edge : '') + '"></i>' + it.t + (it.s ? ' <em>' + it.s + '</em>' : '') + '</span>').join(''); }
+
+// Chart engine: time axis over [from, to], left scale, optional right scale, layered marks, crosshair tooltip.
+function chart(id, cfg){
+  const host = document.getElementById(id); host.innerHTML = '';
+  const W = Math.max(320, host.clientWidth), phone = W < 600;
+  const i0 = cfg.from ? IX[cfg.from] : 0, i1 = cfg.to ? IX[cfg.to] : N - 1, span = i1 - i0;
+  const L = phone ? 42 : 58, R = cfg.right ? (phone ? 40 : 56) : (phone ? 8 : 14), T = 24, B = 26;
+  const H = cfg.h || (phone ? 300 : 390), plotH = H - T - B, plotW = W - L - R;
+  const x = i => L + (i - i0) / span * plotW;
+  const sc = a => v => T + plotH - (v - a.min) / (a.max - a.min) * plotH;
+  const y = {left: sc(cfg.left), right: cfg.right ? sc(cfg.right) : null};
+  const svg = el('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': cfg.aria}, host);
+  el('text', {x: 2, y: 12, 'font-size': 11, fill: C.lab}, svg, cfg.left.cap);
+  if(cfg.right) el('text', {x: W - 2, y: 12, 'font-size': 11, fill: C.lab, 'text-anchor': 'end'}, svg, cfg.right.cap);
+  recs.forEach(([a, b]) => { if(b < i0 || a > i1) return; const xa = x(Math.max(a, i0)), xb = x(Math.min(b, i1)); el('rect', {x: xa, y: T, width: Math.max(2, xb - xa), height: plotH, fill: C.rec}, svg); });
+  if(cfg.flags){ const f = cfg.flags; for(let i = i0; i <= i1; i++) if(f.test(i)) el('rect', {x: x(i) - plotW / span / 2, y: T, width: plotW / span + .6, height: 8, fill: C.flag}, svg);
+    if(f.label) el('text', {x: L + 4, y: T + 18, 'font-size': 10, fill: C.gold, stroke: C.surf, 'stroke-width': 3, 'paint-order': 'stroke'}, svg, f.label); }
+  cfg.left.ticks.forEach(t => { el('line', {x1: L, x2: L + plotW, y1: y.left(t), y2: y.left(t), stroke: C.grid, 'stroke-width': 1}, svg);
+    el('text', {x: L - 6, y: y.left(t) + 4, 'font-size': 10.5, fill: C.lab, 'text-anchor': 'end'}, svg, cfg.left.fmt(t)); });
+  if(cfg.right) cfg.right.ticks.forEach(t => { el('line', {x1: L + plotW, x2: L + plotW + 4, y1: y.right(t), y2: y.right(t), stroke: C.lab}, svg);
+    el('text', {x: L + plotW + 7, y: y.right(t) + 4, 'font-size': 10.5, fill: C.lab}, svg, cfg.right.fmt(t)); });
+  el('line', {x1: L, x2: L + plotW, y1: T + plotH, y2: T + plotH, stroke: C.mid, 'stroke-width': 1}, svg);
+  const path = (vals, yy, connect) => { let d = '', pen = false; for(let i = i0; i <= i1; i++){ const v = vals[i]; if(v == null){ if(!connect) pen = false; continue; } d += (pen ? 'L' : 'M') + x(i).toFixed(1) + ',' + yy(v).toFixed(1); pen = true; } return d; };
+  cfg.layers.forEach(ly => {
+    const yy = y[ly.axis || 'left'];
+    if(ly.type === 'bars'){
+      const step = ly.step || 3, nb = Math.ceil((span + 1) / step), bw = Math.max(1, plotW / nb - (phone ? .5 : (step === 1 ? 1 : 1.6)));
+      for(let b0 = i0; b0 <= i1; b0 += step){ const idx = []; for(let i = b0; i < b0 + step && i <= i1; i++) if(ly.parts[0].vals[i] != null) idx.push(i); if(!idx.length) continue; let acc = 0;
+        ly.parts.forEach(p => { const v = idx.reduce((s, i) => s + (p.vals[i] || 0), 0) / idx.length;
+          el('rect', {x: x(b0) - (step === 1 ? bw / 2 : 0) + .2, y: yy(acc + v), width: bw, height: Math.max(0, yy(acc) - yy(acc + v)), fill: p.color}, svg); acc += v; }); }
+    } else if(ly.type === 'area'){
+      const d = path(ly.vals, yy); const first = ly.vals.findIndex((v, i) => i >= i0 && v != null); let last = i1; while(ly.vals[last] == null) last--;
+      el('path', {d: d + 'L' + x(last) + ',' + (T + plotH) + 'L' + x(first) + ',' + (T + plotH) + 'Z', fill: ly.fill}, svg);
+      el('path', {d, fill: 'none', stroke: ly.stroke, 'stroke-width': 1.2}, svg);
+    } else if(ly.type === 'gap'){
+      for(let i = i0; i < i1; i++){ const a0 = ly.a[i], a1 = ly.a[i + 1], b0 = ly.b[i], b1 = ly.b[i + 1]; if([a0, a1, b0, b1].some(v => v == null)) continue; const d0 = a0 - b0, d1 = a1 - b1;
+        const quad = (xa, xb, pa0, pa1, pb0, pb1, up) => el('polygon', {points: [[xa, yy(pa0)], [xb, yy(pa1)], [xb, yy(pb1)], [xa, yy(pb0)]].map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '), fill: up ? ly.above : ly.below, stroke: up ? ly.above : ly.below, 'stroke-width': .7, 'stroke-linejoin': 'round'}, svg);
+        if(d0 * d1 >= 0) quad(x(i), x(i + 1), a0, a1, b0, b1, d0 + d1 > 0);
+        else { const t = d0 / (d0 - d1), xm = x(i) + t * (x(i + 1) - x(i)), vm = a0 + t * (a1 - a0); quad(x(i), xm, a0, vm, b0, vm, d0 > 0); quad(xm, x(i + 1), vm, a1, vm, b1, d1 > 0); } }
+    } else if(ly.type === 'line'){
+      const d = path(ly.vals, yy, ly.connect);
+      el('path', {d, fill: 'none', stroke: C.surf, 'stroke-width': (ly.w || 2) + 3, 'stroke-linejoin': 'round', opacity: .9}, svg);
+      el('path', {d, fill: 'none', stroke: ly.color, 'stroke-width': ly.w || 2, 'stroke-linejoin': 'round', 'stroke-dasharray': ly.dash || ''}, svg);
+      if(ly.dots) for(let i = i0; i <= i1; i++) if(ly.vals[i] != null) el('circle', {cx: x(i), cy: yy(ly.vals[i]), r: phone ? 2.2 : 2.8, fill: ly.color, stroke: C.surf, 'stroke-width': 1}, svg);
+    }
+  });
+  if(cfg.ref){ const yv = y[cfg.ref.axis || 'left'](cfg.ref.v); el('line', {x1: L, x2: L + plotW, y1: yv, y2: yv, stroke: C.dark, 'stroke-width': 1, 'stroke-dasharray': '5 4'}, svg);
+    el('text', {x: L + 6, y: yv - 6, 'font-size': 11, fill: C.dark, stroke: C.surf, 'stroke-width': 3, 'paint-order': 'stroke'}, svg, cfg.ref.label); }
+  const y0 = +M[i0].slice(0, 4), y1 = +M[i1].slice(0, 4), ystep = cfg.ystep || (span > 200 ? (phone ? 5 : 2) : 1);
+  for(let yr = y0; yr <= y1; yr += 1){ if((yr - (span > 200 ? 2000 : y0)) % ystep) continue; const i = IX[yr + '-01']; if(i == null || i < i0 || i > i1) continue;
+    el('line', {x1: x(i), x2: x(i), y1: T + plotH, y2: T + plotH + 4, stroke: C.lab}, svg);
+    el('text', {x: x(i), y: T + plotH + 17, 'font-size': 10.5, fill: C.lab, 'text-anchor': 'middle'}, svg, yr); }
+  const cross = el('line', {y1: T, y2: T + plotH, stroke: C.dark, 'stroke-width': 1, opacity: 0}, svg);
+  const tip = document.createElement('div'); tip.className = 'tip'; host.appendChild(tip);
+  const hit = el('rect', {x: L, y: T, width: plotW, height: plotH, fill: 'transparent'}, svg);
+  const move = ev => { const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * W / r.width;
+    const i = Math.max(i0, Math.min(i1, Math.round(i0 + (sx - L) / plotW * span)));
+    cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.setAttribute('opacity', .45);
+    let h = '<div class="h">' + ym(i) + (D.USREC[i] === 1 ? ' &middot; recession' : '') + '</div>';
+    cfg.rows(i).forEach(([c, t, v]) => h += '<div><i style="background:' + c + '"></i>' + t + ' <b>' + v + '</b></div>');
+    tip.innerHTML = h; tip.style.display = 'block'; const px = x(i) * r.width / W, tw = tip.offsetWidth;
+    tip.style.left = (px + 14 + tw > r.width ? Math.max(0, px - 14 - tw) : px + 14) + 'px'; };
+  hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move);
+  hit.addEventListener('pointerleave', () => { tip.style.display = 'none'; cross.setAttribute('opacity', 0); });
+}
+const ffill = a => { let last = null; return a.map(v => v != null ? (last = v) : last); };
+const near = (a, i) => { for(const j of [i, i - 1, i + 1, i - 2]) if(a[j] != null) return a[j]; return null; };
+
+// ---------- Scorecard ----------
+(function(){
+  const S = D.score; let html = '', cards = '', g = '';
+  const tr = t => '<span class="tr ' + t + '"><i></i>' + ({better: 'Better', worse: 'Worse', flat: 'Little change'})[t] + '</span>';
+  const strip = s => '<div class="trk"><span class="ln"></span>' + '<span class="lo">' + s.lo_s + '</span><span class="hi">' + s.hi_s + '</span><span class="dot" style="left:' + Math.max(0, Math.min(100, s.pos)).toFixed(1) + '%"></span></div>';
+  html += '<tr><th>Gauge</th><th>Jan 2007</th><th>Jan 2008</th><th>Today</th><th>Last 3 months</th><th style="text-align:left">Range (low to high)</th><th style="text-align:left">Turns better when</th></tr>';
+  S.forEach(s => {
+    if(s.group !== g){ g = s.group; const nm = {Demand: 'DEMAND: CAN PEOPLE BUY?', Supply: 'SUPPLY: HOW MUCH IS FOR SALE?', Stress: 'STRESS: HOW HARD ARE SELLERS PUSHING?', Economy: 'ECONOMY: THE WARNING LIGHT'}[g];
+      html += '<tr class="g"><td colspan="7">' + nm + '</td></tr>'; cards += '<div class="gh">' + nm + '</div>'; }
+    const asof = s.asof_lab || ym(IX[s.asof]);
+    html += '<tr><td class="lab">' + s.label + '<small>' + asof + (s.note ? ' &middot; ' + s.note : '') + '</small></td><td>' + (s.j07 || '<span style="color:#9AA8B0">n/a</span>') + '</td><td>' + (s.j08 || '<span style="color:#9AA8B0">n/a</span>') + '</td><td class="nowc">' + s.now + '</td><td>' + tr(s.trend) + '</td><td class="rng">' + strip(s) + '<div style="font-size:10px;color:#5C707B;text-align:left;margin-top:1px">since ' + s.since + (s.rng_note ? ', ' + s.rng_note : '') + '</div></td><td class="turn">' + s.turn + '</td></tr>';
+    cards += '<div class="scc"><div class="t"><b>' + s.label + '</b><span>' + s.now + '</span></div>' + strip(s) + '<div class="m"><span>2007: ' + (s.j07 || 'n/a') + ' &middot; 2008: ' + (s.j08 || 'n/a') + '</span>' + tr(s.trend) + '</div><div class="m"><span>' + asof + ' &middot; better when: ' + s.turn.toLowerCase() + '</span></div></div>';
+  });
+  document.getElementById('sc').innerHTML = html; document.getElementById('scc').innerHTML = cards;
+  const n = t => S.filter(s => s.trend === t).length;
+  document.getElementById('verdict').innerHTML = '<div class="tally">' + tr('worse') + ' <b>' + n('worse') + '</b>' + tr('flat') + ' <b>' + n('flat') + '</b>' + tr('better') + ' <b>' + n('better') + '</b></div>' + D.verdict;
+})();
+
+let priceMode = 'nom';
+function render(){
+  // ---- Part 2: housing long view ----
+  legend('l1', [{k: 'line', c: C.gold, t: 'Price change from a year earlier', s: 'left scale'}, {k: 'box', c: C.supply, edge: C.supplyEdge, t: "Months' supply", s: 'right scale'}]);
+  chart('c1', {aria: "Months' supply of new homes and the change in median new-home price", left: {min: -25, max: 25, ticks: [-20, -10, 0, 10, 20], fmt: v => fP(v, 0), cap: 'Price change'},
+    right: {min: 0, max: 14, ticks: [0, 4, 8, 12], fmt: v => v + ' mo', cap: "Months' supply"}, ref: {v: 0, label: "Prices flat · 7 months' supply"},
+    layers: [{type: 'area', axis: 'right', vals: D.MSACSR, fill: C.supply, stroke: C.supplyEdge}, {type: 'line', vals: D.YOY, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, 'Price change from a year earlier', fP(D.YOY[i])], [C.supplyEdge, "Months' supply", D.MSACSR[i] == null ? 'n/a' : D.MSACSR[i].toFixed(1) + ' months']]});
+  legend('l2', [{k: 'line', c: C.gold, t: 'Monthly payment on the median new home'}, {k: 'line', c: C.dark, t: "Median household's budget (25% of income)"}, {k: 'box', c: C.goldFill, edge: C.gold, t: 'Over budget'}, {k: 'box', c: C.underFill, edge: C.slate, t: 'Under budget'}]);
+  chart('c2', {aria: 'Monthly payment on the median new home against 25% of median household income', left: {min: 0, max: 2500, ticks: [0, 500, 1000, 1500, 2000, 2500], fmt: v => '$' + v.toLocaleString('en-US'), cap: 'Dollars a month'},
+    layers: [{type: 'gap', a: D.PAY, b: D.BUDGET, above: C.goldFill, below: C.underFill}, {type: 'line', vals: D.BUDGET, color: C.dark, w: 2}, {type: 'line', vals: D.PAY, color: C.gold, w: 2.4}],
+    rows: i => D.PAY[i] == null ? [] : [[C.gold, 'Payment', f$m(D.PAY[i])], [C.dark, 'Budget' + (D.income_est[i] ? ' (estimated)' : ''), f$m(D.BUDGET[i])], [D.PAY[i] > D.BUDGET[i] ? C.gold : C.slate, D.PAY[i] > D.BUDGET[i] ? 'Over budget by' : 'Under budget by', Math.round(Math.abs(D.PAY[i] / D.BUDGET[i] - 1) * 100) + '%'], [C.slate, '30-year rate', D.MORTGAGE30US[i].toFixed(2) + '%']]});
+  const price = priceMode === 'real' ? D.P3REAL : D.P3, pTop = Math.ceil(Math.max(...price.filter(v => v != null)) / 100000) * 100000;
+  const unf = D.NHFSEPUCS.map((v, i) => v == null ? null : v + D.NHFSEPNTS[i]);
+  legend('l3', [{k: 'line', c: C.gold, t: 'Median new-home price', s: 'left scale'}, {k: 'line', c: C.dark, t: 'Homes sold, yearly pace', s: 'right'}, {k: 'box', c: C.mid, t: 'For sale, finished', s: 'right'}, {k: 'box', c: C.light, t: 'For sale, not yet finished', s: 'right'}]);
+  chart('c3', {aria: 'Median new-home price, new-home sales and new homes for sale', left: {min: 0, max: pTop, ticks: Array.from({length: pTop / 100000 + 1}, (_, k) => k * 100000), fmt: v => v ? f$(v) : '$0', cap: priceMode === 'real' ? "Price, today's dollars" : 'Price'},
+    right: {min: 0, max: 1500, ticks: [0, 500, 1000, 1500], fmt: v => v ? v.toLocaleString('en-US') + 'k' : '0', cap: 'Thousands of homes'},
+    layers: [{type: 'bars', axis: 'right', parts: [{vals: D.NHFSEPCS, color: C.mid}, {vals: unf, color: C.light}]}, {type: 'line', axis: 'right', vals: D.S3, color: C.dark}, {type: 'line', vals: price, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, 'Median price', f$(price[i])], [C.dark, 'Homes sold, yearly pace', fK(D.S3[i])], [C.mid, 'For sale, finished', fK(D.NHFSEPCS[i])], [C.light, 'For sale, not yet finished', fK(unf[i])]]});
+  legend('l4', [{k: 'line', c: C.dark, t: 'Permits, yearly pace', s: 'left scale'}, {k: 'box', c: C.light, t: 'Homes under construction', s: 'left'}, {k: 'line', c: C.gold, t: 'Share sold before finished (backlog)', s: 'right scale'}]);
+  chart('c4', {aria: 'Permits, homes under construction and share sold before completion', left: {min: 0, max: 2000, ticks: [0, 500, 1000, 1500, 2000], fmt: v => v ? v.toLocaleString('en-US') + 'k' : '0', cap: 'Thousands of homes'},
+    right: {min: 0, max: 100, ticks: [0, 25, 50, 75, 100], fmt: v => v + '%', cap: 'Share of sales'},
+    layers: [{type: 'bars', axis: 'left', parts: [{vals: D.UNDCON1USA, color: C.light}]}, {type: 'line', vals: D.PERMIT1, color: C.dark}, {type: 'line', axis: 'right', vals: D.PRE3, color: C.gold, w: 2.4}],
+    rows: i => [[C.dark, 'Permits, yearly pace', fK(D.PERMIT1[i])], [C.light, 'Under construction', fK(D.UNDCON1USA[i])], [C.gold, 'Sold before finished', D.PRE3[i] == null ? 'n/a' : Math.round(D.PRE3[i]) + '%']]});
+  // ---- Part 3: economy ----
+  const dq = ffill(D.DELINQ);
+  legend('l5', [{k: 'line', c: C.dark, t: 'Unemployment rate'}, {k: 'line', c: C.gold, t: 'Mortgages 30+ days late, held by banks (quarterly)'}]);
+  chart('c5', {aria: 'Unemployment rate and mortgage delinquency rate', left: {min: 0, max: 16, ticks: [0, 4, 8, 12, 16], fmt: v => v + '%', cap: 'Percent'},
+    layers: [{type: 'line', vals: D.UNRATE, color: C.dark}, {type: 'line', vals: D.DELINQ, color: C.gold, w: 2.4, connect: true}],
+    rows: i => [[C.dark, 'Unemployment rate', fR(D.UNRATE[i])], [C.gold, 'Delinquency rate, latest quarter', fR(dq[i], 2)], [C.slate, 'Weekly jobless claims', fK(D.CLAIMS3[i])], [C.slate, 'Job growth, 3-month average', D.JOBS3[i] == null ? 'n/a' : (D.JOBS3[i] > 0 ? '+' : '') + Math.round(D.JOBS3[i]) + 'k a month']]});
+  legend('l6', [{k: 'line', c: C.gold, t: '30-year mortgage rate'}, {k: 'line', c: C.dark, t: '10-year Treasury'}, {k: 'line', c: C.mid, t: "Fed's policy rate"}, {k: 'box', c: C.flag, t: 'Yield curve upside down'}]);
+  chart('c6', {aria: 'Mortgage rate, 10-year Treasury yield and federal funds rate, with inverted yield curve periods', left: {min: 0, max: 9, ticks: [0, 3, 6, 9], fmt: v => v + '%', cap: 'Percent'},
+    flags: {test: i => D.T10Y3M[i] != null && D.T10Y3M[i] < 0},
+    layers: [{type: 'line', vals: D.FEDFUNDS, color: C.mid, w: 1.8}, {type: 'line', vals: D.DGS10, color: C.dark}, {type: 'line', vals: D.MORTGAGE30US, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, '30-year mortgage', fR(D.MORTGAGE30US[i], 2)], [C.dark, '10-year Treasury', fR(D.DGS10[i], 2)], [C.mid, 'Fed policy rate', fR(D.FEDFUNDS[i], 2)], [C.slate, 'Mortgage minus 10-year', D.MORTGAGE30US[i] == null || D.DGS10[i] == null ? 'n/a' : (D.MORTGAGE30US[i] - D.DGS10[i]).toFixed(2) + ' pts'], [C.slate, 'Yield curve (10-yr minus 3-mo)', D.T10Y3M[i] == null ? 'n/a' : (D.T10Y3M[i] > 0 ? '+' : '') + D.T10Y3M[i].toFixed(2) + ' pts']]});
+  const orate = ffill(D.OUT_RATE), lt4 = ffill(D.OUT_LT4);
+  legend('l7', [{k: 'line', c: C.gold, t: 'Rate on a new 30-year mortgage', s: 'left'}, {k: 'line', c: C.dark, t: 'Average rate owners already have', s: 'left'}, {k: 'box', c: C.goldFill, edge: C.gold, t: 'The lock-in gap'}, {k: 'box', c: C.light, t: 'Homes listed for sale', s: 'right'}]);
+  chart('c7', {aria: 'Market mortgage rate against the average rate on outstanding mortgages, with homes listed for sale', from: '2013-01',
+    left: {min: 0, max: 9, ticks: [0, 3, 6, 9], fmt: v => v + '%', cap: 'Mortgage rate'}, right: {min: 0, max: 2000, ticks: [0, 500, 1000, 1500, 2000], fmt: v => v ? (v / 1000) + 'M' : '0', cap: 'Homes listed'},
+    layers: [{type: 'bars', axis: 'right', step: 1, parts: [{vals: D.LISTINGS, color: C.light}]}, {type: 'gap', a: D.MORTGAGE30US.map((v, i) => orate[i] == null ? null : v), b: orate.map((v, i) => i < IX['2013-02'] ? null : v), above: C.goldFill, below: C.underFill},
+      {type: 'line', vals: orate.map((v, i) => i < IX['2013-02'] ? null : v), color: C.dark}, {type: 'line', vals: D.MORTGAGE30US, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, 'New 30-year rate', fR(D.MORTGAGE30US[i], 2)], [C.dark, 'Average rate owners have', orate[i] == null ? 'n/a' : fR(orate[i])], [C.slate, 'Mortgages under 4%', lt4[i] == null ? 'n/a' : Math.round(lt4[i]) + '%'], [C.light, 'Homes listed for sale', D.LISTINGS[i] == null ? 'n/a' : fK(D.LISTINGS[i])]]});
+  // ---- Part 4: five-year detail ----
+  legend('l8', [{k: 'line', c: C.gold, t: 'Builders using incentives'}, {k: 'line', c: C.dark, t: 'Builders cutting prices'}, {k: 'line', c: C.mid, t: 'Resale listings with a price cut'}]);
+  chart('c8', {aria: 'Share of builders using incentives and cutting prices, and share of listings with a price cut', from: '2021-12', to: '2026-11',
+    left: {min: 0, max: 80, ticks: [0, 20, 40, 60, 80], fmt: v => v + '%', cap: 'Percent'},
+    layers: [{type: 'line', vals: D.PRICECUT_SHARE, color: C.mid, w: 1.8, dash: '5 3'}, {type: 'line', vals: D.NAHB_CUT, color: C.dark, connect: true, dots: true}, {type: 'line', vals: D.NAHB_INC, color: C.gold, w: 2.4, connect: true, dots: true}],
+    rows: i => [[C.gold, 'Builders using incentives', D.NAHB_INC[i] == null ? 'not surveyed' : D.NAHB_INC[i] + '%'], [C.dark, 'Builders cutting prices', D.NAHB_CUT[i] == null ? 'not surveyed' : D.NAHB_CUT[i] + '%'], [C.mid, 'Resale listings with a price cut', D.PRICECUT_SHARE[i] == null ? 'n/a' : Math.round(D.PRICECUT_SHARE[i]) + '%']]});
+  legend('l9', [{k: 'box', c: C.mid, t: 'Finished', s: 'left'}, {k: 'box', c: C.light, t: 'Under construction', s: 'left'}, {k: 'box', c: '#E4E8EA', edge: '#C3CCD1', t: 'Not started', s: 'left'}, {k: 'line', c: C.gold, t: "Months' supply", s: 'right'}]);
+  chart('c9', {aria: 'New homes for sale by stage and months of supply, monthly', from: '2021-12', to: '2026-11',
+    left: {min: 0, max: 600, ticks: [0, 200, 400, 600], fmt: v => v ? v + 'k' : '0', cap: 'New homes for sale'}, right: {min: 0, max: 12, ticks: [0, 4, 8, 12], fmt: v => v + ' mo', cap: "Months' supply"},
+    layers: [{type: 'bars', step: 1, parts: [{vals: D.NHFSEPCS, color: C.mid}, {vals: D.NHFSEPUCS, color: C.light}, {vals: D.NHFSEPNTS, color: '#E4E8EA'}]}, {type: 'line', axis: 'right', vals: D.MSACSR, color: C.gold, w: 2.4}],
+    rows: i => [[C.mid, 'Finished', fK(D.NHFSEPCS[i])], [C.light, 'Under construction', fK(D.NHFSEPUCS[i])], ['#C3CCD1', 'Not started', fK(D.NHFSEPNTS[i])], [C.gold, "Months' supply", D.MSACSR[i] == null ? 'n/a' : D.MSACSR[i].toFixed(1)]]});
+  metroCards();
+}
+// ---------- Western metros ----------
+function metroCards(){
+  const host = document.getElementById('mcards'); if(!host) return; host.innerHTML = '';
+  D.metros.forEach(m => {
+    const card = document.createElement('div'); card.className = 'card';
+    card.innerHTML = '<h4>' + m.name + '</h4><div class="st">2008 bust: <b>' + fP(m.bust, 0) + '</b> (' + m.bust_from.slice(0, 4) + ' to ' + m.bust_to.slice(0, 4) + ') &middot; now <b>' + fP(m.from_peak, 1) + '</b> from its recent peak</div>';
+    host.appendChild(card);
+    const W = 300, H = 120, L = 4, R = 4, T = 8, B = 16, pw = W - L - R, ph = H - T - B;
+    const pts = m.hpi, vals = pts.map(p => p[1]), mx = Math.max(...vals), mn = Math.min(...vals);
+    const qx = d => { const y = +d.slice(0, 4), q = (+d.slice(5, 7) - 1) / 12; return L + (y + q - 2000) / (2026.9 - 2000) * pw; };
+    const yy = v => T + ph - (v - mn * .9) / (mx - mn * .9) * ph;
+    const svg = el('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': m.name + ' home price index since 2000'}, card);
+    recs.forEach(([a, b]) => { const xa = qx(M[a]), xb = qx(M[b]); el('rect', {x: xa, y: T, width: Math.max(1.5, xb - xa), height: ph, fill: C.rec}, svg); });
+    const bi = pts.findIndex(p => p[0] === m.bust_from), ti = pts.findIndex(p => p[0] === m.bust_to);
+    el('path', {d: pts.map((p, k) => (k ? 'L' : 'M') + qx(p[0]).toFixed(1) + ',' + yy(p[1]).toFixed(1)).join(''), fill: 'none', stroke: C.gold, 'stroke-width': 2}, svg);
+    [[bi, 'peak'], [ti, 'low']].forEach(([k]) => { if(k >= 0) el('circle', {cx: qx(pts[k][0]), cy: yy(pts[k][1]), r: 3, fill: C.dark, stroke: C.surf, 'stroke-width': 1}, svg); });
+    el('circle', {cx: qx(pts[pts.length - 1][0]), cy: yy(pts[pts.length - 1][1]), r: 3.2, fill: C.gold, stroke: C.surf, 'stroke-width': 1}, svg);
+    [2000, 2010, 2020].forEach(yr => el('text', {x: qx(yr + '-01'), y: H - 3, 'font-size': 9.5, fill: C.lab, 'text-anchor': yr === 2000 ? 'start' : 'middle'}, svg, yr));
+  });
+}
+document.querySelectorAll('#t3 button').forEach(b => b.addEventListener('click', () => { priceMode = b.dataset.v; document.querySelectorAll('#t3 button').forEach(x => x.classList.toggle('on', x === b)); render(); }));
+render(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 120); });
+</script></body></html>

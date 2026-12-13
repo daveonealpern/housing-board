@@ -105,8 +105,10 @@ every chat session lives in its commit history.
   `tools/cycle/pull_extra.py` -> `cycle/extra.json`, `cycle/nmdb_outstanding_national.csv` (FHFA
   National Mortgage Database) and `cycle/nahb_splq.txt` (NAHB special-question history, June 2026
   report; Jul to Nov 2026 values typed in from NAHB releases in the page builder).
-- Page builder scripts live outside the repo for now (`build3.py`, `template3.html`, `assemble3.py`).
-  Move them into the repo when David picks what goes live.
+- Page builder: `tools/cycle/preview/` (`build3.py` -> `data3.json`, `assemble3.py` fills `template3.html`;
+  `data2.json` is the round-2 monthly set with income interpolated). Scripts use absolute paths under
+  `/home/claude/cyclepreview/`; copy them there or edit the paths. Move into the board proper once
+  David picks what goes live.
 - David passed on the builder backfill (backlog, cancellations, builder incentive %) for now: free or
   near-free data only until the specifics are settled. Ventura County permit and payroll series did not
   resolve on FRED; the page shows n/a.

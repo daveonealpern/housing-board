@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housing cycle charts: review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#B8823A;--gold-ink:#8E6B2E;--slate:#5C707B;--slate-dark:#3D4F58;--char:#2C3035;--white:#FAF8F5;--stone:#E8E2D9;--card:#FFFDF9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--char);font-family:Inter,-apple-system,Segoe UI,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:26px 18px 60px}
+.kicker{font-family:Cinzel,Georgia,serif;font-size:12.5px;letter-spacing:.18em;color:var(--gold-ink)}
+h1{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:28px;color:var(--slate-dark);margin:6px 0 6px}
+.lede{font-size:15px;line-height:1.6;color:var(--slate);margin:0 0 18px;max-width:800px}
+.today{background:var(--card);border:1px solid var(--stone);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 8px}
+.today h3{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--slate-dark);text-transform:uppercase}
+.today ul{margin:0;padding-left:18px}.today li{font-size:14.5px;line-height:1.55;margin:4px 0}
+.today p{margin:10px 0 0;font-size:13.5px;line-height:1.55;color:var(--slate)}
+section.ch{border-top:2px solid var(--gold);padding-top:14px;margin:38px 0 10px}
+.num{font-family:Cinzel,Georgia,serif;font-size:12.5px;letter-spacing:.16em;color:var(--gold-ink)}
+h2{font-family:Cinzel,Georgia,serif;font-weight:400;font-size:22px;color:var(--slate-dark);margin:4px 0 4px}
+.q{font-size:14.5px;line-height:1.5;color:var(--slate);margin:0 0 12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--char);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{display:inline-block}
+.legend i.ln{width:16px;height:3px;border-radius:2px}
+.legend i.bx{width:11px;height:11px;border-radius:2px}
+.legend em{font-style:normal;color:var(--slate)}
+.toggle{display:inline-flex;border:1px solid var(--stone);border-radius:6px;overflow:hidden;margin:0 0 10px}
+.toggle button{font:inherit;font-size:12.5px;border:0;background:transparent;color:var(--slate-dark);padding:6px 12px;cursor:pointer}
+.toggle button.on{background:var(--slate-dark);color:#FAF8F5}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.tip{position:absolute;top:8px;pointer-events:none;background:var(--card);border:1px solid var(--stone);border-radius:4px;padding:7px 9px;font-size:12px;line-height:1.5;color:var(--char);display:none;min-width:180px;z-index:2}
+.tip b{font-weight:600}.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.tip .h{font-weight:600;margin-bottom:3px;color:var(--slate-dark)}
+.explain{margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.explain div{font-size:14px;line-height:1.6}
+.explain b{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);font-weight:600;margin-bottom:2px}
+.explain .now{background:var(--card);border:1px solid var(--stone);border-radius:4px;padding:10px 12px}
+.src{border-top:1px solid var(--stone);margin-top:34px;padding-top:12px;font-size:12px;color:var(--slate);line-height:1.6}
+.src p{margin:0 0 8px}
+@media (max-width:700px){.explain{grid-template-columns:1fr}h1{font-size:23px}h2{font-size:19px}}
+</style></head><body><main>
+<div class="kicker">HOUSING SIGNAL BOARD &middot; FOR REVIEW</div>
+<h1>The long view: 2000 to today</h1>
+<p class="lede">Four charts, each pairing measures that move together, so you can see how the market's big pieces push on each other. All public data back to January 2000. Shaded bands are recessions. Hover or tap any chart to read the numbers for a month. Nothing here is live on the board yet.</p>
+
+<div class="today"><h3>Today's read (data through __LAST__)</h3><ul>
+<li><b>Too many homes for sale.</b> Months' supply has been above 7 for 41 straight months. Since 2000, that level has usually meant flat to falling prices over the next year, and the typical new-home price is now 5.3% below a year ago.</li>
+<li><b>Buyers are committing late.</b> Only about 4 in 10 new homes sell before they are finished, at or below the worst of 2008 and 2009, and 112,000 finished homes sit unsold.</li>
+<li><b>Builders are pulling back.</b> Single-family permits ran at a 777,000 pace in October, 21% below the 2024 average.</li>
+<li><b>Affordability is improving.</b> The payment on a typical new home is about 15% over the median household's budget, down from 47% over in October 2022.</li>
+</ul><p>My read, not a forecast: the market is working off extra supply, slowly. The two things that would signal a turn are months' supply dropping below 7 and more buyers signing before homes are finished.</p></div>
+
+<section class="ch"><div class="num">CHART 1</div>
+<h2>Price, sales and homes for sale</h2>
+<p class="q">Are homes selling as fast as builders are putting them on the market, and what is that doing to price?</p>
+<div class="toggle" id="t1"><button class="on" data-v="nom">Price as reported</button><button data-v="real">Price in today's dollars</button></div>
+<div class="legend" id="l1"></div>
+<div class="chart" id="c1"></div>
+<div class="explain">
+<div><b>How to read it</b>The gold line is the typical (median) price of a new home, read on the left scale. The dark line is how many new homes are selling, at a yearly pace, and the bars are how many new homes are for sale. Both are read on the right scale, in thousands of homes. The darker part of each bar is homes that are already finished. The two scales are separate, so a spot where lines cross means nothing. Follow each one up or down.</div>
+<div><b>What history shows</b>In the 2000s boom, sales hit a 1.3 million pace in mid-2005 while homes for sale kept climbing. Homes for sale peaked at 572,000 in July 2006, sales then fell 78% to 289,000 by 2010, and prices fell 19% from 2007 to 2009. After 2020 it ran the other way: sales jumped, homes for sale ran thin, and prices rose 33% in two and a half years.</div>
+<div class="now"><b>Where it stands</b>Homes for sale have held between 470,000 and 490,000 all year, levels last seen in early 2008, while sales run about 665,000 a year, half the 2005 peak. Finished, unsold homes have more than tripled since early 2022, to 112,000. The median price is $391,000, 12% below its October 2022 peak, and 22% below it after inflation.</div>
+<div><b>What to watch</b>Bars rising while the sales line goes flat or falls came before both price declines on this chart, in 2007 and in 2023. Shrinking bars, especially the finished part, would mean the market is working off the extra supply.</div>
+</div></section>
+
+<section class="ch"><div class="num">CHART 2</div>
+<h2>Supply and price: the signal that moves first</h2>
+<p class="q">Does the amount of unsold supply tell us where prices are heading?</p>
+<div class="legend" id="l2"></div>
+<div class="chart" id="c2"></div>
+<div class="explain">
+<div><b>How to read it</b>The gray area is months' supply: how many months it would take to sell every new home for sale at today's sales pace (right scale). The gold line is how much the typical new-home price changed from a year earlier (left scale). The dashed line marks both zero price change and 7 months of supply.</div>
+<div><b>What history shows</b>The two move like mirror images, and supply moves first, by about 9 months. Since 2000, when supply was under 6 months, prices were higher a year later 91% of the time, by 6.8% on average. At 7 months or more, they were lower a year later 70% of the time. At 9 months or more, 86% of the time.</div>
+<div class="now"><b>Where it stands</b>Supply has been above 7 months every month since June 2023 and averaged 8.8 months over the past year. The October reading was 8.0. The typical new-home price is 5.3% below a year ago.</div>
+<div><b>What to watch</b>This is the earliest warning on the page, running about 9 months ahead of price. History would not expect prices to turn up until supply falls back under 7 months. Until then, the odds favor flat to lower prices and continued builder incentives.</div>
+</div></section>
+
+<section class="ch"><div class="num">CHART 3</div>
+<h2>Permits, the pipeline and backlog</h2>
+<p class="q">What is coming, what is already being built, and how much of it has a buyer?</p>
+<div class="legend" id="l3"></div>
+<div class="chart" id="c3"></div>
+<div class="explain">
+<div><b>How to read it</b>The dark line is single-family building permits, the homes about to be started, at a yearly pace. The bars are single-family homes under construction right now. Both use the left scale, in thousands. The gold line is the share of new homes sold before they were finished (right scale). It is the closest public measure of builder backlog: homes already under contract while still being built.</div>
+<div><b>What history shows</b>In a healthy market, two-thirds to three-quarters of buyers sign before a home is finished: 74% to 77% in 2000 to 2005, and 64% to 68% in 2012 to 2017. When that share falls, builders carry more unsold homes, and finished inventory piles up. It fell to 43% at the worst of 2008 and 2009, while permits dropped 81% from their 2005 peak.</div>
+<div class="now"><b>Where it stands</b>The share sold before completion has run between 39% and 43% since April 2025, at or below the 2008 to 2009 low. Builders are responding: permits ran at a 777,000 pace in October, against a 979,000 average in 2024, and 581,000 homes are under construction, down from 827,000 in mid-2022.</div>
+<div><b>What to watch</b>Falling permits while the gold line stays low means builders are cutting supply to match weak early demand. A rising gold line would be the first sign buyers are coming back before homes are finished.</div>
+</div></section>
+
+<section class="ch"><div class="num">CHART 4</div>
+<h2>Affordability: the payment against the paycheck</h2>
+<p class="q">Can the typical household afford the typical new home at today's mortgage rates?</p>
+<div class="legend" id="l4"></div>
+<div class="chart" id="c4"></div>
+<div class="explain">
+<div><b>How to read it</b>The gold line is the monthly principal and interest on the typical new home, with 20% down and a 30-year fixed loan at the average mortgage rate. The dark line is what the typical household can put toward that payment under the common guideline of 25% of income. Gold shading means the payment is over that budget. Gray shading means it is under.</div>
+<div><b>What history shows</b>New homes usually cost a bit more than the median budget, because new-home buyers tend to earn more than the median household. In 2000, a normal market, the payment ran 13% over. It reached 21% over in 2006, stayed at or under budget from 2009 to 2021 as rates fell, then jumped to 47% over in October 2022 after rates doubled.</div>
+<div class="now"><b>Where it stands</b>The payment is about $2,150 a month against a budget of about $1,860, 15% over. That is back near the 2000 level, because prices have come down and incomes have risen, even with the mortgage rate at 7.3%.</div>
+<div><b>What to watch</b>A one-point builder rate buydown cuts the payment to about $1,940, within 4% of the budget. That helps explain why builders have leaned on buydowns instead of deeper price cuts. If mortgage rates fall on their own, the gap closes without buydowns, and builder margins have room to recover.</div>
+</div></section>
+
+<div class="src">
+<p><b>Sources:</b> U.S. Census Bureau and U.S. Department of Housing and Urban Development, New Residential Sales and New Residential Construction; U.S. Census Bureau, median household income; U.S. Bureau of Labor Statistics, consumer price index and median weekly earnings; Freddie Mac, 30-year fixed mortgage rate; NBER recession dates. All retrieved from FRED, Federal Reserve Bank of St. Louis. Seasonally adjusted where the source offers it.</p>
+<p><b>Methods:</b> Price, sales and the share sold before completion are 3-month averages to smooth monthly noise. Bars are quarterly averages. The median new-home price also moves when builders shift to smaller or larger homes, so part of any price change is mix. Permits and homes under construction count all single-family homes, including those built by owners or as rentals, so they run higher than new-home sales. Household income is published once a year; months between are interpolated, and months after mid-2025 are estimated from growth in median weekly earnings. The October 2025 consumer price index was not published; the average of September and November stands in for it. Historical patterns are not guarantees. Not investment advice.</p>
+</div>
+</main>
+<script>
+const D = __DATA__;
+const M = D.months, N = M.length;
+const C = {gold: '#B8823A', goldFill: '#ECDECC', dark: '#3D4F58', slate: '#5C707B', mid: '#8A9BA4', light: '#CBD3D8', supply: '#D3DADE', supplyEdge: '#8A9BA4', underFill: '#E1E3E2', grid: '#E8E2D9', lab: '#5C707B', rec: '#EFEAE2', surf: '#FAF8F5'};
+const ma = (a, k = 3) => a.map((v, i) => { const s = a.slice(Math.max(0, i - k + 1), i + 1).filter(x => x != null); return s.length ? s.reduce((p, c) => p + c, 0) / s.length : null; });
+const cpiLast = D.CPIAUCSL[N - 1];
+const p3 = ma(D.MSPNHSUS), p3real = p3.map((v, i) => v * cpiLast / D.CPIAUCSL[i]);
+const s3 = ma(D.HSN1F);
+const finished = D.NHFSEPCS, unfinished = D.NHFSEPUCS.map((v, i) => v + D.NHFSEPNTS[i]);
+const yoy = p3.map((v, i) => i < 12 ? null : (v / p3[i - 12] - 1) * 100);
+const pre3 = ma(D.NHSDPNSS.map((a, i) => { const b = D.NHSDPUCS[i], c = D.NHSDPCS[i]; return (a + b) / (a + b + c) * 100; }));
+const pay = p3.map((P, i) => { const j = D.MORTGAGE30US[i] / 1200, L = 0.8 * P; return L * j / (1 - Math.pow(1 + j, -360)); });
+const budget = D.income.map(v => 0.25 * v / 12);
+const recs = []; D.USREC.slice(0, N).forEach((v, i) => { if(v === 1 && (i === 0 || D.USREC[i - 1] !== 1)) recs.push([i, i]); if(v === 1) recs[recs.length - 1][1] = i; });
+const ym = i => { const [y, m] = M[i].split('-'); return new Date(+y, +m - 1, 1).toLocaleDateString('en-US', {month: 'short', year: 'numeric'}); };
+const fK = v => v == null ? 'n/a' : Math.round(v).toLocaleString('en-US') + 'k';
+const f$ = v => '$' + Math.round(v / 1000).toLocaleString('en-US') + 'k';
+const f$m = v => '$' + Math.round(v).toLocaleString('en-US');
+const fP = (v, d = 1) => v == null ? 'n/a' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d) + '%';
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); for(const a in attrs) e.setAttribute(a, attrs[a]); if(text != null) e.textContent = text; if(parent) parent.appendChild(e); return e; }
+function niceStep(span, n){ const s0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(s0))); return [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => span / s <= n) || 10 * mag; }
+
+function legend(id, items){
+  document.getElementById(id).innerHTML = items.map(it => '<span><i class="' + (it.k === 'line' ? 'ln' : 'bx') + '" style="background:' + it.c + (it.edge ? ';border:1px solid ' + it.edge : '') + '"></i>' + it.t + (it.s ? ' <em>' + it.s + '</em>' : '') + '</span>').join('');
+}
+
+// One chart: shared time axis, a left scale, an optional right scale, layered marks, crosshair tooltip.
+function chart(id, cfg){
+  const host = document.getElementById(id); host.innerHTML = '';
+  const W = Math.max(320, host.clientWidth), phone = W < 600;
+  const L = phone ? 42 : 58, R = cfg.right ? (phone ? 38 : 54) : (phone ? 8 : 14), T = 24, B = 26;
+  const H = phone ? 300 : 390, plotH = H - T - B, plotW = W - L - R;
+  const x = i => L + i / (N - 1) * plotW;
+  const sc = a => v => T + plotH - (v - a.min) / (a.max - a.min) * plotH;
+  const y = {left: sc(cfg.left), right: cfg.right ? sc(cfg.right) : null};
+  const svg = el('svg', {viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': cfg.aria}, host);
+  el('text', {x: 2, y: 12, 'font-size': 11, fill: C.lab}, svg, cfg.left.cap);
+  if(cfg.right) el('text', {x: W - 2, y: 12, 'font-size': 11, fill: C.lab, 'text-anchor': 'end'}, svg, cfg.right.cap);
+  recs.forEach(([a, b]) => el('rect', {x: x(a), y: T, width: Math.max(2, x(b) - x(a)), height: plotH, fill: C.rec}, svg));
+  cfg.left.ticks.forEach(t => { el('line', {x1: L, x2: L + plotW, y1: y.left(t), y2: y.left(t), stroke: C.grid, 'stroke-width': 1}, svg);
+    el('text', {x: L - 6, y: y.left(t) + 4, 'font-size': 10.5, fill: C.lab, 'text-anchor': 'end'}, svg, cfg.left.fmt(t)); });
+  if(cfg.right) cfg.right.ticks.forEach(t => { el('line', {x1: L + plotW, x2: L + plotW + 4, y1: y.right(t), y2: y.right(t), stroke: C.lab}, svg);
+    el('text', {x: L + plotW + 7, y: y.right(t) + 4, 'font-size': 10.5, fill: C.lab}, svg, cfg.right.fmt(t)); });
+  el('line', {x1: L, x2: L + plotW, y1: T + plotH, y2: T + plotH, stroke: C.mid, 'stroke-width': 1}, svg);
+  const path = (vals, yy) => { let d = '', pen = false; vals.forEach((v, i) => { if(v == null){ pen = false; return; } d += (pen ? 'L' : 'M') + x(i).toFixed(1) + ',' + yy(v).toFixed(1); pen = true; }); return d; };
+  cfg.layers.forEach(ly => {
+    const yy = y[ly.axis || 'left'];
+    if(ly.type === 'bars'){
+      const nq = Math.ceil(N / 3), bw = Math.max(1, plotW / nq - (phone ? .5 : 1.6));
+      for(let q = 0; q < nq; q++){ const i0 = q * 3, idx = [i0, i0 + 1, i0 + 2].filter(i => i < N); let acc = 0;
+        ly.parts.forEach(p => { const v = idx.reduce((s, i) => s + p.vals[i], 0) / idx.length;
+          el('rect', {x: x(i0) + .2, y: yy(acc + v), width: bw, height: Math.max(0, yy(acc) - yy(acc + v)), fill: p.color}, svg); acc += v; }); }
+    } else if(ly.type === 'area'){
+      el('path', {d: path(ly.vals, yy) + 'L' + x(N - 1) + ',' + (T + plotH) + 'L' + x(0) + ',' + (T + plotH) + 'Z', fill: ly.fill}, svg);
+      el('path', {d: path(ly.vals, yy), fill: 'none', stroke: ly.stroke, 'stroke-width': 1.2}, svg);
+    } else if(ly.type === 'gap'){
+      for(let i = 0; i < N - 1; i++){ const a0 = ly.a[i], a1 = ly.a[i + 1], b0 = ly.b[i], b1 = ly.b[i + 1]; const d0 = a0 - b0, d1 = a1 - b1;
+        const quad = (xa, xb, pa0, pa1, pb0, pb1, up) => el('polygon', {points: [[xa, yy(pa0)], [xb, yy(pa1)], [xb, yy(pb1)], [xa, yy(pb0)]].map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '), fill: up ? ly.above : ly.below, stroke: up ? ly.above : ly.below, 'stroke-width': .7, 'stroke-linejoin': 'round'}, svg);
+        if(d0 * d1 >= 0) quad(x(i), x(i + 1), a0, a1, b0, b1, d0 + d1 > 0);
+        else { const t = d0 / (d0 - d1), xm = x(i) + t * (x(i + 1) - x(i)), vm = a0 + t * (a1 - a0);
+          quad(x(i), xm, a0, vm, b0, vm, d0 > 0); quad(xm, x(i + 1), vm, a1, vm, b1, d1 > 0); } }
+    } else if(ly.type === 'line'){
+      const d = path(ly.vals, yy);
+      el('path', {d, fill: 'none', stroke: C.surf, 'stroke-width': (ly.w || 2) + 3, 'stroke-linejoin': 'round', opacity: .9}, svg);
+      el('path', {d, fill: 'none', stroke: ly.color, 'stroke-width': ly.w || 2, 'stroke-linejoin': 'round'}, svg);
+    }
+  });
+  if(cfg.ref){ const yv = y.left(cfg.ref.v); el('line', {x1: L, x2: L + plotW, y1: yv, y2: yv, stroke: C.dark, 'stroke-width': 1, 'stroke-dasharray': '5 4'}, svg);
+    el('text', {x: L + 6, y: yv - 6, 'font-size': 11, fill: C.dark, stroke: C.surf, 'stroke-width': 3, 'paint-order': 'stroke'}, svg, cfg.ref.label); }
+  for(let yr = 2000; yr <= 2026; yr += phone ? 5 : 2){ const i = M.indexOf(yr + '-01'); if(i < 0) continue;
+    el('line', {x1: x(i), x2: x(i), y1: T + plotH, y2: T + plotH + 4, stroke: C.lab}, svg);
+    el('text', {x: x(i), y: T + plotH + 17, 'font-size': 10.5, fill: C.lab, 'text-anchor': 'middle'}, svg, yr); }
+  const cross = el('line', {y1: T, y2: T + plotH, stroke: C.dark, 'stroke-width': 1, opacity: 0}, svg);
+  const tip = document.createElement('div'); tip.className = 'tip'; host.appendChild(tip);
+  const hit = el('rect', {x: L, y: T, width: plotW, height: plotH, fill: 'transparent'}, svg);
+  const move = ev => { const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(N - 1, Math.round((sx - L) / plotW * (N - 1))));
+    cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.setAttribute('opacity', .45);
+    let h = '<div class="h">' + ym(i) + (D.USREC[i] === 1 ? ' &middot; recession' : '') + '</div>';
+    cfg.rows(i).forEach(([c, t, v]) => h += '<div><i style="background:' + c + '"></i>' + t + ' <b>' + v + '</b></div>');
+    tip.innerHTML = h; tip.style.display = 'block'; const px = x(i) * r.width / W, tw = tip.offsetWidth;
+    tip.style.left = (px + 14 + tw > r.width ? Math.max(0, px - 14 - tw) : px + 14) + 'px'; };
+  hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move);
+  hit.addEventListener('pointerleave', () => { tip.style.display = 'none'; cross.setAttribute('opacity', 0); });
+}
+
+let priceMode = 'nom';
+function render(){
+  // Chart 1: price (left), sales pace and homes for sale (right, thousands)
+  const price = priceMode === 'real' ? p3real : p3, pMax = Math.max(...price), pStep = 100000, pTop = Math.ceil(pMax / pStep) * pStep;
+  legend('l1', [{k: 'line', c: C.gold, t: 'Median new-home price', s: 'left scale'}, {k: 'line', c: C.dark, t: 'Homes sold, yearly pace', s: 'right'},
+    {k: 'box', c: C.mid, t: 'For sale, finished', s: 'right'}, {k: 'box', c: C.light, t: 'For sale, not yet finished', s: 'right'}]);
+  chart('c1', {aria: 'Median new-home price, new-home sales and new homes for sale, 2000 to 2026',
+    left: {min: 0, max: pTop, ticks: Array.from({length: pTop / pStep + 1}, (_, k) => k * pStep), fmt: v => v ? f$(v) : '$0', cap: priceMode === 'real' ? "Price, today's dollars" : 'Price'},
+    right: {min: 0, max: 1500, ticks: [0, 500, 1000, 1500], fmt: v => v ? v.toLocaleString('en-US') + 'k' : '0', cap: 'Thousands of homes'},
+    layers: [{type: 'bars', axis: 'right', parts: [{vals: finished, color: C.mid}, {vals: unfinished, color: C.light}]},
+      {type: 'line', axis: 'right', vals: s3, color: C.dark, w: 2}, {type: 'line', axis: 'left', vals: price, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, priceMode === 'real' ? "Median price, today's dollars" : 'Median price', f$(price[i])], [C.dark, 'Homes sold, yearly pace', fK(s3[i])],
+      [C.mid, 'For sale, finished', fK(finished[i])], [C.light, 'For sale, not yet finished', fK(unfinished[i])]]});
+  // Chart 2: price change (left) vs months' supply (right); 7 months sits on the zero line
+  legend('l2', [{k: 'line', c: C.gold, t: 'Price change from a year earlier', s: 'left scale'}, {k: 'box', c: C.supply, edge: C.supplyEdge, t: "Months' supply", s: 'right scale'}]);
+  chart('c2', {aria: "Months' supply of new homes and the change in median new-home price, 2000 to 2026",
+    left: {min: -25, max: 25, ticks: [-20, -10, 0, 10, 20], fmt: v => fP(v, 0), cap: 'Price change'},
+    right: {min: 0, max: 14, ticks: [0, 4, 8, 12], fmt: v => v + ' mo', cap: "Months' supply"},
+    ref: {v: 0, label: "Prices flat · 7 months' supply"},
+    layers: [{type: 'area', axis: 'right', vals: D.MSACSR, fill: C.supply, stroke: C.supplyEdge}, {type: 'line', axis: 'left', vals: yoy, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, 'Price change from a year earlier', fP(yoy[i])], [C.supplyEdge, "Months' supply", D.MSACSR[i].toFixed(1) + ' months']]});
+  // Chart 3: permits and homes under construction (left), share sold before completion (right)
+  legend('l3', [{k: 'line', c: C.dark, t: 'Permits, yearly pace', s: 'left scale'}, {k: 'box', c: C.light, t: 'Homes under construction', s: 'left'}, {k: 'line', c: C.gold, t: 'Share sold before finished (backlog)', s: 'right scale'}]);
+  chart('c3', {aria: 'Single-family permits, homes under construction and the share of new homes sold before completion, 2000 to 2026',
+    left: {min: 0, max: 2000, ticks: [0, 500, 1000, 1500, 2000], fmt: v => v ? v.toLocaleString('en-US') + 'k' : '0', cap: 'Thousands of homes'},
+    right: {min: 0, max: 100, ticks: [0, 25, 50, 75, 100], fmt: v => v + '%', cap: 'Share of sales'},
+    layers: [{type: 'bars', axis: 'left', parts: [{vals: D.UNDCON1USA, color: C.light}]}, {type: 'line', axis: 'left', vals: D.PERMIT1, color: C.dark, w: 2},
+      {type: 'line', axis: 'right', vals: pre3, color: C.gold, w: 2.4}],
+    rows: i => [[C.dark, 'Permits, yearly pace', fK(D.PERMIT1[i])], [C.light, 'Under construction', fK(D.UNDCON1USA[i])], [C.gold, 'Sold before finished', Math.round(pre3[i]) + '%']]});
+  // Chart 4: payment vs budget, one scale
+  legend('l4', [{k: 'line', c: C.gold, t: 'Monthly payment on the median new home'}, {k: 'line', c: C.dark, t: "Median household's budget (25% of income)"},
+    {k: 'box', c: C.goldFill, edge: C.gold, t: 'Over budget'}, {k: 'box', c: C.underFill, edge: C.slate, t: 'Under budget'}]);
+  chart('c4', {aria: 'Monthly mortgage payment on the median new home against 25% of median household income, 2000 to 2026',
+    left: {min: 0, max: 2500, ticks: [0, 500, 1000, 1500, 2000, 2500], fmt: v => '$' + v.toLocaleString('en-US'), cap: 'Dollars a month'},
+    layers: [{type: 'gap', a: pay, b: budget, above: C.goldFill, below: C.underFill}, {type: 'line', vals: budget, color: C.dark, w: 2}, {type: 'line', vals: pay, color: C.gold, w: 2.4}],
+    rows: i => [[C.gold, 'Payment', f$m(pay[i])], [C.dark, 'Budget' + (D.income_est[i] ? ' (estimated)' : ''), f$m(budget[i])],
+      [pay[i] > budget[i] ? C.gold : C.slate, pay[i] > budget[i] ? 'Over budget by' : 'Under budget by', Math.round(Math.abs(pay[i] / budget[i] - 1) * 100) + '%'],
+      [C.slate, '30-year rate', D.MORTGAGE30US[i].toFixed(2) + '%']]});
+}
+document.querySelectorAll('#t1 button').forEach(b => b.addEventListener('click', () => {
+  priceMode = b.dataset.v; document.querySelectorAll('#t1 button').forEach(x => x.classList.toggle('on', x === b)); render(); }));
+render(); let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 120); });
+</script></body></html>
