@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -677,7 +677,12 @@
     "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHpCaTIwVmNTcnI5V2UtMlM3V1NJRU1IVWxtcU50VEVMeFU3eTkwV016djFVMnh4dHFsTFZnNWFVODB3NFRRMXd6MVBvVjZDMWxPOVRuVExLVkNyQ3o2ZkZmVlJBUTFsN2xaTjl5Y19kNUcydUtrMkh0NC1QWDFxYjc0aThJRDhOaWluWXhFMnREN1Y5QWR4bkdld2FTMlNuNHNpSndiblZxbF9JV1lQQjVseDh5S2VDNXZNQk1YZW92ZzNVd0hHNDF2SXZ3OEpqM3VjZ0t3VC0?oc=5",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUU1TOC1EYkl0TWpVWE40N1JCX0hsQ1JZUmk0NXdlZ1g1ajdHa1ZRZDJEaEhJT1BPWXEtai1TMlMzNDhhLTRZYWdWLWFzaU5DY2piWEYzTzdOZ3JnbmtRaHRCdXRjMGwwc0lpOVVFMHZXOWJGT2o4MTF4Q1VXUF9EQ0d2MkJ2TzhSaE5tMF9IemN1R3VLb3dEeC1peEFBQXJuM1M4Y2xJTTc0RUxJQUFhOVlWaFhFekJobEFMZndtZi1yWVNkcUhmV0d4LXJMdnA0Z1hFOGVWMA?oc=5",
-    "https://www.housingwire.com/articles/granular-housing-data-2027/"
+    "https://www.housingwire.com/articles/granular-housing-data-2027/",
+    "market:Construction commodity futures:2026-12-14",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ORUdxSzFDQWcyZGlIUHR3VU44eTJmWXZNS0RCSktIWHBhN1BBOVNkZnc2YkdDSm80NDlSd2tJa1laQWVKNHNHT25WMmxGNnk1cnVvQzRoUk96U1otSXEyWXdfVFdlM2gxYjRvUFhaYWlRbW1Ec1p6bzJ5T0l2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkY3NnJTc0htTVRtTFlMZURFZzBhaF8yTFVQaFZseGlLVS1vdF9NNXFDem5vbWpfUkRZT0RuTl9RQjJWVjNUME96V2lCejZXN1NhWjJXSkNmZUFBYUNDY19GcHA5R04yU2tVRW1hTTI2dTVURVd1VEZSNzQ4Zl9nSGItaXlFQUl5TEl2bnVRU3dLRUZkX0RacDU4RFl1VkZ2TGFnYkZ3eVZpTnB3VHBrYUhDaXVjSERnWHBDVm9BOGtfSjlEN3VfTnZBRmY3eFpiaFlqSXhzc1JkQ243ZU0ydTBQenFwTG00?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2JReEN6bE1zZEVkbHMwdkdtS0YycmlQV1hOaVhTTWpxanRDNjJUdFUxVjBmeWdtN1RKVUxHX3kyY1ZqQmlGa0Z2alQybHdzZC0zWkQzM1pXQkIyTG5OTGV4QWdoVVIyS1pMUjJFeVo0ekhpWWxBeXk3MUY1clNBMmlEYXZGZFFkOHV1VDJwVWFyWjZSd3J1UlBCVF9KWDUyQ1EyREZrLVBvNXFwNWtB?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGt1aS01N2VCeTRrRnkxWG9XOFFtbm5jMmFDS1dVdDcxbE9pM0hFaWViZ24ySkxMRGc0Qk9jNjR2NjhvSFVIemVPU0pHNzBOQ3k2T2U2YUthWHNwMFQ0NV9rS2p1MDhvdzdBNldMNk91Z2MxNFdXWS1CankwSHNqUg?oc=5"
   ],
   "brief_as_of": "2026-12-11",
   "marks": {
@@ -874,22 +879,22 @@
     "FPH": 4.29,
     "LBR=F": 553.5,
     "HRC=F": 1452.0,
-    "HG=F": 5.464,
-    "ALI=F": 2791.0,
-    "CL=F": 77.2,
-    "HO=F": 3.2193,
-    "NG=F": 3.971
+    "HG=F": 5.478,
+    "ALI=F": 2787.25,
+    "CL=F": 77.64,
+    "HO=F": 3.2384,
+    "NG=F": 3.882
   },
-  "next_id": 668,
-  "since": "2026-12-12",
-  "as_of": "2026-12-13",
-  "headline": "Weekly pending home sales hit a three-year high after a small rate decline, HousingWire reported Dec 12, though builders still describe weak demand.",
+  "next_id": 673,
+  "since": "2026-12-13",
+  "as_of": "2026-12-14",
+  "headline": "Diesel and steel remain more than 50% higher year to date on Dec 14, keeping land development costs elevated.",
   "sections": {
     "national": [
       "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3 [155][8]. On Dec 3, LGI reported 243 November closings and 152 active communities [354][357]. Residential construction lost 3,700 jobs in November [402]. HousingWire reported Dec 12 that weekly pending home sales hit a three-year high, but warned the data needs context [664]. M/I Homes will hold its fourth-quarter webcast on Jan 27, 2027 [587][588].",
       "Cancellations rose: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. A Dec 11 builder brief puts LGI's cancellations at 49%, so the sources differ on basis and this edition cannot say which is right [635]. The same brief says KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as price [635]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178]. Houston Agent Magazine reported Dec 11 that Toll and Tri Pointe will develop the Watersong master-planned community in Cypress, with no terms given [644].",
-      "Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 and backlog to 4,097 from 4,647 [467][504][612]. A Dec 11 filing brief confirms the drop at 14.7%, puts cancellations at 8.4% and lots under option at 59% [635]. Its management said demand was weakest in October and saw 'green shoots' for spring [504][558]. Incentives averaged about 9% of gross price, and management assumes 9% for fiscal 2027 and lower land spend than fiscal 2026's $3.1 billion, with several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders, echoing earlier reports of a hunt with its $1.66 billion of cash [643][553][610][611].",
-      "Margins are lower year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% [179], and Toll 25.3% against 27.1% [468]. The Fed raised rates Dec 9, with mortgage costs expected to stay above 7% and at least two more hikes in 2027 [569]. The 30-year was 7.23% on Dec 10 with the 10-year at 4.93%, a spread of 230 basis points, not the 231 given Dec 11, which used Dec 9's 10-year [575][641]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 11, diesel was up 55.0% and steel 56.4% year to date [608]. High yield spreads were 376 basis points on Dec 10 and SOFR's 30-day average 3.95% on Dec 11, the floor under floating land and construction loans [627][624]."
+      "Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 and backlog to 4,097 from 4,647 [467][504][612]. A Dec 11 filing brief confirms the drop at 14.7%, puts cancellations at 8.4% and lots under option at 59% [635]. Its management said demand was weakest in October and saw 'green shoots' for spring [504][558]. Incentives averaged about 9% of gross price, and management assumes 9% for fiscal 2027 and lower land spend than fiscal 2026's $3.1 billion, with several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders, echoing earlier reports of a hunt with its $1.66 billion of cash [643][553][610][611]. MONTCO.Today repeated on Dec 13 that Toll is 'ready to jump' as smaller builders struggle, with no deal named in the headline [669].",
+      "Margins are lower year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% [179], and Toll 25.3% against 27.1% [468]. The Fed raised rates Dec 9, with mortgage costs expected to stay above 7% and at least two more hikes in 2027 [569]. The 30-year was 7.23% on Dec 10 with the 10-year at 4.93%, a spread of 230 basis points, not the 231 given Dec 11, which used Dec 9's 10-year [575][641]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 11, diesel was up 55.0% and steel 56.4% year to date [608]. Futures on Dec 14 show diesel up 53.1% and steel up 54.5%, a slight easing, with lumber up 3.8% [668]. High yield spreads were 376 basis points on Dec 10 and SOFR's 30-day average 3.95% on Dec 11, the floor under floating land and construction loans [627][624]."
     ],
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
@@ -904,15 +909,15 @@
   },
   "changes": [
     {
-      "text": "HousingWire reported Dec 12 that weekly pending home sales hit a three-year high after a small decline in rates, while cautioning that the data needs context.",
+      "text": "Dec 14 futures show diesel up 53.1% and steel up 54.5% year to date, a slight easing from Dec 11 but still very high, with lumber up 3.8%.",
       "refs": [
-        664
+        668
       ]
     },
     {
-      "text": "Wisevoter reported Dec 12 that floodwaters damaged 17 units at Camarillo senior apartments, adding a unit count to the Rancho Sierra flood story.",
+      "text": "MONTCO.Today reported Dec 13 that Toll says it is 'ready to jump' as smaller builders struggle, repeating earlier reports with no named deal.",
       "refs": [
-        663
+        669
       ]
     }
   ],
@@ -1218,7 +1223,7 @@
     {
       "id": "c39",
       "section": "national",
-      "text": "With diesel up 55.0% and steel up 56.4% year to date on Dec 11, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
+      "text": "With diesel up 53.1% and steel up 54.5% year to date on Dec 14 (from 55.0% and 56.4% on Dec 11), site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
       "status": "open",
       "made": "2026-12-07",
       "updated": "2026-12-07",
@@ -1308,7 +1313,7 @@
     {
       "id": "c49",
       "section": "national",
-      "text": "Toll's CEO saw 'green shoots' for spring (Dec 9), but weak October demand, 9% incentives and the 33% drop in rate locks mean winter orders will test that view; Fast Company (Dec 12) now says Toll is preparing to buy land from distressed builders, so watch whether its $1.66 billion of cash leads to a named deal that adds land.",
+      "text": "Toll's CEO saw 'green shoots' for spring (Dec 9), but weak October demand, 9% incentives and the 33% drop in rate locks mean winter orders will test that view; Fast Company (Dec 12) and MONTCO.Today (Dec 13) say Toll is ready to buy land from distressed builders, so watch whether its $1.66 billion of cash leads to a named deal that adds land.",
       "status": "open",
       "made": "2026-12-10",
       "updated": "2026-12-10",
@@ -1737,6 +1742,15 @@
         "Hoodline (Dec 12) and KCLU (Dec 11) reported flood and storm damage to new senior housing in Ventura County, including 17 displaced seniors in Camarillo."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-13",
+      "headline": "Weekly pending home sales hit a three-year high after a small rate decline, HousingWire reported Dec 12, though builders still describe weak demand.",
+      "changes": [
+        "HousingWire reported Dec 12 that weekly pending home sales hit a three-year high after a small decline in rates, while cautioning that the data needs context.",
+        "Wisevoter reported Dec 12 that floodwaters damaged 17 units at Camarillo senior apartments, adding a unit count to the Rancho Sierra flood story."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -2096,9 +2110,23 @@
       "source": "HousingWire",
       "date": "2026-12-12",
       "kind": "news"
+    },
+    "668": {
+      "title": "Construction commodity futures closes through 2026-12-14",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-14",
+      "kind": "market"
+    },
+    "669": {
+      "title": "Toll Brothers Says It\u2019s \u2018Ready to Jump\u2019 as Smaller Builders Struggle",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ORUdxSzFDQWcyZGlIUHR3VU44eTJmWXZNS0RCSktIWHBhN1BBOVNkZnc2YkdDSm80NDlSd2tJa1laQWVKNHNHT25WMmxGNnk1cnVvQzRoUk96U1otSXEyWXdfVFdlM2gxYjRvUFhaYWlRbW1Ec1p6bzJ5T0l2QQ?oc=5",
+      "source": "MONTCO.Today",
+      "date": "2026-12-13",
+      "kind": "news"
     }
   },
-  "evidence_count": 4,
+  "evidence_count": 5,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2230,7 +2258,7 @@
   "x_since": {
     "LEN": "2131781122392576356",
     "PHM": "2083285617983545601",
-    "TOL": "2132139760252801265",
+    "TOL": "2132265706930798660",
     "KBH": "2131735823062012374",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2244,7 +2272,7 @@
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2131402470773424296",
-    "blackstone": "2131811447990608170",
+    "blackstone": "2132215712672256485",
     "bam": "2129991445968806113",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -2252,17 +2280,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-13",
-    "brookfield": "2026-12-13",
-    "olson": "2026-12-13",
-    "risewell": "2026-12-13",
-    "rmv": "2026-12-13",
-    "MRP": "2026-12-13",
-    "FOR": "2026-12-13",
-    "FPH": "2026-12-13",
-    "varde": "2026-12-13",
-    "kennedy": "2026-12-13",
-    "walton": "2026-12-13"
+    "taylor": "2026-12-14",
+    "brookfield": "2026-12-14",
+    "olson": "2026-12-14",
+    "risewell": "2026-12-14",
+    "rmv": "2026-12-14",
+    "MRP": "2026-12-14",
+    "FOR": "2026-12-14",
+    "FPH": "2026-12-14",
+    "varde": "2026-12-14",
+    "kennedy": "2026-12-14",
+    "walton": "2026-12-14"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -5920,6 +5948,30 @@
     "mikelevineobituaryconejomountainfuneralhomememorialparkcrema": [
       0,
       "2026-12-13"
+    ],
+    "millrosepropertiesmrpstockmaybeundervaluedonearningssupport": [
+      0,
+      "2026-12-14"
+    ],
+    "tollbrotherssaysitsreadytojumpassmallerbuildersstruggle": [
+      1,
+      "2026-12-14"
+    ],
+    "shadycaliforniahousingceoskimmedhomeownersoutofmillionsafter": [
+      1,
+      "2026-12-14"
+    ],
+    "doaanacountywidensaffordablehousingeligibilityto150ofmediani": [
+      0,
+      "2026-12-14"
+    ],
+    "miamimotherof10seekshousinghelpinwishbookstory": [
+      0,
+      "2026-12-14"
+    ],
+    "federalstatelocaltaxdollarsgobuildtohomelessapartmentcomplex": [
+      1,
+      "2026-12-14"
     ]
   },
   "calls": {
