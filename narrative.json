@@ -791,7 +791,16 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0NLbGpfSVFjUWp2X2VBcDF1VklFUXFDaUVZQ0k1LW54NTRPNkRmV2hIeXlDRGlTUGpjMXRkZ0tqZzkwb0Zyekx1Y20xaEtyLXJXZWFhS3JzbUJPTWtzZzJqWkoyR2ZndEoyeTVNVlllODAxUGRTaXlNZUZJWFoyV05wWmxUWng4OWZxZ0NoYm5LeDZOeVBzZ0h6cDR0cUlIY09scHFoNDdRTzlvRHAyaEpZU0w0QnJhNUJiNUluUHoweW01bDFOdW00VFIyeUxJVjNN?oc=5",
     "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
     "https://www.housingwire.com/articles/mortgage-income-gaps-lmi/",
-    "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/"
+    "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/",
+    "data:SOFR:2026-12-15",
+    "data:SOFR30DAYAVG:2026-12-16",
+    "data:SOFR90DAYAVG:2026-12-16",
+    "market:Public builder share prices:2026-12-16",
+    "market:Land banker share prices:2026-12-16",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JSDByYVRwck4wamFKcFhHUXFSU0FfZkg0MzFET0ZZc2h3ZTZPT1dXX1VBUzQwZ19WUm5XVmJRaU9NWkxOYU9HVHFyVE41UkpkVExqeklja2NjbDMxMUV0TUVlTFM0ZXplNTNPazlJX3NEd0RTZ0Vz?oc=5",
+    "https://www.housingwire.com/articles/movement-adds-matt-churchill-employees/",
+    "https://www.housingwire.com/articles/brokerage-retention-veteran-realtors/",
+    "https://www.housingwire.com/articles/retirement-moving-abroad-poll/"
   ],
   "brief_as_of": "2026-12-11",
   "marks": {
@@ -844,16 +853,16 @@
       5.24
     ],
     "SOFR": [
-      "2026-12-14",
-      4.14
+      "2026-12-15",
+      4.2
     ],
     "SOFR30DAYAVG": [
-      "2026-12-15",
-      3.97717
+      "2026-12-16",
+      3.9872
     ],
     "SOFR90DAYAVG": [
-      "2026-12-15",
-      3.93593
+      "2026-12-16",
+      3.94244
     ],
     "DPRIME": [
       "2026-12-14",
@@ -973,28 +982,28 @@
     ]
   },
   "px": {
-    "DHI": 134.5,
-    "LEN": 71.46,
-    "PHM": 116.13,
-    "NVR": 4943.94,
-    "TOL": 129.1,
-    "KBH": 40.88,
-    "MTH": 57.98,
-    "CCS": 44.59,
-    "LGIH": 33.23,
-    "MHO": 116.71,
-    "MRP": 23.99,
-    "FOR": 19.61,
-    "FPH": 4.19,
+    "DHI": 132.06,
+    "LEN": 70.242,
+    "PHM": 113.935,
+    "NVR": 4928.0,
+    "TOL": 128.0,
+    "KBH": 40.28,
+    "MTH": 57.12,
+    "CCS": 43.74,
+    "LGIH": 33.205,
+    "MHO": 115.98,
+    "MRP": 23.695,
+    "FOR": 19.43,
+    "FPH": 4.14,
     "LBR=F": 555.0,
-    "HRC=F": 1478.0,
-    "HG=F": 5.3335,
-    "ALI=F": 2758.25,
-    "CL=F": 77.11,
-    "HO=F": 3.1191,
-    "NG=F": 3.936
+    "HRC=F": 1415.0,
+    "HG=F": 5.338,
+    "ALI=F": 2750.25,
+    "CL=F": 78.11,
+    "HO=F": 3.173,
+    "NG=F": 3.93
   },
-  "next_id": 782,
+  "next_id": 791,
   "since": "2026-12-15",
   "as_of": "2026-12-16",
   "headline": "Steel rose to 58.2% above its year-start level on Dec 16 while diesel held near 48%, keeping site development costs high for land buyers.",
@@ -2444,8 +2453,8 @@
     "richmond": "2132946580214816928",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2132838100086792447",
-    "blackstone": "2132215712672256485",
+    "apollo": "2133202748564775040",
+    "blackstone": "2133185445680869651",
     "bam": "2132863268800676228",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -6571,6 +6580,38 @@
       "2026-12-16"
     ],
     "norfolkhousingauthoritybrandedtroubledbyhudasvacanciespileup": [
+      0,
+      "2026-12-16"
+    ],
+    "howtoearn500amonthfromlennarstockaheadofq4earnings": [
+      0,
+      "2026-12-16"
+    ],
+    "centurycommunitiesaddswendyforsythetoboard": [
+      1,
+      "2026-12-16"
+    ],
+    "lennarearningsinfocusashousingmarkettestshomebuilderslimitsb": [
+      0,
+      "2026-12-16"
+    ],
+    "landmarktobreakgroundon1000bedstudenthousingdevelopmentnearu": [
+      0,
+      "2026-12-16"
+    ],
+    "glendoralakewoodtoget73newforsalehomesaslandcrunchbites": [
+      1,
+      "2026-12-16"
+    ],
+    "sanantonioveteranhousingvoucherordinanceexpansionvote": [
+      0,
+      "2026-12-16"
+    ],
+    "ruralwisconsinreportchildcarehousinghealthgaps": [
+      0,
+      "2026-12-16"
+    ],
+    "orleanscountylegislatorsayshousinggapsthreatenruralworkforce": [
       0,
       "2026-12-16"
     ]
