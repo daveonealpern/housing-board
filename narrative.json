@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -771,7 +771,13 @@
     "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
     "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
     "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
-    "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/"
+    "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
+    "market:Construction commodity futures:2026-12-16",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRDVOYlNBS1Z1Ym5KMjF2a1VtMVNIY3JQeUxoNlNaVTQxMnl6cUJvWDZrcmY4YVJKUUJjOVlHU19XVlVVcS0tOXFuSzJ2amxpMjVmVTQtMzk0Q1FtNXluZXkxQ0JnU1FnLWMzYW9IdUl6LU4xYUdvQjJ1MlJsd3NvcC1mdUtSbmVOaHdaM2x0WkFYQTR1T2JsTEFQeWV6WmtlWXo0am5tdjBpUFZvSzJBT0luczB4V19lYm5rWlMyU2l1MEFNeFRrclN5MW1wUzNqY1RSeFVVU0FWWjFlMVktWnF0Nk1tT3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbXhnaGMyc3ZsLW5qWnRCUlQwVDhqQlhsVkNHZjM4bHpiblBUd3VMc0JfRUJhZGo1d0xFZkJqLW9RMmdsSEdydl9xN3A3N1JGZkRkd0wtMC1OREw2b0haTzUtZ2VESkctNXJrYTNtdm1IZTZrZlpGTGtB0gGOAUFVX3lxTFA2ODBtQ1ZIMVZ5X0NKeFFqSXQyUVBjaG00Tll5YV8wN2VabWt4TklXZVlOTC1Td0lLZlN2aV9PZFRRc2ItOVh6akV2LUZMcWFfNG12RVZFY0NjMTFSZnBrOVV5SkxiNFBnQmpZMTRxVWZfd3c0RU12aTJ0TnRZeWxqc1NYc1BEMzUxa0FCNVE?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE16UndNbW81ZWwtMFVxd050bVZzZlFzVUJpcTVjeWZ3VG9GZ2VZcUJ2b3IzTnYxWm5EcmJSX1dMZWhTa1A5VXVyaC1wX3RGRWxSWER4SHhJamhuYmVyeTF4U3drUFl0bVRkVGdWTEFpZmg?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEMEIyVHZMSWswb01rMEE1UzRYRjd3cE1OY3NmdkdPNlNrbnJFSHlSZHhjbXNHQUY5TmwzWURrRTBxdnMyanRXSU1nNDVleDV0UDZDYXRaWDV2cERFSEpUcFNKN0tPQ20xVG1KOVBDUkk?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE05TVVoZ25EVEZOYXNybXF3T3FTaEpoMmstSC1JcXlBZWdGSlRyU0tLcHdkRHo0b2xXYWxvcUlEckZ3WEtTNTJJbnplZ2R0b1p0Q0V2RVhPM0pocWtldmUyOW1wVm9yUmxEOE54UE1tNG9aRFljb1pPNQ?oc=5"
   ],
   "brief_as_of": "2026-12-11",
   "marks": {
@@ -967,23 +973,23 @@
     "FOR": 19.61,
     "FPH": 4.19,
     "LBR=F": 555.0,
-    "HRC=F": 1484.0,
-    "HG=F": 5.301,
+    "HRC=F": 1487.0,
+    "HG=F": 5.286,
     "ALI=F": 2734.0,
-    "CL=F": 75.91,
-    "HO=F": 3.1355,
-    "NG=F": 3.877
+    "CL=F": 76.11,
+    "HO=F": 3.1335,
+    "NG=F": 3.902
   },
-  "next_id": 762,
+  "next_id": 768,
   "since": "2026-12-15",
-  "as_of": "2026-12-15",
-  "headline": "High yield spreads widened to 385 basis points on Dec 14 while prime held at 7.25%, keeping financing costs high for land and construction borrowers.",
+  "as_of": "2026-12-16",
+  "headline": "Steel rose to 58.2% above its year-start level on Dec 16 while diesel held near 48%, keeping site development costs high for land buyers.",
   "sections": {
     "national": [
       "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3 [155][8]. Residential construction lost 3,700 jobs in November [402]. HousingWire reported Dec 12 that weekly pending home sales hit a three-year high, but warned the data needs context [664]. M/I Homes will hold its fourth-quarter webcast on Jan 27, 2027 [587][588].",
       "Cancellations rose: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. A Dec 11 builder brief puts LGI's cancellations at 49%, so the sources differ on basis and this edition cannot say which is right [635]. The same brief says KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as price [635]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178]. Margins are lower year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% [179], and Toll 25.3% against 27.1% [468].",
       "Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 and backlog to 4,097 from 4,647 [467][504][612]. Its management said demand was weakest in October and saw 'green shoots' for spring [504][558]. Incentives averaged about 9% of gross price, and management assumes 9% for fiscal 2027 and lower land spend than fiscal 2026's $3.1 billion, with several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders, echoing earlier reports of a hunt with its $1.66 billion of cash [643][553][610][611]. HousingWire reported Dec 15 that builders plan rate buydowns, targeted price moves and tighter spec inventory for spring 2027 [757].",
-      "The Fed raised rates Dec 9, with at least two more hikes expected in 2027 [569]. Prime, the base for smaller land loans, was still 7.25% on Dec 14 [732]. The 30-year was 7.23% on Dec 10, a 230 basis point spread to the 10-year [575][641]; the 10-year eased to 4.86% on Dec 14 [727]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 15, diesel was up 48.6% and steel 55.5% year to date [703]; November producer prices put materials up 12.9% and copper up 22.7% year on year [735][738]. High yield spreads widened to 385 basis points and BBB to 126 on Dec 14, with SOFR's 30-day average at 3.98% [734][733][730]."
+      "The Fed raised rates Dec 9, with at least two more hikes expected in 2027 [569]. Prime, the base for smaller land loans, was still 7.25% on Dec 14 [732]. The 30-year was 7.23% on Dec 10, a 230 basis point spread to the 10-year [575][641]; the 10-year eased to 4.86% on Dec 14 [727]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 16, diesel was up 48.2% and steel 58.2% year to date [762]; November producer prices put materials up 12.9% and copper up 22.7% year on year [735][738]. High yield spreads widened to 385 basis points and BBB to 126 on Dec 14, with SOFR's 30-day average at 3.98% [734][733][730]."
     ],
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
@@ -998,39 +1004,9 @@
   },
   "changes": [
     {
-      "text": "High yield spreads widened to 385 basis points and BBB to 126 on Dec 14, from 380 and 124 on Dec 11, as SOFR's 30-day average rose to 3.98%.",
+      "text": "Dec 16 futures show steel up 58.2% and diesel up 48.2% year to date, so site and horizontal development costs stay elevated.",
       "refs": [
-        734,
-        733,
-        730
-      ]
-    },
-    {
-      "text": "Prime held at 7.25% on Dec 14 and the 10-year eased to 4.86%, still about 16 basis points above the level a sub-7% mortgage needs at a 230 basis point spread.",
-      "refs": [
-        732,
-        727
-      ]
-    },
-    {
-      "text": "November producer prices show construction materials up 12.9% year on year and copper up 22.7%, while lumber slipped to 268.0 from 275.6.",
-      "refs": [
-        735,
-        738,
-        736
-      ]
-    },
-    {
-      "text": "HousingWire reported Dec 15 that builders plan rate buydowns, targeted price moves and tighter spec inventory for spring 2027.",
-      "refs": [
-        757,
-        751
-      ]
-    },
-    {
-      "text": "The Business Journal reported Dec 15 that PG&E's $2 billion spending cut threatens California housing projects.",
-      "refs": [
-        749
+        762
       ]
     }
   ],
@@ -1071,24 +1047,6 @@
       "made": "2026-11-23",
       "updated": "2026-12-09",
       "note": "Stale; covered by the entry-level takedown claim c4."
-    },
-    {
-      "id": "c10",
-      "section": "west",
-      "text": "Tri Pointe under Sumitomo Forestry will run a different capital posture and no longer disclose quarterly segment data.",
-      "status": "retired",
-      "made": "2026-11-23",
-      "updated": "2026-12-01",
-      "note": "Background fact, no new evidence."
-    },
-    {
-      "id": "c11",
-      "section": "west",
-      "text": "KB's land strategy continues through advisory relationships after EVP Albert Praw retires Nov 30.",
-      "status": "retired",
-      "made": "2026-11-23",
-      "updated": "2026-12-01",
-      "note": "Retirement date has passed, no new evidence."
     },
     {
       "id": "c12",
@@ -1336,11 +1294,11 @@
     {
       "id": "c39",
       "section": "national",
-      "text": "With diesel up 48.6% and steel up 55.5% year to date on Dec 15, and November producer prices showing materials up 12.9% and copper up 22.7% year on year, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
+      "text": "With diesel up 48.2% and steel up 58.2% year to date on Dec 16, and November producer prices showing materials up 12.9% and copper up 22.7% year on year, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
       "status": "open",
       "made": "2026-12-07",
       "updated": "2026-12-07",
-      "note": "Updated from Dec 10 figures (diesel +59.1%, steel +54.7%) with Dec 11 futures."
+      "note": "Updated with Dec 16 futures closes."
     },
     {
       "id": "c40",
@@ -1548,6 +1506,24 @@
       "made": "2026-12-15",
       "updated": "2026-12-15",
       "note": ""
+    },
+    {
+      "id": "c10",
+      "section": "west",
+      "text": "Tri Pointe under Sumitomo Forestry will run a different capital posture and no longer disclose quarterly segment data.",
+      "status": "retired",
+      "made": "2026-11-23",
+      "updated": "2026-12-01",
+      "note": "Background fact, no new evidence."
+    },
+    {
+      "id": "c11",
+      "section": "west",
+      "text": "KB's land strategy continues through advisory relationships after EVP Albert Praw retires Nov 30.",
+      "status": "retired",
+      "made": "2026-11-23",
+      "updated": "2026-12-01",
+      "note": "Retirement date has passed, no new evidence."
     },
     {
       "id": "c1",
@@ -1915,6 +1891,18 @@
         "HousingWire reported Dec 14 that My Home Communities is expanding in the Sun Belt slump, with its CEO citing land opportunities."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "High yield spreads widened to 385 basis points on Dec 14 while prime held at 7.25%, keeping financing costs high for land and construction borrowers.",
+      "changes": [
+        "High yield spreads widened to 385 basis points and BBB to 126 on Dec 14, from 380 and 124 on Dec 11, as SOFR's 30-day average rose to 3.98%.",
+        "Prime held at 7.25% on Dec 14 and the 10-year eased to 4.86%, still about 16 basis points above the level a sub-7% mortgage needs at a 230 basis point spread.",
+        "November producer prices show construction materials up 12.9% year on year and copper up 22.7%, while lumber slipped to 268.0 from 275.6.",
+        "HousingWire reported Dec 15 that builders plan rate buydowns, targeted price moves and tighter spec inventory for spring 2027.",
+        "The Business Journal reported Dec 15 that PG&E's $2 billion spending cut threatens California housing projects."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -2219,13 +2207,6 @@
       "date": "2026-12-14",
       "kind": "news"
     },
-    "703": {
-      "title": "Construction commodity futures closes through 2026-12-15",
-      "url": "",
-      "source": "Yahoo Finance",
-      "date": "2026-12-15",
-      "kind": "market"
-    },
     "727": {
       "title": "10-year Treasury: 4.86% for 2026-12-14",
       "url": "https://fred.stlouisfed.org/series/DGS10",
@@ -2268,13 +2249,6 @@
       "date": "2026-11-01",
       "kind": "data"
     },
-    "736": {
-      "title": "Lumber: 268.0 for 2026-11-01",
-      "url": "https://fred.stlouisfed.org/series/WPU081",
-      "source": "FRED",
-      "date": "2026-11-01",
-      "kind": "data"
-    },
     "738": {
       "title": "Copper: 776.2 for 2026-11-01",
       "url": "https://fred.stlouisfed.org/series/WPUSI019011",
@@ -2296,22 +2270,22 @@
       "date": "2026-12-15",
       "kind": "news"
     },
-    "751": {
-      "title": "Homebuilders\u2019 2026 lessons-learned shape spring selling strategy",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lN3BjbUgtNF9aYXQ4VzNLUjVyQXZVT2s0c3IxTzdVVFBDc3lqamphYVdMTmhtbnZjVUlHaVNfWVljTDdMRnhwUDBidXprMjAteWFnVkJaeXZCZFA5S2FrZUROZkFGMS14ZmU3TFQwS1FuSHBrdDVJdmJUY2RLbE0?oc=5",
-      "source": "HousingWire",
-      "date": "2026-12-15",
-      "kind": "news"
-    },
     "757": {
       "title": "Homebuilders\u2019 2026 lessons-learned shape spring selling strategy",
       "url": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
       "source": "HousingWire",
       "date": "2026-12-15",
       "kind": "news"
+    },
+    "762": {
+      "title": "Construction commodity futures closes through 2026-12-16",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-16",
+      "kind": "market"
     }
   },
-  "evidence_count": 37,
+  "evidence_count": 6,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2443,7 +2417,7 @@
   "x_since": {
     "LEN": "2132853198238970097",
     "PHM": "2083285617983545601",
-    "TOL": "2132943937421934614",
+    "TOL": "2133004225718460809",
     "KBH": "2132511974462239056",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2465,17 +2439,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-15",
-    "brookfield": "2026-12-15",
-    "olson": "2026-12-15",
-    "risewell": "2026-12-15",
-    "rmv": "2026-12-15",
-    "MRP": "2026-12-15",
-    "FOR": "2026-12-15",
-    "FPH": "2026-12-15",
-    "varde": "2026-12-15",
-    "kennedy": "2026-12-15",
-    "walton": "2026-12-15"
+    "taylor": "2026-12-16",
+    "brookfield": "2026-12-16",
+    "olson": "2026-12-16",
+    "risewell": "2026-12-16",
+    "rmv": "2026-12-16",
+    "MRP": "2026-12-16",
+    "FOR": "2026-12-16",
+    "FPH": "2026-12-16",
+    "varde": "2026-12-16",
+    "kennedy": "2026-12-16",
+    "walton": "2026-12-16"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -6437,6 +6411,50 @@
     "massachusettsapplicantswaitupto14yearsforsubsidizedhousingas": [
       0,
       "2026-12-15"
+    ],
+    "mrpdeadlinerosenlawfirmurgesmillrosepropertiesincnysemrpstoc": [
+      0,
+      "2026-12-16"
+    ],
+    "keyfactssamsungawardssamsungeaplantdealpartnerswithmeritageh": [
+      1,
+      "2026-12-16"
+    ],
+    "samsungsignsexclusiveappliancesupplydealwithmeritagehomes": [
+      1,
+      "2026-12-16"
+    ],
+    "samsungelectronicssecuresexclusiveappliancedealwithushomebui": [
+      1,
+      "2026-12-16"
+    ],
+    "pultegroupincstockunderperformstuesdaywhencomparedtocompetit": [
+      0,
+      "2026-12-16"
+    ],
+    "samsungelectronicssignsexclusivehomeappliancesupplydealwithm": [
+      1,
+      "2026-12-16"
+    ],
+    "samsungelectronicssignsexclusiveappliancedealwithmajorushome": [
+      1,
+      "2026-12-16"
+    ],
+    "kbhomestockhits52weeklowat4091byinvestingcom": [
+      0,
+      "2026-12-16"
+    ],
+    "aihousingzillowunveilsmostpopularmarketsof2026": [
+      0,
+      "2026-12-16"
+    ],
+    "45officialsdefendnychousingsurveyafterqueenscouncilmembertel": [
+      0,
+      "2026-12-16"
+    ],
+    "westmichiganhousingmarketslowsasbuyersgrowselective": [
+      0,
+      "2026-12-16"
     ]
   },
   "calls": {
