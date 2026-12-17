@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "name": "Guidance Track Record",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "about": "Each row is one promise a public builder made to investors (next-quarter volume and margin guidance, and full-year guidance) and what it later reported. 'verified' means the figure was checked against an SEC filing, a company release or a verbatim call transcript. Operating guidance only; not investment advice.",
  "companies": {
   "TOL": {
@@ -1666,13 +1666,16 @@
    "metric": "volume",
    "lo": 22000,
    "hi": 23000,
-   "actual": null,
+   "actual": 19448,
    "guide_src": "Q3 FY26 release 2026-09-16 (SEC Ex. 99.1, 0001628280-26-062287)",
    "guide_type": "filing",
    "guide_verified": true,
-   "act_src": "Pending",
-   "act_type": null,
-   "act_verified": false
+   "act_src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "act_type": "filing",
+   "act_verified": true,
+   "act_checked": "2026-12-17",
+   "auto": true,
+   "act_quote": "Deliveries decreased 16% year over year to 19,448 homes"
   },
   {
    "co": "LEN",
@@ -1681,13 +1684,16 @@
    "metric": "margin",
    "lo": 15.5,
    "hi": 16.0,
-   "actual": null,
+   "actual": 12.2,
    "guide_src": "Q3 FY26 release 2026-09-16 (SEC Ex. 99.1, 0001628280-26-062287)",
    "guide_type": "filing",
    "guide_verified": true,
-   "act_src": "Pending",
-   "act_type": null,
-   "act_verified": false
+   "act_src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "act_type": "filing",
+   "act_verified": true,
+   "act_checked": "2026-12-17",
+   "auto": true,
+   "act_quote": "Gross margin on home sales of 12.2% (14.4% excluding inventory impairments)"
   },
   {
    "co": "HOV",
@@ -2915,6 +2921,42 @@
    "act_type": "filing",
    "act_verified": true,
    "note": "19.2% excluding an inventory impairment, still below the range"
+  },
+  {
+   "co": "LEN",
+   "fq": "FY27 Q1",
+   "period_end": "2027-02",
+   "metric": "volume",
+   "lo": 15500,
+   "hi": 15500,
+   "actual": null,
+   "guide_src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-17",
+   "auto": true,
+   "guide_quote": "deliver approximately 15,500 homes with a gross margin of approximately 11%",
+   "act_src": "Pending",
+   "act_type": null,
+   "act_verified": false
+  },
+  {
+   "co": "LEN",
+   "fq": "FY27 Q1",
+   "period_end": "2027-02",
+   "metric": "margin",
+   "lo": 11.0,
+   "hi": 11.0,
+   "actual": null,
+   "guide_src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-17",
+   "auto": true,
+   "guide_quote": "deliver approximately 15,500 homes with a gross margin of approximately 11%",
+   "act_src": "Pending",
+   "act_type": null,
+   "act_verified": false
   }
  ],
  "annual_guides": [
@@ -3996,6 +4038,19 @@
    "src_type": "filing",
    "verified": true,
    "note": "Reiterated after the Beazer purchase closed"
+  },
+  {
+   "co": "LEN",
+   "fy": "FY27",
+   "date": "2026-12-16",
+   "lo": 70000,
+   "hi": 70000,
+   "src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "src_type": "filing",
+   "verified": true,
+   "checked": "2026-12-17",
+   "auto": true,
+   "quote": "We are currently planning for full-year 2027 deliveries of approximately 70,000 homes."
   }
  ],
  "annual_actuals": [
@@ -4107,10 +4162,13 @@
   {
    "co": "LEN",
    "fy": "FY26",
-   "actual": null,
-   "src": "Pending: Q4 FY26 report expected mid-December 2026",
-   "src_type": null,
-   "verified": false
+   "actual": 77670,
+   "src": "FY26 Q4 release 2026-12-16 (SEC Ex. 99.1, 0001628280-26-079770, auto)",
+   "src_type": "filing",
+   "verified": true,
+   "checked": "2026-12-17",
+   "auto": true,
+   "quote": "Deliveries decreased 6% year over year to 77,670 homes"
   },
   {
    "co": "HOV",
@@ -4242,6 +4300,14 @@
    "src": "Pending: Q4 2026 report expected February 2027",
    "src_type": null,
    "verified": false
+  },
+  {
+   "co": "LEN",
+   "fy": "FY27",
+   "actual": null,
+   "src": "Pending: entered automatically when the year is reported",
+   "src_type": null,
+   "verified": false
   }
  ],
  "auto": {
@@ -4267,11 +4333,19 @@
    "seeded": "entered by hand before automation"
   },
   "LEN": {
-   "acc": "0001628280-26-062287",
-   "filed": "2026-09-16",
-   "checked": "2026-12-12",
-   "written": [],
-   "seeded": "entered by hand before automation"
+   "acc": "0001628280-26-079770",
+   "filed": "2026-12-16",
+   "checked": "2026-12-17",
+   "written": [
+    "FY26 Q4 volume",
+    "FY26 Q4 margin",
+    "FY26 full year",
+    "FY27 Q1 volume guide",
+    "FY27 Q1 margin guide",
+    "FY27 full-year guide"
+   ],
+   "seeded": "entered by hand before automation",
+   "need_call": false
   },
   "PHM": {
    "acc": "0000822416-26-000041",
