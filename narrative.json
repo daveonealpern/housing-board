@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-17",
-  "fail_count": 2,
+  "fail_count": 3,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -6877,6 +6877,22 @@
     ],
     "alookathousingaffordabilityandmarketconditionsinpottawattami": [
       0,
+      "2026-12-17"
+    ],
+    "micronnvidialennarandmorestocksthatexplaintodaysmarket": [
+      0,
+      "2026-12-17"
+    ],
+    "whyislennarstockplungingtoday": [
+      0,
+      "2026-12-17"
+    ],
+    "whyhomebuilderswereonedgeaheadoflennarsreport": [
+      1,
+      "2026-12-17"
+    ],
+    "2027pressureshomebuilderstomodernizewhilecuttingcosts": [
+      1,
       "2026-12-17"
     ]
   },
