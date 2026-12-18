@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-18",
-  "fail_count": 4,
+  "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -800,69 +800,130 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JSDByYVRwck4wamFKcFhHUXFSU0FfZkg0MzFET0ZZc2h3ZTZPT1dXX1VBUzQwZ19WUm5XVmJRaU9NWkxOYU9HVHFyVE41UkpkVExqeklja2NjbDMxMUV0TUVlTFM0ZXplNTNPazlJX3NEd0RTZ0Vz?oc=5",
     "https://www.housingwire.com/articles/movement-adds-matt-churchill-employees/",
     "https://www.housingwire.com/articles/brokerage-retention-veteran-realtors/",
-    "https://www.housingwire.com/articles/retirement-moving-abroad-poll/"
+    "https://www.housingwire.com/articles/retirement-moving-abroad-poll/",
+    "data:AUTHNOTT:2026-11-01",
+    "data:PERMIT:2026-11-01",
+    "data:PERMIT1:2026-11-01",
+    "data:HOUST1F:2026-11-01",
+    "data:HOUST:2026-11-01",
+    "data:MORTGAGE30US:2026-12-17",
+    "data:TDSP:2026-07-01",
+    "data:T10Y2Y:2026-12-17",
+    "data:DGS2:2026-12-16",
+    "data:DGS10:2026-12-16",
+    "data:DGS30:2026-12-16",
+    "data:SOFR:2026-12-16",
+    "data:SOFR30DAYAVG:2026-12-17",
+    "data:SOFR90DAYAVG:2026-12-17",
+    "data:MORTGAGE15US:2026-12-17",
+    "data:BAMLC0A4CBBB:2026-12-16",
+    "data:BAMLH0A0HYM2:2026-12-16",
+    "data:COMPUTSA:2026-11-01",
+    "data:DCOILWTICO:2026-12-15",
+    "data:SPREAD:2026-12-17",
+    "market:Public builder share prices:2026-12-17",
+    "market:Land banker share prices:2026-12-17",
+    "market:Construction commodity futures:2026-12-18",
+    "brief:2026-12-17",
+    "8k:0001628280-26-079770",
+    "call:0001628280-26-079770:transcript",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kZklIbkRQWWlyeXFyNVN5VktuWEE2ZjJRY2NzZ2FsQzVLVnBoOUVGdGVYbUFTY2pFV1VHX1dXTlVJbDloLWh3VV9iU2VOdmRkMnc5SU1sOXpIb0ZYd1dlMTZZVGRIcUJpLUpfd2JnbkZLZU0?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0NBOVBrTFRCai0zQTBmRENzRFl6RlFpbzM0T2JybUhBaDM4SWZaU3JVM0N6dUJEelBWU05iaGlqaW15WWhfWEU1R1lYX1hVVzJqbWZnQlFlSDUxTWYxV093SmdQVDh6c2FBYkdEN3ZHaENnd2gydURWUlpLZDBHWEFFZDkxU29JLWx5ZGtVUHVsNGJY?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkF5WjF5emI5UXczUjZZV1A2aEhVQzRtWjltRGdnNkdJTXIyd0FORUZSZWdNOWtqTVl2ZXpaNjl5a0tJUVRESUtGaVpvZnQ2QThvdkFKSDJyTGVNT3JtLWtFdHhuMUo5NnpXWlU3MDF4Q1JfRXRiNW50R3V5X0dHVnhTdVc4cXpzelNPMDhhTXZRel9SQjVRdHhFQVlfcE92UFN2WW42VTAtQllx?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXRlRHpDQUtyc2pPUlNGaEdSM1JZcWxqOE91TEJWaldtcXIyU2FHVlpXUkRLajhGMWs3eGN1T0Ewb1JZemdtcnc1ZDV3VTAyWXlFS3p6V1MtaE83UDlldlMyc1MtUzJ1aGlHLV9UU1pIbjNLT1VSb2RyUUsxVV9NM1JYMjljSVgtNTJPbk5qMGZRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXZCS1ZCLTZzaHNXRWI2NWJ5OGFQcFd0aG84NjNjbG9uSWkzVEFNdkllTXdQYVdXcXFRYjg0MG5NUmVKRU9pWXF2dkZlSDR6cWZHU0pPQ2tOMWF3N1IzNEREVk5Dd3FocUh0ZW5Mejl1RHNiQ3VXd1dxZFFjVzlCX1ZldFUyQ3BfXzduTExPc1FVRkYwNmVUTHR3?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWU5uZXNMXzU0VC1EM2tjT0RYR2NGZy1hM0FQVWhGbm5lZmY5SENQQVBXQ3BmQ3lkZVFuTjhEeVNLY0piX1JrQjJjWlBvTkdIbmVxWWVpbldyUHlmR2Q3QnBGeGotSWRJSzlrWTBlY1h1dTNXdWY2cUN2WHZVODY3b3FWekJWc1dTRjFZdVlGSlRVS1FLcmEzanFORm4?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1UEhDT0duN3RNV2xjTXZVU1dJbElwZFg2NVhuSzhxaEpIckxtaUIxVXFRTmpkTmxsUDgtaVpqSmdoWTBHc1R1bW1ybEVYbE8wQ0JMRE9ocGFjbnMtckRWdWw2dktKQjZubXJHNWx6UjJfdDZrdTlj?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1ZoNTFGdmtRaHMwTmZxakNEdjhMOWtqT2t2MkFaYzRrLWd4SF9Lel9rYXJMREtLN2JmcFl4a21NX2labUtfa0FkcHYzTERyb0ZpU0Z2UTM3T1lHNTZ3X2g1Ql9KZnJQVzkzVHc5LUVkcmlzbjhaVXVBRlFWNTRmLThhZWhJQmU5WGxpQXhBVU9PTUZPQ2VQRk9NWkp1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTi1VeTJVZ0t0N2N3dkRQVnl2TXFhbGk4ckgyd2pmYjl5azhGdGJCVjkxZzVQU2thTDFaZ1d3OWhmSU92U1FqY2hEZ3VZWmJ1a0ZZYjlOUV90MFpMUlNwNFU0OThFYTY0SElKU21qbnduRnBMTXJ1UFZlYUc2dkczRUxCY1puVVlPMm42UmFfN1BYa0ZSY0ozQ1d2SDVDWGVPeVFLR3VVOW5sUjltZEYw?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRE11eno2VFo3VDdlXy1mU1RqUXpzcEk4TW9GVkJtcHFEdHNYRmZjRzRIOEpxOHNXWG52RDgwWnJ3azRSZHR6U3lIVFR2WnAxN1c3eURVdkxGcDdTUjE4OTJnNFJBdEhESm5hV3NzTHhUdk9PTTNfcmJUWmhER1UzNV9sbDk2RTJqT3N3ckFZdzF0SHJMMUtNYjBXQVZGMXctU1NpZ3hHVmFOV0VMU3A4aWYwVnM5aXJXTjMxZENob2xpMVZrcDh6ZWF4akpCbTl6QUVJZ2I2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1RjMTVBVk9ESk54eEVNLWNycFpxYXkyTWI3LTdQdVl5MkhtdWpmRUMxN3RyME5zR2JWeVdKTnBOTUxKclo5Sjk5WHJMT3d1R2NqdU1NQ0JnajBYSnhvVGZ5YmpFdVBZeTYzN2ZRcEtVcTVnU3dEUzBETUZpRTBqVno0eF8wYUJHN2hhbEVjRHg2ak1lRDhmRG96QlFHNVc4Nkl0TA?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0NPdTl4U21KQTRBMnRJWlBHcVowVmZYdUNhb2VIUC1OT1QzTl8xNHI3X0hPRFBNcFhiX2VWVHY5Vk02RHpYZk9oaXhoOWVUZlB6b1pNM0lqTmJYWEQtTTBHTFk3U1Q2WnY0b0xWZGg3eVA3WlpfVDJUNE51bEF3MTNoSDBaMC1Yd0t2a0hxVUlvMl9WdnV3X0Z6QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkNkdE0tXy0xV3dacUhSVnVoS1Q4SWJLNVZKNmkxdldxN0Izc2hPTlR6NG02SGFBWHBmb2lxTkstMXdxZ0pKMTcxV2xvLVpKUGpua0VjTVJGaWVMcERVU011ZVp1UFlYOHJEMGxXV0ptcXRoUUhjb0w5YlB6MC1mRG9VQmRtazB6?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzZTZzJGNnFvLTVUTnVWQW1UOHlVaDkxU3hhXy1iVUxwdkN3WldtYmFjaGROS0JTSU91cnoxMktLNXIybnhHQng2aTM3Szdibko4WVpSVmlyZ3hGbC0tVTFHTTNORGlqMzR1WkhzcnVEb0dSTVN4aFJlZ3QyUUI0UHpmYnFFaVN0M0VaSW1iM3BLaE14OU9KbNIBsgFBVV95cUxOWWdzbVBhcUszalFCS0o4dDZaUjlwYVVXU2x1SnFVUTZiTllrOHNnOW1qNkFQUXFBWVVJSi1SUGVjMDBJejByN2d6M2RzVGtGVWZmZHRxeTJtcmxiNWRMVkZxYVZZN1hCeUtYU3lCb0NUSjVzQ3RsZHJOOGRqaTNJeWhDaGRpNHcwaXM4RE95REQyUWgwdkhQeFVXNjUwOWtib1JvU2xMNDJ3OWVjMUVUQzBR?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlZ4djdHa2lTRXFFVEdfVlhkTlpMWFd4R29oZ0xQZ2xLZG5lODNDOWhHN24xZmlyUURCRzdyY0dpSzMwcmU3QVljM01RYkRkQk5CSlNaUGxTaUthREtTNWhnM3JRX3ZYYmdEQWMzWmZzWXBuYUVMRnRPOFNIdDVPdl93?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOW9kdTdGejBIV05DWkpaeVMwcGp5VDlnem1pNl9uZms2N3VNRy01LUZFWkJmQ3dydmNiclN1S292RVNrMURuS2pGWXV5cmdnbEs0OVZBSkc0N1BmZ3ZqM2hCd0lPZW1qTHhkREwzRGRsWnV6eG41UUlXaXNHLVA3V0VrVW1LQ3RVdGlXcE44aFB2YzB5bVE5NjlKbVhKNmRSZ1dvbUM0UVF3NV9YX1FXbzgzekJlcmNFODRjOWZscnZJV00?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFd5LUkzUUJNcDN2ZmVEdEJtdDk4NjVvVnRrcURkMmhvZ1VvdkZzNWFiQUV1SlZPWFlnWHdCODJEWXE5MHkySWlhcUM5X3dlOXFIZENZQXBhcFZSaExBOEN1VVMzS2dkb2oyNnNucVVTbG94enNHdS1yQ2ZmU0tnU2ZsRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEZ6TXJXVFJOOU1lYTM0WEZjNkpYdzctMHR0RThhMmg1akdPUXE2VlhOSU9CMHE2NE1MWnpGZmF1WW5nX1I2QkxQMU41aV9mUjZKV1RyQXJvaFllYjBMVXE1MHBxM1BpZlViYm84cjJPVWRHeDJYWDhSU2U2dnhjREdNeENqX1Rldl9UU1lMWDIzYmFtWWh4cjBiZnhGclNocnNPNG9KR1d3aVZ1YzFNXzA0UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHBzWm5NTzZvVU1zYXFJSC1wOTU5YVg1UjdLQmwwekgySXVOZm45THpKNzZyNXBSZ3V1Ylg4Q3RhS2ZiVHJJUWpaRTBJTk13YS1ORFdzVW5fZmtWV1dMRG1vUzRuUk9seWloUDNwSm5FSkhkZ0ZjaWdkVk1ucm5raEJpRnZSRE5QQnEzLTdyS1Q0SmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1B3UnBFMWw4V1g2TEhrcnQtN1ZYbkVCSWFsLTcxVEtTbmhTTGFtZ0hXQU9VbWlyTWxtVlZ0VjJ0cERFOHhkZWJ5bjVLM3RsTUx2UEQtYTZVd3JhUkdWZ2g3Qnpkdmx3Tk5xTWJzemdhaEw4cXlxMkVFUmZSNzVkMXkxV21RX21qOGtZRG4ybTVzdEd4U3lsbjdzUFFOUHZTTDNB?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaC1vbGxmOFZBR3ZHVGFCNjQ4SlVKcjBzb3prQl83bDRqYlpZaWJ1TEZaMHNJWkdBV2VqSmJsVzd4dTdScmp3R01oOTIzWldwWDE5cVNYNHRUODZ4WDhhemxTbFdOU1Z5N1B6MWlNZ3R0cnd3UlI4V3k5eDFMaS1JWnlJNVBWLXBlN25UaVd6aWd5Slk3d1hwZDlfbFJZb05Ha0JrTmNNUEFrVGd2Qm5KWnNHRnE?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Kc2VxNjhQOEg1bzJZNVBkcUVHQkZ4VHlCNWtDY1VXWFZXdVlIU0VoNTJ2d0kxN3VQZzhRVzBpV21oMlpZeFFSd0JVV1VnZG9lckZkbkpoVTEyenhMYUdialVGamFob0JmOE5GTU5zbGdLX0xqbkwxeQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcWZyR0JTVVRVZkgtQmVEOGh4NnJ2QjRXYnV5eTRFSjN6djNaaWFMNWFnWHF5cXVadUpmR0lsTnBGdUk3cVF5ZXVTaERrb1pxTE5jejRPMFR6R3dzR1d6RHRtamZaWjQ5VTR5SVJwa09SR0hpbWlsbVJkSFdtVGwzd1BXQWlwcEF1M0lfMzBKMExiMDlPcmFtY2ViallaSjdiRm1EYkcxcTJZVjN0QmptUTF1MnRYcGdOWHFuV0FUMkhSa0JOc2VHVlJIRTREbk5USlhmLU5SSDNvZXlZcHZNTlJKelRwSms?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT21sZDNiOHhuZjdLV3hSQWxkdmRzbmxOLVVkR2JkbHpNTWtSOUVkMlllUWYzQ1YwMTRoTERhNmhSTC0ydDFMdUNnbktOVDZKY25pQTR6djEwbHN4SS1XTUlwQmRNRndHUjlkYVN2US1rYWNwMWJQQVFxMDVqcEJWWDl6d2UwYlgtRjJlVHhCb2tjMXZjYjdVOEZ0SWNhM1dQVWZB?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNG9DVGpEOGN6RDJmb0pwYjVWc0hOelg0Y28tQTRiTkZHR2lqUDVOZS0xUTNaOG5xTGJpX3IyNkhHYW1GTWVNVXJDZ3J6aGM0Y1U0a3BKUmoyT0JyLXFsNHVNTFV6c3NHajMzVWpVWENWc2xrNlEzNUZPd1FBTnRaT204YTg5TEJCZ2ExdzBqS3ExZ3MwNkplaVBjNU0?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZU15dmt3WnlUbnlFajB5bDdWTlpRZnNoc0thVGVraHVXY2QteDI0eUN3b1dJdTFOZjFaQ094SWVxOGkxNkJHNU9ZSTlBSGFwWS16dUpZMFZuQjk4elZMM2g3MTNWYl9nWnUwUkxoRWNpQ1ZITmlkdnBtYnNlLU01bHB4Um50QndJTk12MEVqOVNtdXZpUGNXWm9uUU5LRUJuWlAwdldNUnU0X196UlB2NDNJZ2VsY19BOTk5VXhoSXM?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnhSQmNQdzF1cmVrQXZZb0o0VmE0dGc2WVhRSk1BZWhOellEVnVXaFpIZFVvWlpMZmkxRDlRR0c3TWF6NFlmdTVPZ3FteTdETTE5dnhZX0p0cTVWeGs3UHB3QW5nc3NZcS13bDZETWxsb3IyWDRlaWMyVFdYMEpkUFNVZm4tNHFIdGE2YTdWcmJ1RkY2bXhhQkwzUU43dlNrcDd4djVZZU5udEpaUUhDY2hXMjNERWpGT3lTNnE3Sk9CU0Z4RklSRHNrWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdzU5RWVpNDFkQUJyYWpreE5EWXk3UXVZczE4d1hZcUVRUjVuT1FFVC1YcEE0emhMbWp6NlRHcU1WaWpNczZTV1BrQnM4amJ3U1lJc1JuRjlXNzJjTXM5a3F6bmEwUWYwdTJyY1lkaGZ2ajhabWF4UW1IWngwSVpXN2xjUDlacVVvYld0NUFB?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm5aWWZsREY0NGdJcm8zVUFieTVPNXo0cFg5RzVjaVhMY1pKdWFYRTBJNE5IVjBCUFowNmxKYnpQSFBwdFFoYWtOYUJKejgtMFdwQ3JUTjhVTi1ocGROM0JSM3RMX1k3b1V5eFFzWmcza2htSFdKenJhNVdlQXdSOGNTVmViRWZpREdUaHd6WWctLW1DTVdhWGVDVmJucXlWR2VTVUJfS0pZalpXbW1CVVZQZFFpNkdiSGIwUFRB?oc=5",
+    "https://www.housingwire.com/articles/rust-belt-renovation-costs/",
+    "https://www.housingwire.com/articles/lennar-volume-strategy-2027/",
+    "https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
+    "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
+    "https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/",
+    "https://www.housingwire.com/articles/retirement-savings-social-security/"
   ],
-  "brief_as_of": "2026-12-11",
+  "brief_as_of": "2026-12-17",
   "marks": {
     "AUTHNOTT": [
-      "2026-10-01",
-      276000.0
+      "2026-11-01",
+      265300.0
     ],
     "PERMIT": [
-      "2026-10-01",
-      1297000.0
+      "2026-11-01",
+      1191000.0
     ],
     "PERMIT1": [
-      "2026-10-01",
-      777000.0
+      "2026-11-01",
+      743000.0
     ],
     "HOUST1F": [
-      "2026-10-01",
-      864000.0
+      "2026-11-01",
+      786000.0
     ],
     "HOUST": [
-      "2026-10-01",
-      1309000.0
+      "2026-11-01",
+      1191000.0
     ],
     "MORTGAGE30US": [
-      "2026-12-10",
-      7.23
+      "2026-12-17",
+      7.15
     ],
     "UMCSENT": [
       "2026-10-01",
       48.0
     ],
     "TDSP": [
-      "2026-04-01",
-      11.111439
+      "2026-07-01",
+      11.06767
     ],
     "T10Y2Y": [
-      "2026-12-15",
-      0.17
+      "2026-12-17",
+      0.18
     ],
     "DGS2": [
-      "2026-12-14",
-      4.72
+      "2026-12-16",
+      4.71
     ],
     "DGS10": [
-      "2026-12-14",
-      4.86
+      "2026-12-16",
+      4.9
     ],
     "DGS30": [
-      "2026-12-14",
-      5.24
+      "2026-12-16",
+      5.3
     ],
     "SOFR": [
-      "2026-12-15",
-      4.2
+      "2026-12-16",
+      4.18
     ],
     "SOFR30DAYAVG": [
-      "2026-12-16",
-      3.9872
+      "2026-12-17",
+      3.99556
     ],
     "SOFR90DAYAVG": [
-      "2026-12-16",
-      3.94244
+      "2026-12-17",
+      3.94614
     ],
     "DPRIME": [
       "2026-12-14",
@@ -873,16 +934,16 @@
       3.88
     ],
     "MORTGAGE15US": [
-      "2026-12-10",
-      6.51
+      "2026-12-17",
+      6.55
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-14",
-      126.0
+      "2026-12-16",
+      129.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-14",
-      385.0
+      "2026-12-16",
+      389.0
     ],
     "HSN1F": [
       "2026-10-01",
@@ -897,8 +958,8 @@
       3490000.0
     ],
     "COMPUTSA": [
-      "2026-10-01",
-      1272000.0
+      "2026-11-01",
+      1109000.0
     ],
     "MSPUS": [
       "2026-07-01",
@@ -949,8 +1010,8 @@
       5.0
     ],
     "DCOILWTICO": [
-      "2026-12-08",
-      84.21
+      "2026-12-15",
+      77.73
     ],
     "WPU081": [
       "2026-11-01",
@@ -977,63 +1038,141 @@
       360.048
     ],
     "SPREAD": [
-      "2026-12-10",
-      230
+      "2026-12-17",
+      225
     ]
   },
   "px": {
-    "DHI": 132.06,
-    "LEN": 70.242,
-    "PHM": 113.935,
-    "NVR": 4928.0,
-    "TOL": 128.0,
-    "KBH": 40.28,
-    "MTH": 57.12,
-    "CCS": 43.74,
-    "LGIH": 33.205,
-    "MHO": 115.98,
-    "MRP": 23.695,
-    "FOR": 19.43,
-    "FPH": 4.14,
-    "LBR=F": 555.0,
-    "HRC=F": 1415.0,
-    "HG=F": 5.338,
-    "ALI=F": 2750.25,
-    "CL=F": 78.11,
-    "HO=F": 3.173,
-    "NG=F": 3.93
+    "DHI": 132.35,
+    "LEN": 66.09,
+    "PHM": 115.14,
+    "NVR": 5015.57,
+    "TOL": 129.96,
+    "KBH": 40.58,
+    "MTH": 57.9,
+    "CCS": 45.26,
+    "LGIH": 35.37,
+    "MHO": 116.63,
+    "MRP": 22.18,
+    "FOR": 19.78,
+    "FPH": 4.18,
+    "LBR=F": 535.0,
+    "HRC=F": 1452.0,
+    "HG=F": 5.436,
+    "ALI=F": 2775.75,
+    "CL=F": 80.05,
+    "HO=F": 3.3002,
+    "NG=F": 3.586
   },
-  "next_id": 791,
-  "since": "2026-12-15",
-  "as_of": "2026-12-16",
-  "headline": "Steel rose to 58.2% above its year-start level on Dec 16 while diesel held near 48%, keeping site development costs high for land buyers.",
+  "next_id": 852,
+  "since": "2026-12-16",
+  "as_of": "2026-12-18",
+  "headline": "Lennar's Dec 16 results showed orders down 20% and margin at 12.2%, missing its own guidance as the market weakened faster than expected.",
   "sections": {
     "national": [
-      "Nine builders have now reported the summer quarter, and all nine describe it as weaker than the quarter before. Net orders fell everywhere they are reported (Horton down 7%, Lennar down 9%, Pulte down 6%, KB down 12%, M/I down 2%, Meritage down 15%, Century down 4%, NVR down 7%). LGI's third-quarter orders fell 61.2% to 609 homes, its management said on Nov 3 [155][8]. Residential construction lost 3,700 jobs in November [402]. HousingWire reported Dec 12 that weekly pending home sales hit a three-year high, but warned the data needs context [664]. M/I Homes will hold its fourth-quarter webcast on Jan 27, 2027 [587][588].",
-      "Cancellations rose: Horton's reached 23% from 20% [177], NVR's 21.0% from 19.4%, LGI's 53.8% from 33.6% [155]. A Dec 11 builder brief puts LGI's cancellations at 49%, so the sources differ on basis and this edition cannot say which is right [635]. The same brief says KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as price [635]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178]. Margins are lower year over year: Horton 20.2% against 21.5%, Lennar 15.8% against 17.5% [179], and Toll 25.3% against 27.1% [468].",
-      "Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 and backlog to 4,097 from 4,647 [467][504][612]. Its management said demand was weakest in October and saw 'green shoots' for spring [504][558]. Incentives averaged about 9% of gross price, and management assumes 9% for fiscal 2027 and lower land spend than fiscal 2026's $3.1 billion, with several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders, echoing earlier reports of a hunt with its $1.66 billion of cash [643][553][610][611]. HousingWire reported Dec 15 that builders plan rate buydowns, targeted price moves and tighter spec inventory for spring 2027 [757].",
-      "The Fed raised rates Dec 9, with at least two more hikes expected in 2027 [569]. Prime, the base for smaller land loans, was still 7.25% on Dec 14 [732]. The 30-year was 7.23% on Dec 10, a 230 basis point spread to the 10-year [575][641]; the 10-year eased to 4.86% on Dec 14 [727]. At that spread, sub-7% needs the 10-year near 4.70%. On Dec 16, diesel was up 48.2% and steel 58.2% year to date [762]; November producer prices put materials up 12.9% and copper up 22.7% year on year [735][738]. High yield spreads widened to 385 basis points and BBB to 126 on Dec 14, with SOFR's 30-day average at 3.98% [734][733][730]."
+      "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 homes and deliveries fell 16% to 19,448 [815]. Both missed the guidance this narrative cited on Nov 23: orders of 19,500 to 20,500 and deliveries of 22,000 to 23,000 [816]. Gross margin was 12.2%, or 14.4% before $163 million of impairments, against the 15.5% to 16.0% guided [815][816]. Lennar's management said the market weakened faster than expected and incentives rose to 12.8% of revenue from 12% [816]. It guided the first quarter to about 16,000 orders, an 11% gross margin and a $350,000 average price, and about 70,000 deliveries for 2027 [816]. Lennar closed Dec 17 at $66.09, down 5.9% since the Dec 16 edition [811].",
+      "On land, Lennar's management said it owns about 13,600 homesites and controls about 475,000 through options, with land bank commitments covering about 267,000 homesites, roughly $27 billion [816]. Management said land prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. It is negotiating with sellers rather than walking away [816]. A Dec 17 brief says option lots held longer than planned raised its land costs [814]. Benzinga reported Dec 17 that an analyst blames its land banking strategy [826]. Briefs Finance reported Dec 18 that Lennar raised $600 million and extended its revolver to 2031 [820].",
+      "Net orders fell at every other builder that reported the summer quarter, from M/I down 2% to Meritage down 15% [155][8]. Cancellations rose: Horton 23% from 20% [177], NVR 21.0% from 19.4%, LGI 53.8% from 33.6% [155]. Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217, with backlog at 4,097 from 4,647 [467][504][612]. Toll's management said incentives averaged about 9% and it assumes 9% for fiscal 2027, with lower land spend than fiscal 2026's $3.1 billion and several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178].",
+      "Single-family starts fell to 786,000 in November from 864,000, down 15.4% year on year, and permits fell 18.2% to 743,000 [793][794]. Permits issued but not started rose 7.0% to 265,300 [791]. Most forecasters now expect starts to fall 1% to 4% in 2027 [849]. The 30-year was 7.15% on Dec 17 at a 225 basis point spread, so sub-7% needs the 10-year near 4.75%; it was 4.90% on Dec 16 [796][810][800]. Prime held at 7.25% on Dec 14 [732]. High yield spreads reached 389 basis points and BBB 129 on Dec 16 [807][806]. Diesel was up 56.0% and steel 50.4% year to date on Dec 18, against 48.2% and 58.2% on Dec 16 [813][762]."
     ],
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
-      "Toll's Pacific segment (California, Oregon, Washington) saw contracts fall to 235 homes from 285 and backlog to 300 from 521 [468]. Its management said Dec 7 that Las Vegas and Reno were strong and the Pacific Northwest weak, with no California comments [504]. A Dec 11 brief puts Toll's Pacific average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77] and The Cool Down a median California price of $886,760 [129]. On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California, with no figures [630].",
-      "Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. FOX5 Vegas reported Dec 11 that Lennar bought Cashman Center in Las Vegas [609], where the Dec 10 edition had a New York firm [563], so the buyer is unresolved. A C.A.R.-backed group sued Los Angeles on Dec 10 over barriers to housing development [592][650][750]. The Business Journal reported Dec 15 that PG&E's $2 billion spending cut threatens California housing projects, with no project list in the headline [749]."
+      "Toll's Pacific segment (California, Oregon, Washington) saw contracts fall to 235 homes from 285 and backlog to 300 from 521 [468]. Its management said Dec 7 that Las Vegas and Reno were strong and the Pacific Northwest weak [504]. A Dec 11 brief puts Toll's Pacific average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020, with no figures in the headline [832]. Patch reported Dec 18 that Riverside County sales fell by double digits [830]. On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California [630].",
+      "Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. Dealroom reported Dec 18 that Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project [819]. That settles the buyer as Lennar, matching FOX5's Dec 11 report [609] and replacing the New York firm in the Dec 10 edition [563]. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. Traders Union reported Dec 10 that one lender expects land banking to face trouble within 12 to 18 months [844]. A C.A.R.-backed group sued Los Angeles on Dec 10 [592][650][750]. PG&E's $2 billion spending cut threatens California housing projects [749]."
     ],
     "ventura": [
-      "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
+      "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
       "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%, with a 52-day median time on market and sales at 98.2% of list. The Ventura County Star also reported on Nov 18 that county home prices dipped to a two-year low in October [168]. The headline gives no figure, so it cannot be reconciled with Redfin's 0.5% gain. Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall, with no figures in the headline [398]. Waterford and Cypress Equity Investments began construction of a 234-unit affordable property in Oxnard, reported Dec 14 [686], which adds no market-rate lots.",
-      "AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. On Dec 10, Hoodline reported the Thousand Oaks Council voted to purchase the stalled Quality Inn housing site [616]. Hoodline reported Dec 12 that a flood displaced 17 seniors from the brand-new Rancho Sierra housing in Camarillo [652], and KCLU reported Dec 11 that a Dec 1 storm heavily damaged a new senior housing complex in the county [653]. Wisevoter reported Dec 12 that floodwaters damaged 17 units at Camarillo senior apartments, likely Rancho Sierra [663]. No headline names the builder or confirms KCLU's site is the same."
+      "AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. On Dec 10, Hoodline reported the Thousand Oaks Council voted to purchase the stalled Quality Inn housing site [616]. Hoodline reported Dec 12 that a flood displaced 17 seniors from the brand-new Rancho Sierra housing in Camarillo [652], and KCLU reported Dec 11 that a Dec 1 storm heavily damaged a new senior housing complex in the county [653]. The Ventura County Star reported Dec 17 that Camarillo residents are returning to flood-damaged homes [842][843]. No headline names the builder or the cause, or confirms the sites are the same."
     ]
   },
   "changes": [
     {
-      "text": "Dec 16 futures show steel up 58.2% and diesel up 48.2% year to date, so site and horizontal development costs stay elevated.",
+      "text": "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 and gross margin was 12.2%, both below guidance, with first-quarter margin guided to 11%.",
       "refs": [
+        815,
+        816
+      ]
+    },
+    {
+      "text": "Lennar's management said sellers are offering better terms though prices have not capitulated, and that new land deals assume slower absorption and a 20% normalized margin.",
+      "refs": [
+        816,
+        814
+      ]
+    },
+    {
+      "text": "November single-family starts fell to 786,000, down 15.4% year on year, and permits fell 18.2% to 743,000, while permits not yet started rose 7.0%.",
+      "refs": [
+        791,
+        793,
+        794,
+        849
+      ]
+    },
+    {
+      "text": "The 30-year eased to 7.15% on Dec 17 at a 225 basis point spread, while high yield spreads widened to 389 basis points and BBB to 129 on Dec 16.",
+      "refs": [
+        796,
+        810,
+        800,
+        807,
+        806
+      ]
+    },
+    {
+      "text": "C.A.R. reported California home sales at their lowest since May 2020, and Dealroom reported Lennar closed the $36 million Cashman Center purchase in Las Vegas.",
+      "refs": [
+        832,
+        819,
+        845
+      ]
+    }
+  ],
+  "revisions": [
+    {
+      "claim_id": "c6",
+      "earlier": "On Nov 23 this narrative cited Lennar's guidance of 19,500 to 20,500 fourth-quarter orders against 22,000 to 23,000 deliveries.",
+      "now": "Lennar reported 15,954 orders and 19,448 deliveries on Dec 16, missing both ranges.",
+      "why": "Lennar's management said the market weakened faster than expected.",
+      "refs": [
+        815,
+        816
+      ]
+    },
+    {
+      "claim_id": "c19",
+      "earlier": "On Nov 24 this narrative said Lennar guided fourth-quarter gross margin of 15.5% to 16.0%.",
+      "now": "Lennar's gross margin was 12.2%, or 14.4% before $163 million of impairments, and it guides 11% for the first quarter.",
+      "why": "Management blamed slower homesite takedowns raising land cost, plus impairments and incentives of 12.8% of revenue.",
+      "refs": [
+        815,
+        816,
+        814
+      ]
+    },
+    {
+      "claim_id": "c53",
+      "earlier": "On Dec 16 the buyer of Las Vegas's Cashman Center was unresolved between Lennar (FOX5, Dec 11) and a New York firm (Dec 10 edition).",
+      "now": "Dealroom reported Dec 18 that Lennar closed the $36 million purchase for a 1,200-home project, and the Las Vegas Review-Journal reported the $36 million price on Dec 9.",
+      "why": "A closing report naming Lennar now backs FOX5, so the New York firm report is dropped.",
+      "refs": [
+        819,
+        845,
+        609
+      ]
+    },
+    {
+      "claim_id": "c39",
+      "earlier": "On Dec 16 this narrative put diesel up 48.2% and steel up 58.2% year to date.",
+      "now": "Dec 18 futures show diesel up 56.0% and steel up 50.4%.",
+      "why": "Futures prices moved; steel's year-to-date gain fell while diesel's rose, and both remain far above year start.",
+      "refs": [
+        813,
         762
       ]
     }
   ],
-  "revisions": [],
   "claims": [
     {
       "id": "c3",
@@ -1051,7 +1190,7 @@
       "status": "contradicted",
       "made": "2026-11-23",
       "updated": "2026-12-11",
-      "note": "LGI's rate differs by source; basis unresolved."
+      "note": "LGI basis conflict unresolved; Lennar's Dec 16 results support slower takedowns, tracked in a new claim."
     },
     {
       "id": "c6",
@@ -1060,7 +1199,7 @@
       "status": "retired",
       "made": "2026-11-23",
       "updated": "2026-12-10",
-      "note": "Stale guide; the quarter has ended and the result is awaited."
+      "note": "Lennar missed both on Dec 16."
     },
     {
       "id": "c7",
@@ -1141,7 +1280,7 @@
       "status": "retired",
       "made": "2026-11-24",
       "updated": "2026-12-11",
-      "note": "Superseded by reported margins and Toll's 25.0% fiscal 2027 guide"
+      "note": "Lennar's margin was 12.2%, well below that guide."
     },
     {
       "id": "c20",
@@ -1273,10 +1412,10 @@
       "id": "c34",
       "section": "national",
       "text": "Residential construction job losses (3,700 in November, reported Dec 4) fit builders trimming starts, so expect softer lot takedowns into early 2027.",
-      "status": "open",
+      "status": "confirmed",
       "made": "2026-12-04",
-      "updated": "2026-12-04",
-      "note": ""
+      "updated": "2026-12-18",
+      "note": "November single-family starts fell 15.4% to 786,000 and permits fell 18.2% (Dec 17)."
     },
     {
       "id": "c35",
@@ -1318,10 +1457,10 @@
       "id": "c39",
       "section": "national",
       "text": "With diesel up 48.2% and steel up 58.2% year to date on Dec 16, and November producer prices showing materials up 12.9% and copper up 22.7% year on year, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-07",
-      "updated": "2026-12-07",
-      "note": "Updated with Dec 16 futures closes."
+      "updated": "2026-12-18",
+      "note": "Replaced by a claim using Dec 18 readings: diesel 56.0%, steel 50.4%."
     },
     {
       "id": "c40",
@@ -1447,7 +1586,7 @@
       "status": "retired",
       "made": "2026-12-11",
       "updated": "2026-12-15",
-      "note": "No new evidence; dropped to keep the open ledger within its limit."
+      "note": "Dealroom (Dec 18) reports Lennar closed the $36 million purchase, resolving the buyer."
     },
     {
       "id": "c54",
@@ -1462,10 +1601,10 @@
       "id": "c55",
       "section": "national",
       "text": "With SOFR's 30-day average at 3.98% on Dec 15 and the high yield spread widening to 385 basis points and BBB to 126 on Dec 14, floating land and construction loan costs stay high; a further widening in credit spreads would tighten financing for smaller land buyers.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-11",
-      "updated": "2026-12-11",
-      "note": "Updated with Dec 11 and Dec 14 data."
+      "updated": "2026-12-18",
+      "note": "Replaced by a claim using Dec 16 and 17 readings."
     },
     {
       "id": "c56",
@@ -1489,10 +1628,10 @@
       "id": "c58",
       "section": "national",
       "text": "At the 230 basis point spread on Dec 10, the 30-year falls below 7% only if the 10-year drops to about 4.70%; it was 4.93% on Dec 10 and 4.86% on Dec 14, so mortgage rates stay above 7% unless the 10-year falls sharply or the spread narrows.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-12",
-      "updated": "2026-12-12",
-      "note": ""
+      "updated": "2026-12-18",
+      "note": "Spread narrowed to 225 basis points; replaced by a claim with the 4.75% threshold."
     },
     {
       "id": "c59",
@@ -1507,10 +1646,10 @@
       "id": "c60",
       "section": "national",
       "text": "HousingWire's Dec 12 report of a three-year high in weekly pending home sales needs confirmation from builder orders and later data before it is read into lot demand; until then, incentives near 9% and cautious land bids stand.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-13",
-      "updated": "2026-12-13",
-      "note": ""
+      "updated": "2026-12-18",
+      "note": "Lennar's results and the November starts plunge did not confirm it."
     },
     {
       "id": "c61",
@@ -1525,9 +1664,63 @@
       "id": "c62",
       "section": "national",
       "text": "Builders' spring 2027 plans of rate buydowns, targeted price moves and tighter spec inventory (HousingWire, Dec 15) point to cautious starts, so expect lot takedowns and land bids to stay restrained into spring.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
+      "note": "Folded into the starts claim after November starts fell 15.4%."
+    },
+    {
+      "id": "c63",
+      "section": "national",
+      "text": "Lennar's first-quarter guide of about 16,000 orders, 15,500 deliveries and an 11% gross margin (Dec 16), and its 20% normalized margin underwriting, mean holders of PSAs and options with high-volume builders should expect flexible takedown schedules, slower takedowns and price pressure into spring 2027.",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "id": "c64",
+      "section": "national",
+      "text": "With November single-family starts at 786,000 (down 15.4%), permits at 743,000 (down 18.2%) and permits not yet started up 7.0% to 265,300, lot takedowns stay soft into early 2027; most forecasters expect 2027 starts down 1% to 4% (HousingWire, Dec 17).",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "id": "c65",
+      "section": "national",
+      "text": "With the 30-year at 7.15% and a 225 basis point spread on Dec 17, sub-7% needs the 10-year near 4.75% against 4.90% on Dec 16, so mortgage rates stay above 7% unless the 10-year falls about 15 basis points or the spread narrows further.",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "id": "c66",
+      "section": "national",
+      "text": "With high yield spreads at 389 basis points and BBB at 129 on Dec 16 and SOFR's 30-day average at 4.00% on Dec 17, floating land and construction loan costs stay high; further widening would tighten financing for smaller land buyers.",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "id": "c67",
+      "section": "national",
+      "text": "With diesel up 56.0% and steel up 50.4% year to date on Dec 18, and November producer prices showing materials up 12.9%, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
+      "note": ""
+    },
+    {
+      "id": "c68",
+      "section": "west",
+      "text": "Lennar's statement that sellers are offering better terms (Dec 16) and C.A.R.'s report of California home sales at their lowest since May 2020 (Dec 17) point to more California land sellers conceding terms before price; watch for closed trades and land banker strain.",
+      "status": "open",
+      "made": "2026-12-18",
+      "updated": "2026-12-18",
       "note": ""
     },
     {
@@ -1926,6 +2119,14 @@
         "The Business Journal reported Dec 15 that PG&E's $2 billion spending cut threatens California housing projects."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Steel rose to 58.2% above its year-start level on Dec 16 while diesel held near 48%, keeping site development costs high for land buyers.",
+      "changes": [
+        "Dec 16 futures show steel up 58.2% and diesel up 48.2% year to date, so site and horizontal development costs stay elevated."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -1947,13 +2148,6 @@
       "title": "Southern California home sales crash to 21-year low",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHg2d0lTUXhraWhERXQ2ZkdwU0RtMXZlTDctOGlfejdmcjE3TTBLLUZLUjlLTTYxS09oZ0dGdlA2XzItcjlNU2ZmOTU0eFpDYnJWem5RNE53SHlicGZ5MmF5WG1WamE2TVBHbk10YXZKU05KcVlfYkdFenNBYXFMUlpxVXR1OVBMSGdfdmN1NHdGYTRy?oc=5",
       "source": "Orange County Register",
-      "date": "2026-11-23",
-      "kind": "news"
-    },
-    "129": {
-      "title": "California home sales hit nearly 3-year low despite median price dipping to $886,760",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM2RNRWwzcEtSQVNsYzlKeFBYQVp4M1RqSUl5RTRMZXhmVndxYkFxNTY4YUlya2R1QUJfeG9KbEFncFp2NG1aRlM5UHh6aW8wV3U2SDQ3dWJmem9vMXpCdUZZaXk4SHZjMC1vX05oN0JWQ2gwci1fVE51OTRXeGNXdWln?oc=5",
-      "source": "The Cool Down",
       "date": "2026-11-23",
       "kind": "news"
     },
@@ -2013,24 +2207,10 @@
       "date": "2026-10-29",
       "kind": "call"
     },
-    "179": {
-      "title": "Meritage Homes management, Q3 FY2026: Management is protecting margin and liquidity in a weak, rate-driven market, withholding guidance, and cutting land spend and inventory until visibility improves.",
-      "url": "https://finance.yahoo.com/real-estate/articles/meritage-homes-mth-q3-2026-201734266.html",
-      "source": "earnings call",
-      "date": "2026-10-28",
-      "kind": "call"
-    },
     "398": {
       "title": "Oxnard Sees More Homes Available as List Prices Fall",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTQ3OUR1MWlOSWtjZEJyZF8wVER3d3E2OU1zcHFmbTd4WDlrM3JYc3dYZG1UM0hvbURpQ3lLZFNkc21GeHZGeFpNekVxS1pVdFRBYXZCMEVvWkk5R09Pa1RJeEo0NTRqaE5zT1kzYk5jR0xTQ3k2aGZfVkZGclY4N3A2UWREb3JVYjBULWVDU0FXUQ?oc=5",
       "source": "Realtor.com",
-      "date": "2026-12-04",
-      "kind": "news"
-    },
-    "402": {
-      "title": "November payrolls dipped, what it means for the Fed next week",
-      "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
-      "source": "HousingWire",
       "date": "2026-12-04",
       "kind": "news"
     },
@@ -2069,53 +2249,11 @@
       "date": "2026-12-07",
       "kind": "call"
     },
-    "553": {
-      "title": "Flush with cash, Toll Brothers is hunting for distressed homebuilders to acquire",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHpfVXFHNHZKbENrcFBxdlFBa01XeDZFU0NzempacERyU1VDVWlLVlV5QnpTa1VHZ2dYSFhERGZ2VkZQS2tnTnVtb2VPU0RQOGRYaGdVYkM1WGMzQTNVSWxTM2RfSFUzQ1M2RGpSYkxwVi0tMFQ0N0NkMVJ0QkllMHVHYXd3T3NsU3A2UWNqVV9hWTYxUzhmSmhOa2F1Q2tMMzdrSFNIR1JOY2Va?oc=5",
-      "source": "The Business Journals",
-      "date": "2026-12-09",
-      "kind": "news"
-    },
-    "558": {
-      "title": "[Toll Brothers Q4 2026 Earnings Call] EPS Falls to $4.11 as Q4 Orders Drop 15%, but CEO Sees 'Green Shoots' for Spring",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ya0ZqZV8wTVRnVllyRDc2WVpfTWY4Z0x3dGZycTdIQ0RvYXFRR0lUaUxLVzdOMmNpS0dQM09yMEV6S2dlNUFZSExwdTAyQkNCVWlBbDF4cmxrblBs?oc=5",
-      "source": "BigGo Finance",
-      "date": "2026-12-09",
-      "kind": "news"
-    },
     "563": {
       "title": "Las Vegas Closes $36.15 Million Sale of 50.5-Acre Cashman Center Site to New York Firm",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDBEWnVRU0tRaGZ0bGxvbDZmS0VBOFIxdzhhWkNZMHlGZVlSbnBJOWdiRDVsRXlfSF9iQ2FIc3RFRHJhZWlYRjFvalh0LTVoTFg4VVo3a3huUC1MQUduR285Y0NWVlFpQ19hX2sxUV9sektLNVRXdDIyLVBMZS1Gc1dBeWg4V0U2Q21yUklVQ1p6N1k?oc=5",
       "source": "Wisevoter",
       "date": "2026-12-09",
-      "kind": "news"
-    },
-    "569": {
-      "title": "Fed raises rates with mortgage costs expected to stay above 7%",
-      "url": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
-      "source": "HousingWire",
-      "date": "2026-12-09",
-      "kind": "news"
-    },
-    "575": {
-      "title": "30-year fixed mortgage rate: 7.23% for 2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-      "source": "FRED",
-      "date": "2026-12-10",
-      "kind": "data"
-    },
-    "587": {
-      "title": "M/I Homes, Inc. Announces Fourth Quarter and Year-End Webcast",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObTh5S0pjdjFHZGoxUC1scWRCeTdlUUM5OUJFaHE4YlhtYzRFRl8wSVVnUVBwUGh6UGJtVHhWc2F2QWlxdkZ6U0RuUVEzdkZ1NlBvem9GUnF0SGFiME1XUFgxRWtSMmZKXzZ5YkJiNklENHZydW52OFlZVnFBVFpndHJlUUJqTmhaVmhQTDZfeWJ0SEREeS1QaVpxU1lidkVJdDdVSFRKdFQwMzM1NDdoWWtyekxTTFIyU0FhOA?oc=5",
-      "source": "TradingView",
-      "date": "2026-12-10",
-      "kind": "news"
-    },
-    "588": {
-      "title": "M/I Homes schedules Q4FY26 webcast for January 27, 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzFhVmtJMGFURlFyeHJkblRkWjJFUk9xRHhHX1oxb1ZUbVRXWURQeE96Yzl1aGNyTmd4QnIzendOLVJSQ1RJWGc1M3U1Ump4ejJ6ZHlrT1plbnhWalJIVVpWSmlwdHc0dUdCT1o5VEhPLVNGMUpLRzJ1RlJPZUpwd1RBcXFPcGt0TUJUYUdZR3lkcHowQm9fRTlZcFJiM0NSM2J0ZjQ3amV3MUk?oc=5",
-      "source": "scanx.trade",
-      "date": "2026-12-10",
       "kind": "news"
     },
     "592": {
@@ -2130,20 +2268,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3JKZkdEdThLTVJTdzRseWJHYWd1SEFDRlBZa2Y1TnVDZjhrVWs0S3ItaWNfNDBadEZjV1hSSDMxTVEyTTVSYlEyTEE2ajBoN1BnYnlmY0haQnd3S0g5LS04dWNtQXhsZ2tib1BJaTlYdWtRcGF1dzF4aDM3b09pVkxzU3BMV09Nek9EQzhQQTU3MTZCcHg4MXFZemVzNnhsZy1QRGI0OA?oc=5",
       "source": "FOX5 Vegas",
       "date": "2026-12-11",
-      "kind": "news"
-    },
-    "610": {
-      "title": "Giant luxury homebuilder Toll Brothers is positioning itself to be ready to buy land from distressed builders",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZkpRLWJacGlibzQ3YjhYVFo3U0hwbk9oQ3FVQl9yQlFWUEw2N3pkREpVS0RSVUR0Q1hqaGRWVmYzQ29aNDhHcXByb1kxX1BXaFBQSmNMZFdudWdObjBnSU0yM0dPdW9MQXdGbXdVdkdJeW5LY010S0t4OEg3ZDhLRWFaZzJPcW1aQ0hSVV8yNU1GbkpTaVIwZFE2UjNZSjctd01MMTJZTXU5QVNVVEU3bXNfWjF0SUkybmpMMVFUOGF3MGJEMWtiYXN3MmxpX3oxQmc?oc=5",
-      "source": "ResiClub",
-      "date": "2026-12-10",
-      "kind": "news"
-    },
-    "611": {
-      "title": "Toll Brothers is ready to buy smaller homebuilders with some of its $1.66 billion in cash",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMW1lMGtFSDhhWTZDTWE2M1FmQUQ1clRZUEVxSUlaRTVYVnd3RzN3S1JxYXZwWHJvVnphdUl4OEFRSnQ2bzRIblphNWhnLVRGclZDV2FJSWZpTjU5Q1ljNmZ6TWR1RWZzTDZuNDhpellKelhhTUt4VGVrYjA0UE9oeWNzOWg2UWg2YUlOcy1ySkYyVDJXVkdKQVhLOFlabUZLLWc?oc=5",
-      "source": "Inquirer.com",
-      "date": "2026-12-10",
       "kind": "news"
     },
     "612": {
@@ -2174,13 +2298,6 @@
       "date": "2026-12-11",
       "kind": "brief"
     },
-    "641": {
-      "title": "10-year Treasury: 4.93% for 2026-12-10",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "source": "FRED",
-      "date": "2026-12-10",
-      "kind": "data"
-    },
     "643": {
       "title": "Giant luxury homebuilder Toll Brothers is preparing to buy land from housing market distressed builders",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlMtanRkb2RwY21YTnJvc3RFVnBjYmM2TkFnbzJ2SFkyOGx5eUg2dFRpT3haVjlQUG0weDhJV1M0WlY2SlAxSXoydmFkOUs5XzBFTVBtRkh5R3VHbFkzZHlBN1pCRXlaay1RVlRlSXhqMjVsczhJWkxBQ2NtRklVeU5rc3RBT3FzVlR0UFlMSmxNMWExY044ZkF6SncwNWI3X2luUkxkcUNjN19Yd1hXRlBSX2FrWDYzVkY5cE1HYTZydW05X3c?oc=5",
@@ -2209,20 +2326,6 @@
       "date": "2026-12-11",
       "kind": "news"
     },
-    "663": {
-      "title": "Floodwaters Damage 17 Units and Displace 17 Residents at Camarillo Senior Apartments",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBaSmlWbVVmYWlabWRIOTNaak5ldUVnZFFud2RQWm9Da0FKSVBxbHQwa2o1cUNNYUJRay1pQmg3UzVVWnlYM3hNbFZ3cFJJc2h3Q3BsYUZUQ185TGtUUlp3NjFCeGhYa1hqbjZjNmktMV9EUlNINnBGRWVQMzU4Vm5sYklaWHJPbTFLcUJQZWFweUkydVBvSGNjSzBvcGZKM0tWV1FleFlSc05E?oc=5",
-      "source": "Wisevoter",
-      "date": "2026-12-12",
-      "kind": "news"
-    },
-    "664": {
-      "title": "Did a small decline in rates really push housing demand higher last week?",
-      "url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "source": "HousingWire",
-      "date": "2026-12-12",
-      "kind": "news"
-    },
     "686": {
       "title": "Waterford, Cypress Equity Investments Begin Construction of 234 Affordable Housing Property in Oxnard, California",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdHJLWXhwekszNERfNG5WSGNVNWVobG9WMUt4U3ZlZUptOElFNzVEVTVKWlJVZ2NzZnNfUXRGVXVyU3hPWGZLOGc1RXQxbGlCbWdtWEhxenJpakhRQ1JuWlRaQVZSZG9fVjFTcEdfaHowSERsc1IxX21CZXdBbEIxR1hYVWw2Qm4tdjlYV0hKcllWNlJnQ2NrQjdVV2Y4cmRCUlJ3RklrR1dYRThBMmptYzN0UVl2eVNlT2tETS1jMEd6emRIR2wzNVdGaGhmWkVKcTdjZ2lhU3hOUFNUMnBJbDFpU25RX1Nj?oc=5",
@@ -2230,53 +2333,11 @@
       "date": "2026-12-14",
       "kind": "news"
     },
-    "727": {
-      "title": "10-year Treasury: 4.86% for 2026-12-14",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "source": "FRED",
-      "date": "2026-12-14",
-      "kind": "data"
-    },
-    "730": {
-      "title": "SOFR 30-day average: 3.98% for 2026-12-15",
-      "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG",
-      "source": "FRED",
-      "date": "2026-12-15",
-      "kind": "data"
-    },
     "732": {
       "title": "Bank prime loan rate: 7.25% for 2026-12-14",
       "url": "https://fred.stlouisfed.org/series/DPRIME",
       "source": "FRED",
       "date": "2026-12-14",
-      "kind": "data"
-    },
-    "733": {
-      "title": "BBB corporate spread: 126.0 for 2026-12-14",
-      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-      "source": "FRED",
-      "date": "2026-12-14",
-      "kind": "data"
-    },
-    "734": {
-      "title": "High yield spread: 385.0 for 2026-12-14",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "source": "FRED",
-      "date": "2026-12-14",
-      "kind": "data"
-    },
-    "735": {
-      "title": "Construction materials PPI: 382.3 for 2026-11-01",
-      "url": "https://fred.stlouisfed.org/series/WPUSI012011",
-      "source": "FRED",
-      "date": "2026-11-01",
-      "kind": "data"
-    },
-    "738": {
-      "title": "Copper: 776.2 for 2026-11-01",
-      "url": "https://fred.stlouisfed.org/series/WPUSI019011",
-      "source": "FRED",
-      "date": "2026-11-01",
       "kind": "data"
     },
     "749": {
@@ -2293,22 +2354,176 @@
       "date": "2026-12-15",
       "kind": "news"
     },
-    "757": {
-      "title": "Homebuilders\u2019 2026 lessons-learned shape spring selling strategy",
-      "url": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
-      "source": "HousingWire",
-      "date": "2026-12-15",
-      "kind": "news"
-    },
     "762": {
       "title": "Construction commodity futures closes through 2026-12-16",
       "url": "",
       "source": "Yahoo Finance",
       "date": "2026-12-16",
       "kind": "market"
+    },
+    "791": {
+      "title": "Permits authorized, not started: 265,300 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/AUTHNOTT",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "793": {
+      "title": "Single-family permits: 743,000 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/PERMIT1",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "794": {
+      "title": "Single-family housing starts: 786,000 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/HOUST1F",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "796": {
+      "title": "30-year fixed mortgage rate: 7.15% for 2026-12-17",
+      "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "source": "FRED",
+      "date": "2026-12-17",
+      "kind": "data"
+    },
+    "800": {
+      "title": "10-year Treasury: 4.90% for 2026-12-16",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source": "FRED",
+      "date": "2026-12-16",
+      "kind": "data"
+    },
+    "806": {
+      "title": "BBB corporate spread: 129.0 for 2026-12-16",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+      "source": "FRED",
+      "date": "2026-12-16",
+      "kind": "data"
+    },
+    "807": {
+      "title": "High yield spread: 389.0 for 2026-12-16",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source": "FRED",
+      "date": "2026-12-16",
+      "kind": "data"
+    },
+    "810": {
+      "title": "Mortgage spread over 10Y: 225.0 for 2026-12-17",
+      "url": "https://fred.stlouisfed.org/series/SPREAD",
+      "source": "FRED",
+      "date": "2026-12-17",
+      "kind": "data"
+    },
+    "811": {
+      "title": "Public builder share prices closes through 2026-12-17",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-17",
+      "kind": "market"
+    },
+    "813": {
+      "title": "Construction commodity futures closes through 2026-12-18",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18",
+      "kind": "market"
+    },
+    "814": {
+      "title": "Filing brief rewritten 2026-12-17: Lennar's November quarter margin fell to 12.2% as option-held land raised costs and impairments reached $163 million.",
+      "url": "",
+      "source": "Builder brief on this board",
+      "date": "2026-12-17",
+      "kind": "brief"
+    },
+    "815": {
+      "title": "LENNAR CORP /NEW/ 8-K (results of operations)",
+      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/len-20261216.htm",
+      "source": "SEC EDGAR",
+      "date": "2026-12-16",
+      "kind": "8-K"
+    },
+    "816": {
+      "title": "Lennar management, Q4 FY2026: The market weakened faster than expected, so Lennar missed guidance on orders and margin, but management is sticking with its volume-focused, land-light strategy.",
+      "url": "https://finance.yahoo.com/real-estate/articles/lennar-len-q4-2026-earnings-222850563.html",
+      "source": "earnings call",
+      "date": "2026-12-16",
+      "kind": "call"
+    },
+    "819": {
+      "title": "Lennar closes $36M buy of Las Vegas's Cashman Center for 1,200-home project",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkF5WjF5emI5UXczUjZZV1A2aEhVQzRtWjltRGdnNkdJTXIyd0FORUZSZWdNOWtqTVl2ZXpaNjl5a0tJUVRESUtGaVpvZnQ2QThvdkFKSDJyTGVNT3JtLWtFdHhuMUo5NnpXWlU3MDF4Q1JfRXRiNW50R3V5X0dHVnhTdVc4cXpzelNPMDhhTXZRel9SQjVRdHhFQVlfcE92UFN2WW42VTAtQllx?oc=5",
+      "source": "Dealroom",
+      "date": "2026-12-18",
+      "kind": "news"
+    },
+    "820": {
+      "title": "Lennar Raises $600M, Extends Revolver to 2031",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXRlRHpDQUtyc2pPUlNGaEdSM1JZcWxqOE91TEJWaldtcXIyU2FHVlpXUkRLajhGMWs3eGN1T0Ewb1JZemdtcnc1ZDV3VTAyWXlFS3p6V1MtaE83UDlldlMyc1MtUzJ1aGlHLV9UU1pIbjNLT1VSb2RyUUsxVV9NM1JYMjljSVgtNTJPbk5qMGZRQQ?oc=5",
+      "source": "Briefs Finance",
+      "date": "2026-12-18",
+      "kind": "news"
+    },
+    "826": {
+      "title": "Lennar Q4 Print Disappoints, Analyst Blames Land Banking Strategy",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRE11eno2VFo3VDdlXy1mU1RqUXpzcEk4TW9GVkJtcHFEdHNYRmZjRzRIOEpxOHNXWG52RDgwWnJ3azRSZHR6U3lIVFR2WnAxN1c3eURVdkxGcDdTUjE4OTJnNFJBdEhESm5hV3NzTHhUdk9PTTNfcmJUWmhER1UzNV9sbDk2RTJqT3N3ckFZdzF0SHJMMUtNYjBXQVZGMXctU1NpZ3hHVmFOV0VMU3A4aWYwVnM5aXJXTjMxZENob2xpMVZrcDh6ZWF4akpCbTl6QUVJZ2I2QQ?oc=5",
+      "source": "Benzinga",
+      "date": "2026-12-17",
+      "kind": "news"
+    },
+    "830": {
+      "title": "RivCo Home Sales Drop By Double Digits As State Hits 2020 Low",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzZTZzJGNnFvLTVUTnVWQW1UOHlVaDkxU3hhXy1iVUxwdkN3WldtYmFjaGROS0JTSU91cnoxMktLNXIybnhHQng2aTM3Szdibko4WVpSVmlyZ3hGbC0tVTFHTTNORGlqMzR1WkhzcnVEb0dSTVN4aFJlZ3QyUUI0UHpmYnFFaVN0M0VaSW1iM3BLaE14OU9KbNIBsgFBVV95cUxOWWdzbVBhcUszalFCS0o4dDZaUjlwYVVXU2x1SnFVUTZiTllrOHNnOW1qNkFQUXFBWVVJSi1SUGVjMDBJejByN2d6M2RzVGtGVWZmZHRxeTJtcmxiNWRMVkZxYVZZN1hCeUtYU3lCb0NUSjVzQ3RsZHJOOGRqaTNJeWhDaGRpNHcwaXM4RE95REQyUWgwdkhQeFVXNjUwOWtib1JvU2xMNDJ3OWVjMUVUQzBR?oc=5",
+      "source": "Patch",
+      "date": "2026-12-18",
+      "kind": "news"
+    },
+    "832": {
+      "title": "California home sales fall to lowest level since May 2020, C.A.R. reports",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOW9kdTdGejBIV05DWkpaeVMwcGp5VDlnem1pNl9uZms2N3VNRy01LUZFWkJmQ3dydmNiclN1S292RVNrMURuS2pGWXV5cmdnbEs0OVZBSkc0N1BmZ3ZqM2hCd0lPZW1qTHhkREwzRGRsWnV6eG41UUlXaXNHLVA3V0VrVW1LQ3RVdGlXcE44aFB2YzB5bVE5NjlKbVhKNmRSZ1dvbUM0UVF3NV9YX1FXbzgzekJlcmNFODRjOWZscnZJV00?oc=5",
+      "source": "PR Newswire",
+      "date": "2026-12-17",
+      "kind": "news"
+    },
+    "842": {
+      "title": "Camarillo residents return to flood-damaged homes. What comes next",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZU15dmt3WnlUbnlFajB5bDdWTlpRZnNoc0thVGVraHVXY2QteDI0eUN3b1dJdTFOZjFaQ094SWVxOGkxNkJHNU9ZSTlBSGFwWS16dUpZMFZuQjk4elZMM2g3MTNWYl9nWnUwUkxoRWNpQ1ZITmlkdnBtYnNlLU01bHB4Um50QndJTk12MEVqOVNtdXZpUGNXWm9uUU5LRUJuWlAwdldNUnU0X196UlB2NDNJZ2VsY19BOTk5VXhoSXM?oc=5",
+      "source": "Ventura County Star",
+      "date": "2026-12-17",
+      "kind": "news"
+    },
+    "843": {
+      "title": "See Camarillo Springs residents return home after damaging floods",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnhSQmNQdzF1cmVrQXZZb0o0VmE0dGc2WVhRSk1BZWhOellEVnVXaFpIZFVvWlpMZmkxRDlRR0c3TWF6NFlmdTVPZ3FteTdETTE5dnhZX0p0cTVWeGs3UHB3QW5nc3NZcS13bDZETWxsb3IyWDRlaWMyVFdYMEpkUFNVZm4tNHFIdGE2YTdWcmJ1RkY2bXhhQkwzUU43dlNrcDd4djVZZU5udEpaUUhDY2hXMjNERWpGT3lTNnE3Sk9CU0Z4RklSRHNrWQ?oc=5",
+      "source": "Ventura County Star",
+      "date": "2026-12-17",
+      "kind": "news"
+    },
+    "844": {
+      "title": "Land banking may face trouble within 12 to 18 months, one lender expects",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdzU5RWVpNDFkQUJyYWpreE5EWXk3UXVZczE4d1hZcUVRUjVuT1FFVC1YcEE0emhMbWp6NlRHcU1WaWpNczZTV1BrQnM4amJ3U1lJc1JuRjlXNzJjTXM5a3F6bmEwUWYwdTJyY1lkaGZ2ajhabWF4UW1IWngwSVpXN2xjUDlacVVvYld0NUFB?oc=5",
+      "source": "Traders Union",
+      "date": "2026-12-10",
+      "kind": "news"
+    },
+    "845": {
+      "title": "Cashman Center, now penciled for big housing project, sells for $36M",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm5aWWZsREY0NGdJcm8zVUFieTVPNXo0cFg5RzVjaVhMY1pKdWFYRTBJNE5IVjBCUFowNmxKYnpQSFBwdFFoYWtOYUJKejgtMFdwQ3JUTjhVTi1ocGROM0JSM3RMX1k3b1V5eFFzWmcza2htSFdKenJhNVdlQXdSOGNTVmViRWZpREdUaHd6WWctLW1DTVdhWGVDVmJucXlWR2VTVUJfS0pZalpXbW1CVVZQZFFpNkdiSGIwUFRB?oc=5",
+      "source": "Las Vegas Review-Journal",
+      "date": "2026-12-09",
+      "kind": "news"
+    },
+    "849": {
+      "title": "Single-family starts plunge to COVID-level low, with no relief in sight",
+      "url": "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
+      "source": "HousingWire",
+      "date": "2026-12-17",
+      "kind": "news"
     }
   },
-  "evidence_count": 6,
+  "evidence_count": 61,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2440,7 +2655,7 @@
   "x_since": {
     "LEN": "2133215575136514187",
     "PHM": "2083285617983545601",
-    "TOL": "2133713957294948770",
+    "TOL": "2133744125224919182",
     "KBH": "2132511974462239056",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -7125,6 +7340,78 @@
     ],
     "seecamarillospringsresidentsreturnhomeafterdamagingfloods": [
       1,
+      "2026-12-18"
+    ],
+    "forestargroupstockhits52weeklowat1995": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarearningsexplained3thingsthatmatterforlenstock": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarhighlightsrealestatemarketwoes": [
+      1,
+      "2026-12-18"
+    ],
+    "form4lgihomesstevenrandalsmithdirectorfor15december": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarmissesbadlyandguidesmarginsdownto11": [
+      1,
+      "2026-12-18"
+    ],
+    "housingmarketforecast2027lennarearningsrevealgrowingpressure": [
+      1,
+      "2026-12-18"
+    ],
+    "lennaracquirescashmancenterinlasvegas": [
+      1,
+      "2026-12-18"
+    ],
+    "lgihomesdirectorvahradianisawarded4665shares": [
+      0,
+      "2026-12-18"
+    ],
+    "homeequitysoutherncaliforniaequitymillionairesreach540000how": [
+      1,
+      "2026-12-18"
+    ],
+    "rivcohomesalesdropbydoubledigitsasstatehits2020low": [
+      1,
+      "2026-12-18"
+    ],
+    "keycrewmediapartnerswithfrontgaterealestatesjeffbiebuycktoco": [
+      0,
+      "2026-12-18"
+    ],
+    "keycrewmediatapsfrontgaterealestatesjeffbiebuyckanddanaolmes": [
+      0,
+      "2026-12-18"
+    ],
+    "cityreluctantlymovesforwardwithnewaffordablehousingproject": [
+      1,
+      "2026-12-18"
+    ],
+    "bostons28maffordablehousingfundingroundexplained": [
+      0,
+      "2026-12-18"
+    ],
+    "southpasadenalotboughtforaffordablehousingproject": [
+      1,
+      "2026-12-18"
+    ],
+    "millburnstheleonopensaffordablelotteryfor30unitsrentsstartat": [
+      0,
+      "2026-12-18"
+    ],
+    "greensborohighpointnamedhottestushousingmarkettowatchin2027": [
+      0,
+      "2026-12-18"
+    ],
+    "clarkcountyopensapplicationsfor30affordablehomesatrebeccapla": [
+      0,
       "2026-12-18"
     ]
   },
