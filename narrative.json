@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-17",
-  "fail_count": 3,
+  "checked": "2026-12-18",
+  "fail_count": 4,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2440,7 +2440,7 @@
   "x_since": {
     "LEN": "2133215575136514187",
     "PHM": "2083285617983545601",
-    "TOL": "2133366654314938765",
+    "TOL": "2133713957294948770",
     "KBH": "2132511974462239056",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2450,11 +2450,11 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2133347947593060458",
+    "richmond": "2133634616263151660",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2133202748564775040",
-    "blackstone": "2133246031034773562",
+    "apollo": "2133583245568602429",
+    "blackstone": "2133547778102215066",
     "bam": "2132863268800676228",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -2462,17 +2462,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-17",
-    "brookfield": "2026-12-17",
-    "olson": "2026-12-17",
-    "risewell": "2026-12-17",
-    "rmv": "2026-12-17",
-    "MRP": "2026-12-17",
-    "FOR": "2026-12-17",
-    "FPH": "2026-12-17",
-    "varde": "2026-12-17",
-    "kennedy": "2026-12-17",
-    "walton": "2026-12-17"
+    "taylor": "2026-12-18",
+    "brookfield": "2026-12-18",
+    "olson": "2026-12-18",
+    "risewell": "2026-12-18",
+    "rmv": "2026-12-18",
+    "MRP": "2026-12-18",
+    "FOR": "2026-12-18",
+    "FPH": "2026-12-18",
+    "varde": "2026-12-18",
+    "kennedy": "2026-12-18",
+    "walton": "2026-12-18"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -6894,6 +6894,238 @@
     "2027pressureshomebuilderstomodernizewhilecuttingcosts": [
       1,
       "2026-12-17"
+    ],
+    "millrosepropertiesnysemrpstockpricedown3hereswhathappened": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarsvolumestrategyhitsamarketitcannolongerpush": [
+      1,
+      "2026-12-18"
+    ],
+    "millrosepropertiesincmrpinvestigationbronsteingewirtz": [
+      0,
+      "2026-12-18"
+    ],
+    "importantnoticetolongtermshareholdersofmillrosepropertiesinc": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarexpandshousingcommunitiesamidrisingmortgagerates": [
+      0,
+      "2026-12-18"
+    ],
+    "thehousing100aguidetoamericashousingindustrynysearcahomz": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarcloses36mbuyoflasvegasscashmancenterfor1200homeproject": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarraises600mextendsrevolverto2031": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarissignalingatoughersellingseasonhereiswhatchanged": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarcfosaysadjustableratemortgagesdingedearnings": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarsq4profitcontractsasweakmarketsqueezesmargins": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarstockat65buyaftera97profitdrop": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarlenstockcouldbe26abovefairvalueashousingmarketpressure": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarq4printdisappointsanalystblameslandbankingstrategy": [
+      1,
+      "2026-12-18"
+    ],
+    "sp500premarketmoversmodernaleadsgainerslennarleadslosers": [
+      0,
+      "2026-12-18"
+    ],
+    "pultegroupopensnewamenitycenteratcarolinariversideinbelmontn": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarq4profitplummetsadjustedresults": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarlenq42026earningscalltranscript": [
+      1,
+      "2026-12-18"
+    ],
+    "warrenbuffettsuccessorincreasedlennarstockbetthemovemayhaveb": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarforecasts70000homedeliveriesin2027ashousingmarketdownt": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarcorporationq42026earningscallsummary": [
+      1,
+      "2026-12-18"
+    ],
+    "whatlennarlensaidonitsq4earningscall": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarpostsdownbeatq4resultsjoinsmillerknollt1energyandother": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarq42026earningscallislive": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarplans10fewerhomedeliveriesin2027asusmortgageratesholda": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarreleasesq42026financialresults": [
+      1,
+      "2026-12-18"
+    ],
+    "lennarstocksfall533asordersdrop20andmarginguidesinksto11": [
+      1,
+      "2026-12-18"
+    ],
+    "drhortonstockhits52weeklowat12879": [
+      0,
+      "2026-12-18"
+    ],
+    "istollbrotherstolabuyaswallstreetanalystslookoptimistic": [
+      0,
+      "2026-12-18"
+    ],
+    "lennarprofitplunges97ashomebuilderconfidencehits15yearlow": [
+      1,
+      "2026-12-18"
+    ],
+    "thehousingmarketjustflashedawarningnotseensince2011islennars": [
+      0,
+      "2026-12-18"
+    ],
+    "kbhomekbhq42026previewepsest121reportsdecember22": [
+      0,
+      "2026-12-18"
+    ],
+    "gearupforkbhomekbhq4earningswallstreetestimatesforkeymetrics": [
+      0,
+      "2026-12-18"
+    ],
+    "lgihomesdirectorsmithisawarded4665shares": [
+      0,
+      "2026-12-18"
+    ],
+    "analystsaremorebearishontollbrothersincnysetolthantheyusedto": [
+      0,
+      "2026-12-18"
+    ],
+    "southerncaliforniahomethatbelongedtodrakeandmatthewstaffords": [
+      0,
+      "2026-12-18"
+    ],
+    "californiahomesalesfalltolowestlevelsincemay2020carreports": [
+      1,
+      "2026-12-18"
+    ],
+    "ussinglefamilyhousingstartsdiveto612yearlowinnovember": [
+      1,
+      "2026-12-18"
+    ],
+    "housingslumpcompoundschemicalmakerswoesaswardrivencostssquee": [
+      0,
+      "2026-12-18"
+    ],
+    "ushousingstartsslumpashighmortgagerateshinderdemand": [
+      1,
+      "2026-12-18"
+    ],
+    "whynationaleconomicforecastsfailhomebuildersinlocalmarkets": [
+      1,
+      "2026-12-18"
+    ],
+    "riversidecountyhomesalesdropbydoubledigitsasstatehits2020low": [
+      1,
+      "2026-12-18"
+    ],
+    "levikushnirjoinsmeridiangroupsseniorshousingandhealthcaretea": [
+      0,
+      "2026-12-18"
+    ],
+    "lazersons2027housingpredictionspriceswillfallrateswillrise": [
+      1,
+      "2026-12-18"
+    ],
+    "mondaypropertiesledjvsecures157mforstamfordredevelopment": [
+      0,
+      "2026-12-18"
+    ],
+    "sanbernardinocommunitycollegedistrictdevelopingstudentandwor": [
+      1,
+      "2026-12-18"
+    ],
+    "buncombecountyapprovescoxeavenuehousingprojectbutsizestillup": [
+      0,
+      "2026-12-18"
+    ],
+    "lodicommonsseniorhousinggets2mhealthnetgrant": [
+      0,
+      "2026-12-18"
+    ],
+    "baltimoremovestooverhaulhousingdepartmentafterassessment": [
+      0,
+      "2026-12-18"
+    ],
+    "utahleaderssignhousingcompacttoboostaffordability": [
+      0,
+      "2026-12-18"
+    ],
+    "millburnaffordablehousinglotterytheleons30units": [
+      0,
+      "2026-12-18"
+    ],
+    "greensborohighpointnamedtop2027housinghotspot": [
+      0,
+      "2026-12-18"
+    ],
+    "barringtonweighsbiggertifzonetosaveurbanstreetsdowntownhousi": [
+      0,
+      "2026-12-18"
+    ],
+    "newcarlisleclearspathforpreliminaryhousingplat": [
+      0,
+      "2026-12-18"
+    ],
+    "emilieeasthousingproposalcallsfor365lots": [
+      0,
+      "2026-12-18"
+    ],
+    "camarilloresidentsreturntoflooddamagedhomeswhatcomesnext": [
+      1,
+      "2026-12-18"
+    ],
+    "occhurchleaderaccusedofspendingnearly2mindonationsonluxuryho": [
+      0,
+      "2026-12-18"
+    ],
+    "seecamarillospringsresidentsreturnhomeafterdamagingfloods": [
+      1,
+      "2026-12-18"
     ]
   },
   "calls": {
@@ -6903,43 +7135,44 @@
       "acc": "0001628280-26-079770",
       "filed": "2026-12-16",
       "release_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/len-20261216.htm",
-      "transcript_url": null,
-      "transcript_source": null,
-      "source": "release",
+      "transcript_url": "https://finance.yahoo.com/real-estate/articles/lennar-len-q4-2026-earnings-222850563.html",
+      "transcript_source": "finance.yahoo.com",
+      "source": "call",
       "period": "Q4 FY2026",
-      "headline": "Management said the housing market worsened on higher rates and weak confidence, and it is guiding cautiously for 2027 with first quarter margins near 11%.",
+      "headline": "The market weakened faster than expected, so Lennar missed guidance on orders and margin, but management is sticking with its volume-focused, land-light strategy.",
       "west": "",
       "points": [
         {
           "topic": "demand",
-          "text": "Reported Q4 new orders fell 20% to 15,954 homes and deliveries fell 16% to 19,448. Management said both retail buyers and single-family-for-rent and build-to-rent purchasers slowed their decisions."
+          "text": "Management said the market weakened faster than expected. Orders fell 20% year over year to 15,954, below guidance of 19,500 to 20,500, and deliveries of 19,448 missed the 22,000 to 23,000 range."
         },
         {
           "topic": "rates",
-          "text": "Management said average mortgage rates rose meaningfully during the quarter, and buyer confidence eroded on rates, inflation and the midterm election. It said it is focused on building at a cost that meets demand at affordable prices."
-        },
-        {
-          "topic": "margins_costs",
-          "text": "Reported Q4 gross margin was 12.2%, or 14.4% before $163 million of impairments, versus 17.0% a year ago. Management cited lower revenue per square foot and higher land costs, partly offset by lower construction costs."
+          "text": "Management said mortgage rates ended the quarter near 7.2%, up from 6.22% a year ago. Owning the median home takes about 44% of income versus a 30% benchmark, a gap incentives cannot bridge."
         },
         {
           "topic": "pricing",
-          "text": "For the full year, management said it cut construction cost per square foot about 6%, shortened cycle time to 120 days from 130, and held incentives to 12.9% of revenues. Q4 average price was $378,000."
+          "text": "Incentives were 12.8% of revenue, up from 12% last quarter, and broker participation rose to 68% of sales. Management said incentives hit their limit; sales pace was 3.1 per community per month."
+        },
+        {
+          "topic": "margins_costs",
+          "text": "Gross margin was 12.2%, or 14.4% before $163 million of impairments, versus 15.5% to 16% guided. Management blamed slower homesite takedowns raising land cost. Cycle time averaged 120 days, up from 116 last quarter."
         },
         {
           "topic": "land",
-          "text": "Management said it controls 97% of its 488,000 homesites through options and pending purchase contracts. It said slower volume means lots are held longer, which raised land costs, lowered margins and contributed to impairments."
+          "text": "Management said Lennar owns about 13,600 homesites and controls about 475,000 through options. Land bank commitments cover about 267,000 homesites, roughly $27 billion. Deposits and pre-acquisition costs were flat at $7.3 billion."
         },
         {
-          "topic": "capital",
-          "text": "Reported year-end homebuilding cash was $1.3 billion, with no revolver borrowings and homebuilding debt to total capital of 16.6%. Fiscal 2026 shareholder returns were $1.4 billion: $940 million of buybacks and $484 million of dividends."
+          "topic": "land",
+          "text": "Management said land prices have not capitulated, but sellers are offering better terms. New deals are underwritten to slower absorption and a 20% normalized margin. Management is negotiating with sellers rather than walking away."
         },
         {
           "topic": "guidance",
-          "text": "Management said it will give very limited guidance given uncertainty. It expects Q1 FY2027 orders near 16,000, deliveries near 15,500, gross margin near 11%, average price near $350,000, and about 70,000 deliveries for 2027."
+          "text": "Management guided Q1 to about 16,000 orders, 15,500 deliveries, a $350,000 average price, 11% gross margin and 11% SG&A, and about 70,000 deliveries for 2027. The CEO said the market remains quiet."
         }
       ],
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18",
+      "upgraded": true
     },
     "PHM": {
       "ticker": "PHM",
