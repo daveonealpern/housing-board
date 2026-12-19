@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-19",
   "source": "auto",
   "covered": {
     "DHI": "2026-09-30",
     "LEN": "2026-08-31",
     "PHM": "2026-09-30",
     "KBH": "2026-08-31",
-    "TOL": "2026-07-31",
+    "TOL": "2026-10-31",
     "NVR": "2026-09-30",
     "MTH": "2026-09-30",
     "CCS": "2026-09-30",
     "LGIH": "2026-09-30",
     "MHO": "2026-09-30"
   },
-  "headline": "Lennar's November quarter margin fell to 12.2% as option-held land raised costs and impairments reached $163 million.",
+  "headline": "Toll's fiscal 2026 margin fell to 23.7% as incentives rose and fourth-quarter orders dropped 15%.",
   "national": [
-    "Lennar reported its fiscal fourth quarter, ended November 30, 2026, in an earnings release filed December 16, 2026. It delivered 19,448 homes, down 16% from the year-earlier quarter. Net orders were 15,954, down 20%. Orders ran well below deliveries. Backlog at November 30 was 13,363 homes with a dollar value of $4.7 billion, about $355,000 per home.",
-    "Gross margin was 12.2% on a GAAP basis and 14.4% adjusted. Lennar said margin fell mainly on lower revenue per square foot and higher land costs. Lower construction costs offset part of the drop. Incentives were 12.9% of revenues for fiscal 2026, held below the fiscal 2025 level. For comparison, Toll's home sales margin for its October quarter was 23.0% GAAP, so Lennar sits at the low end of the builders tracked.",
-    "Lennar had 1,778 active communities at November 30, 2026, against 1,708 a year earlier. It is adding communities while orders fall. The release data gives no cancellation rate for Lennar and no comment on mortgage rates or resale competition.",
-    "Lennar guides to about 16,000 orders, 15,500 deliveries and a gross margin near 11% for the first quarter of fiscal 2027. It plans about 70,000 deliveries for all of fiscal 2027. It gave very limited guidance because of uncertain market conditions. The guided margin is below the November quarter's 12.2%."
+    "Toll Brothers filed its annual report for the fiscal year ended October 31, 2026. It delivered 10,484 homes, down 7%. The filing does not state a standalone fourth-quarter delivery figure. Net contracts for fiscal 2026 were 9,862 homes, down 1%, worth $9.81 billion, flat in dollars.",
+    "The fourth quarter, ended October 31, 2026, was much weaker. Net contracts were 2,217, down 15%, and $2.11 billion, down 16%. Management cites a meaningful slowdown in that quarter. It calls near-term demand trends uncertain but stays positive on the longer-term outlook for new homes.",
+    "Home sales gross margin was 23.7% for fiscal 2026, against 25.6% for fiscal 2025. No adjusted figure is given. Home sales cost of revenues rose to 76.3% of revenues from 74.4%. The filing blames higher incentives, mainly on finished spec inventory, and higher impairments. It says it is raising incentives to balance price and margin with pace. It gives no incentive percentage or dollar figure and no cancellation rate.",
+    "Backlog at October 31, 2026 was 4,097 homes worth $4.81 billion, against 4,647 homes and $5.49 billion a year earlier. That is a drop of about 12% in both homes and dollars. About 99% of backlog is expected to deliver in fiscal 2027. Selling communities rose to 488 from 446. For comparison, Lennar's GAAP gross margin for its November 2026 quarter was 12.2%, so Toll sits far above it."
   ],
   "metrics": [
     {
@@ -125,19 +125,6 @@
       "incentives": "rising in most segments"
     },
     {
-      "ticker": "TOL",
-      "name": "Toll Brothers, Inc.",
-      "quarter": "Oct 2026",
-      "deliveries": "3,432 (-0.3% YoY)",
-      "orders": "2,217 units, $2.11 billion (-14.7% YoY units; value down from $2.53 billion)",
-      "margin": "23.0% (25.3% adj)",
-      "cancels": "8.4% of signed contracts in the quarter (3.8% of beginning-quarter backlog)",
-      "lots_owned": "30,465 (approximately 30,500, about 41% of lots owned and optioned)",
-      "lots_optioned": "43,440 optioned (approximately 73,900 owned and optioned in total)",
-      "communities": "488 selling communities at quarter end (471 prior quarter, 446 a year ago); FY2027 guidance of 8% to 10% community count growth, with period-end count of 480-490 in Q1 and 525-535 for the full year",
-      "incentives": null
-    },
-    {
       "ticker": "LEN",
       "name": "LENNAR CORP /NEW/",
       "quarter": "Nov 2026",
@@ -149,19 +136,32 @@
       "lots_optioned": null,
       "communities": "1,778 active communities at November 30, 2026, vs 1,708 a year earlier",
       "incentives": "12.9% of revenues for fiscal 2026, held below last year's level"
+    },
+    {
+      "ticker": "TOL",
+      "name": "Toll Brothers, Inc.",
+      "quarter": "Oct 2026",
+      "deliveries": "10,484 (-7% YoY), fiscal year ended Oct 31, 2026; the filing does not state a standalone Q4 figure",
+      "orders": "Fiscal 2026: 9,862 net contracts, $9.81B (-1% units, flat in dollars). Q4 (three months ended Oct 31, 2026): 2,217 net contracts, $2.11B (-15% units, -16% dollars)",
+      "margin": "23.7% (fiscal 2026 home sales gross margin, vs 25.6% in fiscal 2025; no adjusted figure given)",
+      "cancels": null,
+      "lots_owned": "30,465 (approximately 30,500) home sites owned",
+      "lots_optioned": "43,440 home sites optioned (approximately 43,400; total controlled 73,905)",
+      "communities": "488 selling communities at Oct 31, 2026, vs 446 at Oct 31, 2025",
+      "incentives": "The filing cites higher incentives, principally on finished spec inventory, and says it is increasing incentives to balance price and margin with pace. No incentive percentage or dollar figure is given."
     }
   ],
   "land": [
-    "Lennar controls 97% of its approximately 488,000 homesites through option agreements and pending purchase contracts rather than owning them. That is a far higher option share than Toll's 59% at October 31, 2026, Pulte's 55% or KB's 40% for the September quarter.",
-    "Lennar tied part of its margin decline to land. Homesites held longer under option agreements raised land costs and contributed to impairments. The fourth quarter included $163 million of inventory impairments, against $48.0M at Toll in its October quarter. The data does not split Lennar's impairments between land and homes in production.",
-    "The data does not report lot walk-aways or abandoned deposits for Lennar. It does not report land prices either. KB abandoned 8,777 lots in its first nine months of fiscal 2026, and Pulte reported land-related charges of $37.5 million in its September quarter. None of the filings tracked reports falling land prices.",
-    "Lennar's planned 70,000 deliveries for fiscal 2027 and its community growth to 1,778 mean it still needs lots. The data shows the cost of holding option lots longer than planned. It does not say how Lennar will respond in negotiations."
+    "Toll controlled 73,905 home sites at October 31, 2026. It owned 30,465 and optioned 43,440, so about 59% were optioned. That compares with Lennar at 97% of about 488,000 homesites at November 30, 2026, Pulte at 55% and KB at 40% for the September quarter.",
+    "Toll says its land supply is adequate to maintain operations for several years. With orders falling and communities rising to 488, that points to a builder with little urgency to add lots. This is a reading of the data, not a statement from the filing.",
+    "Inventory impairments were $109.8 million in fiscal 2026, or 1.0% of home sales revenues, against $65.9 million, or 0.6%, in fiscal 2025. Toll's October quarter accounted for $48.0 million of that total, up from $16.4 million. The filing data does not split impairments between land and homes in production. It reports no lot walk-aways, no abandoned deposits and no land prices.",
+    "For other builders, KB abandoned 8,777 lots in its first nine months of fiscal 2026. Pulte reported land-related charges of $37.5 million in its September quarter. Lennar took $163 million of impairments in its November quarter and tied part of its margin decline to higher land costs on lots held longer under option. None of the filings tracked reports falling land prices."
   ],
   "socal": [
-    "Lennar's filing makes no statement specific to California. Its West segment includes California among its divisions. West fourth quarter deliveries were 4,629 homes at an average sales price of $567,000. West orders were 3,528 homes. The release data gives no West margin, no year-over-year comparison and no state split.",
-    "Orders in the West ran below deliveries in the November quarter, which points to a thinner backlog. The data does not confirm that. For scale, Toll's Pacific segment, which covers California, Oregon and Washington, averaged $1,779,800 per delivery in its October quarter. Lennar's West average is far lower.",
-    "Lennar's West margin for its August quarter was 12.1% against 16.3%, the lowest of its segments. Other western reads come from September-quarter filings. Horton's Southwest region, which includes California, saw cancellations rise to 19% from 15% in fiscal 2026, tied particularly to Las Vegas and Southern California. Century took a $19.1 million impairment in its West segment, which is California and Washington. KB's West Coast segment was the exception, with orders up 8% and backlog value up 22%.",
-    "Tri Pointe reported Homebuilding Southern California as a named segment until Sumitomo Forestry completed its acquisition on May 14, 2026. Tri Pointe is now a private subsidiary, so that disclosure has ended."
+    "Toll's annual report does not break out Southern California. It has a risk factor saying a significant portion of its revenues, inventory and income from operations is concentrated in California. It adds that home sales gross margin in California tends to be higher than the company average. No California margin or share figure is given.",
+    "Toll's Pacific region covers California, Oregon and Washington. For fiscal 2026 it had 1,325 deliveries, down 9%, at an average delivered price of $1,699.3K, up 16%. Net contracts were 1,104, down 9%. Backlog was 300 homes, down 42%. Pre-tax income was $404.8 million, up 1%. The data gives no Pacific margin and no state split, so none of this is a Southern California read.",
+    "Other western reads come from September-quarter filings and Lennar's November quarter. Horton's Southwest region, which includes California, saw cancellations rise to 19% from 15%, tied particularly to Las Vegas and Southern California. Century took a $19.1 million impairment in its West segment, which is California and Washington. KB's West Coast segment was the exception, with orders up 8% and backlog value up 22%. Lennar's West segment delivered 4,629 homes at an average price of $567,000 in its November quarter, with 3,528 orders.",
+    "Tri Pointe reported Homebuilding Southern California as a named segment until Sumitomo Forestry completed its acquisition on May 14, 2026. Tri Pointe became a private subsidiary on that date, so that disclosure ended."
   ],
   "ventura": [
     "No public builder discloses at county level. Ventura appears in none of these filings, including Toll's and Lennar's. Anything county-specific attributed to a builder filing is extrapolation.",
@@ -170,9 +170,9 @@
     "The two items that belong on the radar are regulatory, not corporate. The 2025 California Building Standards Code and local County amendments took effect for all applications submitted on or after January 1, 2026. AB 1308 requires the County to inspect completed residential work of one to ten units within ten business days, with a miss treated as a Housing Accountability Act violation. That second one is real leverage on close-out timing."
   ],
   "takeaway": [
-    "Lennar's data shows that option lots held longer than planned cost it money. They raised land costs and fed impairments. A seller should expect Lennar to want flexible takedown schedules and to resist price. The data does not confirm that behavior, so treat it as a reading of the cost pressure.",
-    "Lennar's West average price of $567,000 and its 97% option share mean it buys on terms it can walk from. Nothing in the filing speaks to California alone or to Ventura. Do not read its West numbers onto a Ventura site.",
-    "The September-quarter evidence stands. KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as headline price. With Lennar guiding to an 11% margin in the first quarter of fiscal 2027, anyone holding a PSA with a high-volume builder should expect slower takedowns and pressure on price."
+    "Toll's margin is still high at 23.7%, but it is falling because of incentives on finished spec homes. A builder discounting standing inventory is not short of product. With 30,465 lots owned, 43,440 optioned and several years of supply by its own account, a seller should expect Toll to be selective and slow to commit to new land. That is an inference from the data.",
+    "Toll's Pacific numbers cover three states and a price point near $1.7 million. They say nothing on Ventura. Do not read them onto a Ventura site. The same applies to Lennar's West average of $567,000.",
+    "The September-quarter evidence stands. KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as headline price. With Lennar guiding to an 11% margin for the first quarter of fiscal 2027, anyone holding a PSA with a high-volume builder should expect slower takedowns and pressure on price."
   ],
   "metric_history": {
     "DHI": [
@@ -277,13 +277,13 @@
       },
       {
         "quarter": "2026-10-31",
-        "source": "earnings release",
-        "deliveries_units": 3432,
-        "deliveries_yoy_pct": -0.3,
-        "orders_units": 2217,
-        "orders_yoy_pct": -14.7,
-        "margin_pct": 23.0,
-        "cancel_rate_pct": 8.4
+        "source": "10-K",
+        "deliveries_units": 10484,
+        "deliveries_yoy_pct": -7,
+        "orders_units": 9862,
+        "orders_yoy_pct": -1,
+        "margin_pct": 23.7,
+        "cancel_rate_pct": null
       }
     ],
     "MHO": [
@@ -345,6 +345,14 @@
   "app": {
     "signals": [
       {
+        "value": "$109.8M",
+        "text": "Toll inventory impairments in fiscal 2026, up from $65.9M"
+      },
+      {
+        "value": "59%",
+        "text": "of Toll's 73,905 controlled home sites are optioned, not owned"
+      },
+      {
         "value": "$163M",
         "text": "Lennar inventory impairments in its November quarter"
       },
@@ -353,16 +361,8 @@
         "text": "of Lennar's about 488,000 homesites held under options or pending contracts"
       },
       {
-        "value": "12.9%",
-        "text": "Lennar incentives as a share of revenues for fiscal 2026"
-      },
-      {
         "value": "8,777",
         "text": "optioned lots KB Home abandoned in the first nine months of fiscal 2026"
-      },
-      {
-        "value": "$48.0M",
-        "text": "Toll inventory impairments in its October quarter, up from $16.4M"
       }
     ],
     "west": [
@@ -374,9 +374,9 @@
       },
       {
         "name": "Toll Brothers \u00b7 Pacific",
-        "stat": "235 orders",
+        "stat": "1,104 orders",
         "tone": "worse",
-        "text": "Down from 285; backlog fell to 300 homes from 521. No California-specific statement."
+        "text": "Down 9% in fiscal 2026; backlog 300 homes, down 42%. Pre-tax income $404.8M, up 1%. No California split."
       },
       {
         "name": "D.R. Horton \u00b7 Southwest",
@@ -430,7 +430,7 @@
       },
       {
         "label": "Toll pace",
-        "text": "Toll's orders fell 14.7% in the October quarter, yet it guides to 8% to 10% community growth in fiscal 2027."
+        "text": "Toll's orders fell 15% in its October quarter and backlog fell to 4,097 homes. Communities still rose to 488 from 446, and its October-quarter release guided to 8% to 10% community growth in fiscal 2027."
       },
       {
         "label": "Lennar guide",
@@ -444,7 +444,7 @@
       },
       {
         "who": "Toll",
-        "text": "The October-quarter release gives no build cost or cycle time. Impairments were $48.0M against $16.4M; interest was 1.0% of revenues against 1.1%."
+        "text": "The fiscal 2026 annual report gives no build cost figure and no cycle time number, only faster cycles than fiscal 2025. Cost of revenues rose to 76.3% of revenues from 74.4%."
       },
       {
         "who": "Century, KB, Meritage",
@@ -455,8 +455,8 @@
         "text": "Lot costs and incentives were the main margin drag in the September quarter. Horton's average cost per home closed rose while its price fell 2%."
       }
     ],
-    "cost_summary": "Lennar cut construction cost per square foot about 6% in fiscal 2026, but higher land costs and lower revenue per square foot pushed its November-quarter margin to 12.2%. Toll gives no build cost or cycle time for its October quarter.",
-    "macro_note": "Lennar's data carries no rate comment and gave very limited guidance for fiscal 2027 on uncertain market conditions, while the nine September-quarter filers tied weaker demand to mortgage rates near 7%.",
+    "cost_summary": "Lennar cut construction cost per square foot about 6% in fiscal 2026, yet its November-quarter margin was 12.2% on higher land costs and lower revenue per square foot. Toll gives no build cost figure; its margin fell to 23.7% on incentives and $109.8M of impairments.",
+    "macro_note": "Toll calls near-term demand uncertain after a meaningful slowdown in its October quarter and gives no rate comment, while the nine September-quarter filers tied weaker demand to mortgage rates near 7%.",
     "next_filings": [
       {
         "name": "KB Home annual report",
@@ -469,8 +469,8 @@
     ]
   },
   "construction": {
-    "as_of": "2026-12-17",
-    "summary": "Lennar lowered construction cost per square foot by about 6% for fiscal 2026 and cut cycle time to 120 days from 130. It saw a small uptick in both building costs and cycle time in the fourth quarter as immigration enforcement became more prevalent. Lennar said its gross margin fell mainly on lower revenue per square foot and higher land costs, with lower construction costs offsetting part of the drop. The fourth quarter included $163 million of inventory impairments.",
+    "as_of": "2026-12-19",
+    "summary": "Toll's annual report gives no build cost figure. It says construction cycle times were faster in fiscal 2026 than in fiscal 2025, with no number, and that build-to-order homes generally take nine to twelve months. Toll's home sales cost of revenues rose to 76.3% of revenues from 74.4%, driven by higher incentives and impairments of $109.8M against $65.9M. For contrast, Lennar cut cost per square foot about 6% in fiscal 2026 and cycle time was 120 days from 130.",
     "market": [
       {
         "label": "Residential construction inputs",
@@ -568,10 +568,10 @@
         "name": "Toll Brothers",
         "period": "Oct 2026 qtr",
         "build_cost": "Not quantified.",
-        "cycle_time": "Faster, per the 10-Q",
-        "drivers": "The release does not give an explicit attribution for the margin decline; the figures show higher inventory impairments in home sales cost of revenues ($48.0M vs $16.4M), and interest in home sales cost of revenues was 1.0% of revenues vs 1.1%.",
-        "margin": "Home sales gross margin 23.0% GAAP; adjusted (excludes interest and inventory write-downs) 25.3%",
-        "source": "Earnings release for the quarter ending 2026-10-31"
+        "cycle_time": "The filing cites faster construction cycle times in fiscal 2026 than in fiscal 2025, with no figure given. It says build-to-order homes generally require nine to twelve months to complete.",
+        "drivers": "Home sales cost of revenues rose to 76.3% of revenues from 74.4%, primarily due to higher incentives, principally on finished spec inventory, and higher inventory impairment charges ($109.8M, 1.0% of home sales revenues, vs $65.9M, 0.6%).",
+        "margin": "23.7% (fiscal 2026 home sales gross margin, vs 25.6% in fiscal 2025; no adjusted figure given)",
+        "source": "Filing for period ending 2026-10-31"
       },
       {
         "ticker": "NVR",
