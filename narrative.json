@@ -902,7 +902,13 @@
     "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
     "https://www.housingwire.com/articles/real-estate-business-roundup/",
     "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
-    "https://www.housingwire.com/articles/california-private-listings-warning/"
+    "https://www.housingwire.com/articles/california-private-listings-warning/",
+    "market:Public builder share prices:2026-12-18",
+    "market:Land banker share prices:2026-12-18",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZEppRm5xTjEyQk9fa1ZUeHNjVS01VHlrWHIyRV9FTUZIUzYzcUU1MFQxUUZYcFV2U3Rib0hDNDdOQjV2WEMtQnpmS1FiMlQwaTdFVWR1dGVFZUNpbEJiUGdPaGI3YU52UHAtT1d1SHNyamtQSDJwOUVyaG1PVjNrMV9zUVVwQWNLMGdLNTV6S045a0UxUDRVZTlNVlI5WjEtMXFJbk13?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGtiNHR4a0hQOEdNSVZYRHlkWndnSGxpU0NWNzBKNzcwYVZKYmcxVEZ5UzBfQV9fT2dUS1NiMHpjeXczb3VrYnFMN083NFd2YWpHajk3VHR2QzN6T01URUg2T1c0NkJtOFh3Rk1LMW5pZFprRnB3OVBSOGd1V2xvUTE0N1RjRnVGRE4xN2g3cWhYczdKR2lOT3RMMHNDaTZDOVliblBYeUFacHVl0gHAAUFVX3lxTE15SnJpdlgwbk1Ic1pOZHlvRDBNdk5IXzZVZzNnLTZyZ1ZzN1l6dnNzazgwZzZ6TFo0YXNBa3BTczVJRWJaOUx0bXhnTjR1WDRrcWhVOUZjVWZmdFEteUZQRGhBNjlZRldoV0tEY0EtczZNSlpmVlpIdGw0NndjVUNtMUdxVXFuRklHbDBFc0VvdGk3Qk1EZUtfTURYTWJyYWhzdnVUR2dVVUs5SExlS0VrSHVxUEJmcEpSVGp2b0RzTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkZhR0RKZHJ2M2VFTFFnQ2xiRjlOVlozNm5ITmplNlgzNWdRQ1dja3dnZmRyN3JRVHVVNGJfZ01tOE9ScmlMV0Z2MWxRaTdkbXBrRVVfa1ZzT3JfNnBrdEhfbnRqMm1rQ19YTkNzb29YdWhlTThuZHFPYm5pZVNKSHJZeWpTdkYtcXpScmhWUVNZblZoX1hfSGtCSmNJbHlOZ0FyenJPTV83d3lqY3R0NzJidllMRVgwYmlPT1Z6bw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUlJWFdtWUoyd0RoYVF6dnpINnI2MnNWeFlfM0c3WUlzMm9PejlKOW1LRFhlUWR0NThabDFUVHVuY1JkY3FOWXYzdXlSYlhmWDc4cFlYUFU2SHhqSEw0UDJyY1hiRV9TdEZlaHl5N3UwTXBoUWpHZkppUlI1aVBIS1ZubWVvb1IzNk5wTUQyYk1zWkFKUVltNGR4NXF3M1JKMzNKNFMydm9XNlpnc3FUdmlDSUJjeldl?oc=5"
   ],
   "brief_as_of": "2026-12-19",
   "marks": {
@@ -1097,15 +1103,15 @@
     "MRP": 22.26,
     "FOR": 19.32,
     "FPH": 4.03,
-    "LBR=F": 523.0,
-    "HRC=F": 1464.0,
-    "HG=F": 5.466,
-    "ALI=F": 2817.25,
-    "CL=F": 81.05,
-    "HO=F": 3.3539,
+    "LBR=F": 524.0,
+    "HRC=F": 1470.0,
+    "HG=F": 5.45,
+    "ALI=F": 2814.0,
+    "CL=F": 80.69,
+    "HO=F": 3.3354,
     "NG=F": 3.571
   },
-  "next_id": 893,
+  "next_id": 899,
   "since": "2026-12-18",
   "as_of": "2026-12-19",
   "headline": "Toll's 10-K shows its margin fell to 23.7% on incentives and it holds years of lots, so expect it to stay selective on land.",
@@ -7696,6 +7702,30 @@
     ],
     "sheahomeswesleychapel795acreunioncountyproject": [
       0,
+      "2026-12-19"
+    ],
+    "drhortonsubsidiarypurchasesnorthjacksonvilleland": [
+      1,
+      "2026-12-19"
+    ],
+    "pultegroupincstockunderperformsfridaywhencomparedtocompetito": [
+      0,
+      "2026-12-19"
+    ],
+    "form4lgihomesbryanchristophersansburydirectorfor15december": [
+      0,
+      "2026-12-19"
+    ],
+    "lennarlenstockgetsfairvaluetrimasanalystscutgrowthoutlook": [
+      0,
+      "2026-12-19"
+    ],
+    "charlottehousingpermitssink17assinglefamilypermitsfall235hea": [
+      0,
+      "2026-12-19"
+    ],
+    "santamonicacouncilnarrowsaffordablehousingprogramsplits43tom": [
+      1,
       "2026-12-19"
     ]
   },
