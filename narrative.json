@@ -920,7 +920,9 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQndXaGZCakFScUJ1aWpRSmRIR0hhOV9UUXowR0twalVqMUNfWEJIa1FXWWUtQ3hiaE5TQXFSbG1FQndrZkxrTDZZZ1NFbDcxaE1QVWJRdVB0eW1KdW5JMUZsZ1MwMkduX2pDNnItdnpGYkZySXIySFptVzFJSVhiLXZrbkw3cFpiSk11cUZPb0ZLdlY1S2NCTkk4YThqMmd0VzllV2hkZw?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclFrbmJ3NHkwZ2hFU3JsVDlOM0xBLWwtY1pVT1FHclBJaWZvTXVIeHkzaEh6MUxTQ2ZRbFZIT1BBR1FPRmpYSHVIY2IwNE1RN0ZMN3R4SWkwcWNYQl9VZjRuQm00NTdlSnRUdGVPc3RVQXhwWWx6aV9jMXZkVHFYb3VRcjlEaktpTnMyeW91RWdjcDNhY1R5QkphT01mWTJQVUxRN0dBQVR0eFRDTnk3LUU0SXJJQQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pPM0tGREt5S25MU2JWcGo1VC1ucHh2eXF1YmVIS2UtMm5ySm9PMS1wakxtSTV3UW5mVU5XNjFlQlZyd1U2elJETDBnR19yXy1KOVNzU3RKTHh2dWpZQi1fdURReEszRmh2SG5XQ1dfa0I0M2JwQThDOFU4N05tYmh4YTVFV3F3NzZ4YlZESE0tYVZsTVE1elZ1UWR3MW9J?oc=5",
-    "https://www.housingwire.com/articles/2026-10-year-yield/"
+    "https://www.housingwire.com/articles/2026-10-year-yield/",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk1Ld19UOFhITHRqNEJtRnRjb3ZMQlEwOUduV0Z6VGV3by1BQlZySzRWT1ljaU5oT3FuNjVwU3VYLU9KYjF3b0dvMEdCR1l1ZG9zTV9sOVA3Q0tvYUJxMkdxdDhiSzI0b0JVTFU4SUxlWVpFWHVwa2R5YWoyX3B3OVp5UnNXekV4Yk5kLVNULU1WMGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVM5OXQzbHF1b3EyY2hrRFlvMWNHTE5BWXN6Z3pMUHQ5RWxadUY1b3QxdkJlRkl6VVU1RmF2aWhQaktSd3JDYk9OVU9RWmF1aG5WcUJEWmduNms2dGZidDZWeGtwNFZuSFZ4anBreEx4NnpJQm5scVNYWlluTFdPZkN4MnV2RVAwY18wOFJsaE1TNGRpU1lVb0NWeVlaZDFqVzB3N2toQUkzc24xaFY1OGdqX2Z1aHdCMk9MeWZuMV9vWjTSAcgBQVVfeXFMTkh3VWNtMGQ5WnRMMy1TVUhFX3AyM2JrYUxaVVNCQ3Y2THN2Q2ZFOF82UHBKcWlNXzJCM3BOcTVWQjZyYkh2SlVseWl3RVYxNVRGUzRmbG5VQlVyWElqTW03a0NyczVQOTlSQzR5aERwTnh2dFZyMzhpOExTR0VfeEdVc1pITXlILThCNTJlMVNaX0NtRXJWTUdSUHB4SHJBbE03WVFsd0xIRXZCNFJDQnV3YmJVX3ctYWJGY05iMU9waEpMWlJqOHk?oc=5"
   ],
   "brief_as_of": "2026-12-19",
   "marks": {
@@ -1123,10 +1125,10 @@
     "HO=F": 3.3354,
     "NG=F": 3.571
   },
-  "next_id": 911,
+  "next_id": 913,
   "since": "2026-12-19",
-  "as_of": "2026-12-19",
-  "headline": "Pasadena Now reported Dec 18 that Los Angeles County home sales fell by double digits as California hit its 2020 low, extending Southern California softness.",
+  "as_of": "2026-12-20",
+  "headline": "Yahoo Finance reported Dec 18 that Lennar's Las Vegas Cashman Center deal covers 50 acres and 1,000 homes, not the 1,200 earlier reported.",
   "sections": {
     "national": [
       "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 homes and deliveries fell 16% to 19,448 [815]. Both missed the guidance this narrative cited on Nov 23: orders of 19,500 to 20,500 and deliveries of 22,000 to 23,000 [816]. Gross margin was 12.2%, or 14.4% before $163 million of impairments, against the 15.5% to 16.0% guided [815][816]. CEO Economy reported Dec 18 that quarterly profit sank to $14 million from $490 million [852]. Lennar's management said the market weakened faster than expected and incentives rose to 12.8% of revenue from 12% [816]. It guided the first quarter to about 16,000 orders, an 11% gross margin and a $350,000 average price, and about 70,000 deliveries for 2027 [816].",
@@ -1137,7 +1139,7 @@
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
       "Toll's Pacific segment (California, Oregon, Washington) saw contracts fall to 235 homes from 285 and backlog to 300 from 521 [468]. A Dec 11 brief puts Toll's Pacific average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020 [832][854]. Hoodline dated that low to November on Dec 18 [885]. Patch and NBC Palm Springs reported Dec 18 that San Diego and Riverside County sales fell by double digits, with no figures in the headlines [881][882][830]. Pasadena Now reported Dec 18 that Los Angeles County sales also fell by double digits as the state hit its 2020 low [901].",
-      "On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California [630]. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. Forbes reported Dec 17 that builders have cut prices but land sellers have not, and that something has to give [855]. Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid a lawsuit by the attorney general [902]. The headline names no city or builder, so timing is unknown. Dealroom reported Dec 18 that Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project [819]. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. A C.A.R.-backed group sued Los Angeles on Dec 10 [592][650][750]. PG&E's $2 billion spending cut threatens California housing projects [749]."
+      "On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California [630]. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. Forbes reported Dec 17 that builders have cut prices but land sellers have not, and that something has to give [855]. Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid a lawsuit by the attorney general [902]. The headline names no city or builder, so timing is unknown. Dealroom reported Dec 18 that Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project [819]. Yahoo Finance reported the same day that Lennar acquired the 50-acre site for 1,000 homes [911]. The two reports differ by 200 homes, and the Yahoo headline gives no price, so the unit count is unsettled. Either way it is a Nevada deal, not a California one. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. A C.A.R.-backed group sued Los Angeles on Dec 10 [592][650][750]. PG&E's $2 billion spending cut threatens California housing projects [749]."
     ],
     "ventura": [
       "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
@@ -1147,25 +1149,25 @@
   },
   "changes": [
     {
-      "text": "Pasadena Now reported Dec 18 that Los Angeles County home sales fell by double digits as California hit its 2020 low, adding the largest Southern California market to the San Diego and Riverside declines.",
+      "text": "Yahoo Finance reported Dec 18 that Lennar bought the 50-acre Cashman Center in Las Vegas for 1,000 homes, against the 1,200 homes in the earlier Dealroom report.",
       "refs": [
-        901
-      ]
-    },
-    {
-      "text": "Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid the attorney general's lawsuit, though the headline names no city, builder or timing.",
-      "refs": [
-        902
-      ]
-    },
-    {
-      "text": "TradingView reported Dec 19 that Toll Brothers' net income fell 16%, adding to the margin pressure shown in its 10-K.",
-      "refs": [
-        899
+        911,
+        819
       ]
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "claim_id": "c53",
+      "earlier": "The Dec 19 edition said Dealroom (Dec 18) reported Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project.",
+      "now": "Yahoo Finance (Dec 18) reports Lennar acquired the 50-acre site for a 1,000-unit project, and its headline gives no price.",
+      "why": "Two same-day reports give different unit counts, so the project size is unsettled; the Nevada location, and so the read that it is not a California signal, is unchanged.",
+      "refs": [
+        911,
+        819
+      ]
+    }
+  ],
   "claims": [
     {
       "id": "c3",
@@ -1252,10 +1254,10 @@
       "id": "c18",
       "section": "west",
       "text": "Five Point's decision to defer some 2026 land sales (Oct 22) signals that California land sellers will hold out on price rather than sell into a weak market, so expect fewer closed land trades into year end.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-11-24",
-      "updated": "2026-11-24",
-      "note": ""
+      "updated": "2026-12-20",
+      "note": "Folded into c68, which tracks sellers conceding terms and closed trades."
     },
     {
       "id": "c19",
@@ -1312,15 +1314,6 @@
       "note": "Covered by the broader rate claim c48."
     },
     {
-      "id": "c25",
-      "section": "west",
-      "text": "Southern California golf course housing proposals (Yahoo, Nov 24) will draw neighborhood opposition, which adds entitlement time and risk to infill land deals.",
-      "status": "retired",
-      "made": "2026-11-25",
-      "updated": "2026-12-05",
-      "note": "Stale; no new evidence, retired to keep the ledger focused."
-    },
-    {
       "id": "c27",
       "section": "national",
       "text": "New home supply of 8.0 months (October) is still above the roughly six months that has historically preceded builder price cuts, so incentives stay elevated even as October sales rose.",
@@ -1328,15 +1321,6 @@
       "made": "2026-11-30",
       "updated": "2026-11-30",
       "note": ""
-    },
-    {
-      "id": "c28",
-      "section": "west",
-      "text": "San Francisco's October price surge (median up 29% to $2.39 million, Nov 27) is a local exception and should not be read across to Southern California or Ventura, where sales are at multi-year lows.",
-      "status": "retired",
-      "made": "2026-11-30",
-      "updated": "2026-12-05",
-      "note": "Stale; no new San Francisco evidence."
     },
     {
       "id": "c31",
@@ -1355,15 +1339,6 @@
       "made": "2026-12-04",
       "updated": "2026-12-10",
       "note": "Superseded: the 30-year was 7.35% on Dec 9 with the 10-year at 5.01%, and HousingWire expects mortgage costs to stay above 7% after the Fed hike."
-    },
-    {
-      "id": "c33",
-      "section": "ventura",
-      "text": "The Thousand Oaks City Council's new housing plan for a motel site (Dec 3) is worth tracking for unit count, timing and whether it adds market-rate supply.",
-      "status": "retired",
-      "made": "2026-12-04",
-      "updated": "2026-12-05",
-      "note": "Superseded by the Dec 10 Quality Inn purchase vote (new claim)."
     },
     {
       "id": "c34",
@@ -1543,7 +1518,7 @@
       "status": "retired",
       "made": "2026-12-11",
       "updated": "2026-12-15",
-      "note": "Dealroom (Dec 18) reports Lennar closed the $36 million purchase, resolving the buyer."
+      "note": "Dec 18 reports now differ on unit count (1,200 per Dealroom, 1,000 per Yahoo Finance); still a Nevada deal."
     },
     {
       "id": "c54",
@@ -1708,6 +1683,42 @@
       "note": ""
     },
     {
+      "id": "c72",
+      "section": "west",
+      "text": "Lennar's Cashman Center purchase in Las Vegas is reported as 1,200 homes (Dealroom, Dec 18) and 1,000 homes on 50 acres (Yahoo Finance, Dec 18); look for a filing or Lennar statement to settle the unit count and price.",
+      "status": "open",
+      "made": "2026-12-20",
+      "updated": "2026-12-20",
+      "note": ""
+    },
+    {
+      "id": "c25",
+      "section": "west",
+      "text": "Southern California golf course housing proposals (Yahoo, Nov 24) will draw neighborhood opposition, which adds entitlement time and risk to infill land deals.",
+      "status": "retired",
+      "made": "2026-11-25",
+      "updated": "2026-12-05",
+      "note": "Stale; no new evidence, retired to keep the ledger focused."
+    },
+    {
+      "id": "c28",
+      "section": "west",
+      "text": "San Francisco's October price surge (median up 29% to $2.39 million, Nov 27) is a local exception and should not be read across to Southern California or Ventura, where sales are at multi-year lows.",
+      "status": "retired",
+      "made": "2026-11-30",
+      "updated": "2026-12-05",
+      "note": "Stale; no new San Francisco evidence."
+    },
+    {
+      "id": "c33",
+      "section": "ventura",
+      "text": "The Thousand Oaks City Council's new housing plan for a motel site (Dec 3) is worth tracking for unit count, timing and whether it adds market-rate supply.",
+      "status": "retired",
+      "made": "2026-12-04",
+      "updated": "2026-12-05",
+      "note": "Superseded by the Dec 10 Quality Inn purchase vote (new claim)."
+    },
+    {
       "id": "c17",
       "section": "ventura",
       "text": "The Thousand Oaks school district Janss site proposal (130 apartments, Nov 19) is worth watching as a sign of public land being used for housing.",
@@ -1808,14 +1819,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "headline": "California home sales have hit a nearly 3-year low, with the median price dipping to $886,760, adding to the Southern California slump.",
-      "changes": [
-        "On Nov 23, The Cool Down reported California home sales at a nearly 3-year low with the median price dipping to $886,760, extending the Southern California slump to the state level."
-      ],
-      "revisions": []
-    },
     {
       "date": "2026-11-24",
       "headline": "Simi Valley annexed 302 acres with plans for a large development, a notable land move in a county with a thin new-home pipeline.",
@@ -2160,6 +2163,16 @@
         "The 10-year was 4.99% on Dec 17, so the spread was 216 basis points and sub-7% needs the 10-year near 4.84%, still about 15 basis points lower.",
         "High yield spreads eased to 371 basis points and BBB to 125 on Dec 17."
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "headline": "Pasadena Now reported Dec 18 that Los Angeles County home sales fell by double digits as California hit its 2020 low, extending Southern California softness.",
+      "changes": [
+        "Pasadena Now reported Dec 18 that Los Angeles County home sales fell by double digits as California hit its 2020 low, adding the largest Southern California market to the San Diego and Riverside declines.",
+        "Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid the attorney general's lawsuit, though the headline names no city, builder or timing.",
+        "TradingView reported Dec 19 that Toll Brothers' net income fell 16%, adding to the margin pressure shown in its 10-K."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -2582,9 +2595,16 @@
       "source": "Yahoo",
       "date": "2026-12-17",
       "kind": "news"
+    },
+    "911": {
+      "title": "Lennar (LEN) Acquires 50 Acre Cashman Center For 1,000 Unit Las Vegas Housing",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk1Ld19UOFhITHRqNEJtRnRjb3ZMQlEwOUduV0Z6VGV3by1BQlZySzRWT1ljaU5oT3FuNjVwU3VYLU9KYjF3b0dvMEdCR1l1ZG9zTV9sOVA3Q0tvYUJxMkdxdDhiSzI0b0JVTFU4SUxlWVpFWHVwa2R5YWoyX3B3OVp5UnNXekV4Yk5kLVNULU1WMGs?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-18",
+      "kind": "news"
     }
   },
-  "evidence_count": 4,
+  "evidence_count": 2,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2716,7 +2736,7 @@
   "x_since": {
     "LEN": "2134317839443988849",
     "PHM": "2083285617983545601",
-    "TOL": "2134405933765914633",
+    "TOL": "2134468880089362584",
     "KBH": "2134053597310566443",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -7784,6 +7804,38 @@
       "2026-12-20"
     ],
     "afterfloodvolunteershelpresidentsreclaimtheirhomes": [
+      0,
+      "2026-12-20"
+    ],
+    "forestargroupincforstockpriceanddata": [
+      0,
+      "2026-12-20"
+    ],
+    "mihomesincmhostockpriceanddata": [
+      0,
+      "2026-12-20"
+    ],
+    "lennarlenacquires50acrecashmancenterfor1000unitlasvegashousi": [
+      1,
+      "2026-12-20"
+    ],
+    "juniorbuilderprogramintroducescoachellavalleystudentstoconst": [
+      0,
+      "2026-12-20"
+    ],
+    "historicsantamonicahomesavedfromdemolitionmovedtoaltadenafor": [
+      1,
+      "2026-12-20"
+    ],
+    "pimcos16000apartmentrentscantsavesantamonicabet": [
+      1,
+      "2026-12-20"
+    ],
+    "luriesyear2sfhousingpermitslagstatedeadline": [
+      0,
+      "2026-12-20"
+    ],
+    "strawberrymansionhousingfightsparksphillycouncilchallenge": [
       0,
       "2026-12-20"
     ]
