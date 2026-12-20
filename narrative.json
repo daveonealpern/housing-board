@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -912,7 +912,15 @@
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWcya1N6WVNkdnJrbmFVb0NlbXVRd01XcENfbXQxckxYY3ZvUjc1UExLS09PX3RvMmFUUjIzSG1PdjljTDM3NmZISDM1ZzQxUUI2cS1Hb01ybE1ZUEF0N0xaX0ppUzVNYzFhU3dnN0JmQkNOMWVpVVE5dVkzeFYzYWJ4X25yUDZyNDlJN2pva2ZsVHNBek9YeU85MXoyTEctSzAxUU14R0EzYkdYVENUSFI1YjJGWTQtV191d1kxNFRvSnpfQmE5elRYbk5WYU5zYWM3cThlSmlrZw?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWxUQkQ4b1YtMzZGMjFqQjRwa3hUeHBpUW1LS0ktYzNfZGthNllLRF8xc1Blanp3MWdqemVBSDQzYUtDdDVrZFc2RFpOUG82QzdYbjZHT0dqeVc3T1NYbFVOY01xb09GdEZvbzRKaW9rZ2xqN3dXY0l6SGNCZkxZODFSRF8zTE9MeHRNZTRESkV5UWhRR2FaYmZ6MHdZdXlibkRTNnBoeERLSlZwQTVqMEQwQ2R4cmFDaGhDOUZn?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnA0U21VeFB5eWEwY2I0aEZXbjNWZmUxRHo5cC1zcXpCN1c1bnpDRUFfYUNrTGFCYWN4aElrZmJIMWR0ZGJDWVNlWC1YSU1hZFd3Tm5Ya2FEOF80X2hMMkZHUVhxYmM3MGtvZ1RySXFpUW1GdEVtMWZHNzRqeEVJN0xiRXdtak93eGtCSDd2Sl9qSzNZNUlqQlgyRXY1VC1rOG5CMXV3?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWklWcDdRSXNoSEo4alVmeWlYc3FBWUhEZmZRelNOR2ZkY0pNNjFxUy1ONFF1LUc3N2VOb1JpN2llY256MDRwZG9HRjJfNnZXQWhDTlZDeDJWMTNmNjdqMjBPWmNOeUdoRDgwMm9vdmFvSVJxcGxEV29oOFNNVGFadlhwNnNwU3NZVUE?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWklWcDdRSXNoSEo4alVmeWlYc3FBWUhEZmZRelNOR2ZkY0pNNjFxUy1ONFF1LUc3N2VOb1JpN2llY256MDRwZG9HRjJfNnZXQWhDTlZDeDJWMTNmNjdqMjBPWmNOeUdoRDgwMm9vdmFvSVJxcGxEV29oOFNNVGFadlhwNnNwU3NZVUE?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS09JUVdvaEkyUk5xZ3JMWFEzZVhXU3E3Zl9GYVpBQTJ0ZzBfUkhDVjdoUGZMazc0bGtkcWVKWENqRS1kbEQyWlZoUUlVVC1GbkUySnBSVHprMkhvZXpBMGhJVzlDdVZvZzZKVVQ4bHlhNjVBSVgwNDYzRW54bGd0LWFZeVpGSE9w?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGV2UGlOa1U5WGRzMm5XNWNzLVY1MXhMbVdnRndUNWMxYVhkcERwcW9MbHJBZWJVVFdBMS1sNjFTSk1HQmROSFZEVktvTmNlNzU4MVVyb2dKSTJCSk1DVmJrSTJDc3psMGVHbVJBcjZVWFBNUjNNZmRqNjF0dU9LVVp5dlIwYzQ1dW5ZWTJxdG5JUnc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVJqLWZSNG9lUk9GZlBxbEFzLWd0eHV2bm42bmJUS2FCa09FZ1FlR25qeVpUYlpHRjRTVEtsQl9qbmJTRmdHNGc4NkxxdGtDckpqbWFuNUVHeU1lclo5Ymx0eWNhRG95d2JzdlpGdWFLQ1NfUmtsSk1ISG1GMmpIVGZoZHh2LS1jSWxnZzdNVExQVmhEeXc?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQndXaGZCakFScUJ1aWpRSmRIR0hhOV9UUXowR0twalVqMUNfWEJIa1FXWWUtQ3hiaE5TQXFSbG1FQndrZkxrTDZZZ1NFbDcxaE1QVWJRdVB0eW1KdW5JMUZsZ1MwMkduX2pDNnItdnpGYkZySXIySFptVzFJSVhiLXZrbkw3cFpiSk11cUZPb0ZLdlY1S2NCTkk4YThqMmd0VzllV2hkZw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclFrbmJ3NHkwZ2hFU3JsVDlOM0xBLWwtY1pVT1FHclBJaWZvTXVIeHkzaEh6MUxTQ2ZRbFZIT1BBR1FPRmpYSHVIY2IwNE1RN0ZMN3R4SWkwcWNYQl9VZjRuQm00NTdlSnRUdGVPc3RVQXhwWWx6aV9jMXZkVHFYb3VRcjlEaktpTnMyeW91RWdjcDNhY1R5QkphT01mWTJQVUxRN0dBQVR0eFRDTnk3LUU0SXJJQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pPM0tGREt5S25MU2JWcGo1VC1ucHh2eXF1YmVIS2UtMm5ySm9PMS1wakxtSTV3UW5mVU5XNjFlQlZyd1U2elJETDBnR19yXy1KOVNzU3RKTHh2dWpZQi1fdURReEszRmh2SG5XQ1dfa0I0M2JwQThDOFU4N05tYmh4YTVFV3F3NzZ4YlZESE0tYVZsTVE1elZ1UWR3MW9J?oc=5",
+    "https://www.housingwire.com/articles/2026-10-year-yield/"
   ],
   "brief_as_of": "2026-12-19",
   "marks": {
@@ -1115,7 +1123,7 @@
     "HO=F": 3.3354,
     "NG=F": 3.571
   },
-  "next_id": 903,
+  "next_id": 911,
   "since": "2026-12-19",
   "as_of": "2026-12-19",
   "headline": "Pasadena Now reported Dec 18 that Los Angeles County home sales fell by double digits as California hit its 2020 low, extending Southern California softness.",
@@ -2706,9 +2714,9 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2134033895586770944",
+    "LEN": "2134317839443988849",
     "PHM": "2083285617983545601",
-    "TOL": "2134091411293458650",
+    "TOL": "2134405933765914633",
     "KBH": "2134053597310566443",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2718,7 +2726,7 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2134071230277816822",
+    "richmond": "2134436370655391808",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
     "apollo": "2133921268667728021",
@@ -2730,17 +2738,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-19",
-    "brookfield": "2026-12-19",
-    "olson": "2026-12-19",
-    "risewell": "2026-12-19",
-    "rmv": "2026-12-19",
-    "MRP": "2026-12-19",
-    "FOR": "2026-12-19",
-    "FPH": "2026-12-19",
-    "varde": "2026-12-19",
-    "kennedy": "2026-12-19",
-    "walton": "2026-12-19"
+    "taylor": "2026-12-20",
+    "brookfield": "2026-12-20",
+    "olson": "2026-12-20",
+    "risewell": "2026-12-20",
+    "rmv": "2026-12-20",
+    "MRP": "2026-12-20",
+    "FOR": "2026-12-20",
+    "FPH": "2026-12-20",
+    "varde": "2026-12-20",
+    "kennedy": "2026-12-20",
+    "walton": "2026-12-20"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -7722,6 +7730,62 @@
     "cashmancentersoldfor36mclearswayfor1000homedowntownvegasproj": [
       0,
       "2026-12-19"
+    ],
+    "fivepointholdingsllcclassacommonsharesfphstockpriceanddata": [
+      0,
+      "2026-12-20"
+    ],
+    "meritagehomesmthstockcouldbeabargainfollowinga31slide": [
+      0,
+      "2026-12-20"
+    ],
+    "kbhomeearningspreviewcanordersrecoverwhilemortgageratesstaya": [
+      1,
+      "2026-12-20"
+    ],
+    "lancelambertkbhomeceowarnsbigbuydownscouldleavesomebuyersund": [
+      1,
+      "2026-12-20"
+    ],
+    "mihomesmhostockcouldtradebelowfairvalueonits88run": [
+      0,
+      "2026-12-20"
+    ],
+    "commercialalarmforgarageentryatryanhomeswaldorfmd": [
+      0,
+      "2026-12-20"
+    ],
+    "tollbrothersannouncesmodelhomesforsaleatsevenshorescommunity": [
+      0,
+      "2026-12-20"
+    ],
+    "15millioncaliforniahousingvillagewillgive30familiesapermanen": [
+      1,
+      "2026-12-20"
+    ],
+    "sdcountyhomesalesdropbydoubledigitsasstatehits2020low": [
+      1,
+      "2026-12-20"
+    ],
+    "westnewtonresidentsfight70unitaffordablehousingplanbutitkeep": [
+      1,
+      "2026-12-20"
+    ],
+    "magnoliavillasupland93unitaffordablehousingproject": [
+      1,
+      "2026-12-20"
+    ],
+    "homefortheholidayscarpinteriafamilyinneedseesnewhousearrivef": [
+      0,
+      "2026-12-20"
+    ],
+    "thousandoakshomeremodel15photos": [
+      0,
+      "2026-12-20"
+    ],
+    "afterfloodvolunteershelpresidentsreclaimtheirhomes": [
+      0,
+      "2026-12-20"
     ]
   },
   "calls": {
