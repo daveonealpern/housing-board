@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -922,7 +922,14 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pPM0tGREt5S25MU2JWcGo1VC1ucHh2eXF1YmVIS2UtMm5ySm9PMS1wakxtSTV3UW5mVU5XNjFlQlZyd1U2elJETDBnR19yXy1KOVNzU3RKTHh2dWpZQi1fdURReEszRmh2SG5XQ1dfa0I0M2JwQThDOFU4N05tYmh4YTVFV3F3NzZ4YlZESE0tYVZsTVE1elZ1UWR3MW9J?oc=5",
     "https://www.housingwire.com/articles/2026-10-year-yield/",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk1Ld19UOFhITHRqNEJtRnRjb3ZMQlEwOUduV0Z6VGV3by1BQlZySzRWT1ljaU5oT3FuNjVwU3VYLU9KYjF3b0dvMEdCR1l1ZG9zTV9sOVA3Q0tvYUJxMkdxdDhiSzI0b0JVTFU4SUxlWVpFWHVwa2R5YWoyX3B3OVp5UnNXekV4Yk5kLVNULU1WMGs?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVM5OXQzbHF1b3EyY2hrRFlvMWNHTE5BWXN6Z3pMUHQ5RWxadUY1b3QxdkJlRkl6VVU1RmF2aWhQaktSd3JDYk9OVU9RWmF1aG5WcUJEWmduNms2dGZidDZWeGtwNFZuSFZ4anBreEx4NnpJQm5scVNYWlluTFdPZkN4MnV2RVAwY18wOFJsaE1TNGRpU1lVb0NWeVlaZDFqVzB3N2toQUkzc24xaFY1OGdqX2Z1aHdCMk9MeWZuMV9vWjTSAcgBQVVfeXFMTkh3VWNtMGQ5WnRMMy1TVUhFX3AyM2JrYUxaVVNCQ3Y2THN2Q2ZFOF82UHBKcWlNXzJCM3BOcTVWQjZyYkh2SlVseWl3RVYxNVRGUzRmbG5VQlVyWElqTW03a0NyczVQOTlSQzR5aERwTnh2dFZyMzhpOExTR0VfeEdVc1pITXlILThCNTJlMVNaX0NtRXJWTUdSUHB4SHJBbE03WVFsd0xIRXZCNFJDQnV3YmJVX3ctYWJGY05iMU9waEpMWlJqOHk?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVM5OXQzbHF1b3EyY2hrRFlvMWNHTE5BWXN6Z3pMUHQ5RWxadUY1b3QxdkJlRkl6VVU1RmF2aWhQaktSd3JDYk9OVU9RWmF1aG5WcUJEWmduNms2dGZidDZWeGtwNFZuSFZ4anBreEx4NnpJQm5scVNYWlluTFdPZkN4MnV2RVAwY18wOFJsaE1TNGRpU1lVb0NWeVlaZDFqVzB3N2toQUkzc24xaFY1OGdqX2Z1aHdCMk9MeWZuMV9vWjTSAcgBQVVfeXFMTkh3VWNtMGQ5WnRMMy1TVUhFX3AyM2JrYUxaVVNCQ3Y2THN2Q2ZFOF82UHBKcWlNXzJCM3BOcTVWQjZyYkh2SlVseWl3RVYxNVRGUzRmbG5VQlVyWElqTW03a0NyczVQOTlSQzR5aERwTnh2dFZyMzhpOExTR0VfeEdVc1pITXlILThCNTJlMVNaX0NtRXJWTUdSUHB4SHJBbE03WVFsd0xIRXZCNFJDQnV3YmJVX3ctYWJGY05iMU9waEpMWlJqOHk?oc=5",
+    "market:Construction commodity futures:2026-12-21",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHczZF90VXZKcWVSNnVHOEpONVh0c1c4T2ZDVVNURmEtVEpLZ2N4YjI1eVZjWThxUFJaNGlBRTJvaDRhb2JKYXJaOU03UjY3c2xVRUxSaEppU0pIRHdlQWdYanhwZ2JjRVdock1GV1pzb3JPWHk3ZU1qQm9RQkRiRHA1NkhIOUlndE9sM2lwYUVWUExoS0M3bg?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDhmU2NQdHV5Q25IU19kNWZpczNuODRENzYyaGg2T2hXU0hXYVNPUlhGdUltdGVtbWs0NE12eVFJcVVqLXBfVmJMU2dfdFBDUzJiRFRXRlJwODBHRERsMDkzWU55NHlSTmNpRG1XQy1CTzhIUkdJMFNMcGNiSngxcjJXMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Rnc1aGhqb0JzaThWYWVfbDRLSGRUbTFsbWxzcEEtblliT05CaFBxVU1ZQ2RuVDN2NWJPSjk4MkpHdGJrYkNabjJJeTVROTl6ZlplWVBVMnQ4MFU?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0pCazJ6UDBvaExtM2RaUktYcGVWemRpRkx2eWtKSmtkUC1nbV9CS2s3RWJUVVR0MmhiUzZmNHY4cDhzelVzX0VnU2REMHZBbjBvemlPZmRYZnJ1bjRFUlpULUk3dnFZeU5PUk9yVmdCTHRjYzBObGRmTUJCWmlJelNmMXE2Nm04UVVIT1dhUmxDX0RXcW9YWTVCb3lMbndkMXlOV3lUWDNKQkdmQ2UtSldHVzBEeGtoYmZ1RVVlUlBwZmZKczdldVltUUlrdUxUMlVxZllLOHdXeFJyYm16aEh5YTBOQ0NhMFRpUVJDajk3Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yRnVkNGpNTS1zcTlfVXg4bTVRU1lCb2pTZjA4Vk5pNDA5OU5uMFRWd0ROQjBvWDlkajgw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJQOFY0YzFfR2lIanlhcVRFbGhoelRuVW4zVUhKaTdScUVYamlzbE42WVQ4bWM3RTRBX0pvYklPakM2enBPNm5vek1BNGxCR2FSQy1Ec3hvNGwtMEdsQ05Jd2hjZWRwOEJuUFRZYmRpV1RsQl9Valpoa3ZnLVYwb3NGYm5RNlB4c2czTXQwVWZUdV9kcWhQN09qeWhQMm1LUlg4?oc=5"
   ],
   "brief_as_of": "2026-12-19",
   "marks": {
@@ -1119,27 +1126,27 @@
     "FPH": 4.03,
     "LBR=F": 524.0,
     "HRC=F": 1470.0,
-    "HG=F": 5.45,
+    "HG=F": 5.511,
     "ALI=F": 2814.0,
-    "CL=F": 80.69,
-    "HO=F": 3.3354,
-    "NG=F": 3.571
+    "CL=F": 81.06,
+    "HO=F": 3.3592,
+    "NG=F": 3.516
   },
-  "next_id": 913,
-  "since": "2026-12-19",
-  "as_of": "2026-12-20",
-  "headline": "Yahoo Finance reported Dec 18 that Lennar's Las Vegas Cashman Center deal covers 50 acres and 1,000 homes, not the 1,200 earlier reported.",
+  "next_id": 920,
+  "since": "2026-12-20",
+  "as_of": "2026-12-21",
+  "headline": "Diesel reached 58.8% and steel 56.4% above year-start levels on Dec 21, keeping site development costs high for land buyers.",
   "sections": {
     "national": [
       "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 homes and deliveries fell 16% to 19,448 [815]. Both missed the guidance this narrative cited on Nov 23: orders of 19,500 to 20,500 and deliveries of 22,000 to 23,000 [816]. Gross margin was 12.2%, or 14.4% before $163 million of impairments, against the 15.5% to 16.0% guided [815][816]. CEO Economy reported Dec 18 that quarterly profit sank to $14 million from $490 million [852]. Lennar's management said the market weakened faster than expected and incentives rose to 12.8% of revenue from 12% [816]. It guided the first quarter to about 16,000 orders, an 11% gross margin and a $350,000 average price, and about 70,000 deliveries for 2027 [816].",
       "On land, Lennar's management said it owns about 13,600 homesites and controls about 475,000 through options, with land bank commitments covering about 267,000 homesites, roughly $27 billion [816]. Management said land prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. It is negotiating with sellers rather than walking away [816]. A Dec 17 brief says option lots held longer than planned raised its land costs [814]. Benzinga and Finimize reported Dec 17 that its land banking strategy looked costly in the quarter [826][856]. Briefs Finance reported Dec 18 that Lennar raised $600 million and extended its revolver to 2031 [820].",
       "Net orders fell at every other builder that reported the summer quarter, from M/I down 2% to Meritage down 15% [155][8]. Cancellations rose: Horton 23% from 20% [177], NVR 21.0% from 19.4%, LGI 53.8% from 33.6% [155]. Toll Brothers reported Dec 7 that fourth-quarter contracts fell 15% to 2,217 [467][504][612]. Toll filed its 10-K on Dec 18 [869]. A Dec 19 brief says fiscal 2026 margin fell to 23.7% as incentives rose on finished spec homes, with 30,465 lots owned and 43,440 optioned [870]. TradingView reported Dec 19 that Toll's net income fell 16%, with no dollar figure in the headline [899]. The brief reads that as years of supply, so sellers should expect Toll to be selective [870]. Toll's management said it assumes 9% incentives for fiscal 2027, with lower land spend than fiscal 2026's $3.1 billion and several deals renegotiated [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178].",
-      "Single-family starts fell to 786,000 in November from 864,000, down 15.4% year on year, and permits fell 18.2% to 743,000 [793][794]. Permits issued but not started rose 7.0% to 265,300 [791]. Most forecasters now expect starts to fall 1% to 4% in 2027 [849]. The 30-year was 7.15% on Dec 17, but the 10-year rose to 4.99% from 4.90% on Dec 16 [861]. That makes the spread 216 basis points, not the 225 given Dec 18, which mixed two dates. Sub-7% now needs the 10-year near 4.84%. Prime held at 7.25% on Dec 14 [732]. High yield spreads eased to 371 basis points and BBB to 125 on Dec 17, from 389 and 129 [867][866]. Diesel was up 56.0% and steel 50.4% year to date on Dec 18 [813]."
+      "Single-family starts fell to 786,000 in November from 864,000, down 15.4% year on year, and permits fell 18.2% to 743,000 [793][794]. Permits issued but not started rose 7.0% to 265,300 [791]. Most forecasters now expect starts to fall 1% to 4% in 2027 [849]. The 30-year was 7.15% on Dec 17, but the 10-year rose to 4.99% from 4.90% on Dec 16 [861]. That makes the spread 216 basis points, not the 225 given Dec 18, which mixed two dates. Sub-7% now needs the 10-year near 4.84%. Prime held at 7.25% on Dec 14 [732]. High yield spreads eased to 371 basis points and BBB to 125 on Dec 17, from 389 and 129 [867][866]. Diesel was up 58.8% and steel 56.4% year to date on Dec 21 [913]. The Dec 18 steel figure of 50.4% does not fit: the Dec 21 feed shows steel unchanged since that edition, and steel was up 58.2% on Dec 16 [813][913]."
     ],
     "west": [
       "Horton's Southwest region (California, Arizona, Nevada, New Mexico, Hawaii) lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looks like the exception: net orders rose 8% to 937, though average selling price fell 6% to $641,800. But KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
-      "Toll's Pacific segment (California, Oregon, Washington) saw contracts fall to 235 homes from 285 and backlog to 300 from 521 [468]. A Dec 11 brief puts Toll's Pacific average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020 [832][854]. Hoodline dated that low to November on Dec 18 [885]. Patch and NBC Palm Springs reported Dec 18 that San Diego and Riverside County sales fell by double digits, with no figures in the headlines [881][882][830]. Pasadena Now reported Dec 18 that Los Angeles County sales also fell by double digits as the state hit its 2020 low [901].",
-      "On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California [630]. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. Forbes reported Dec 17 that builders have cut prices but land sellers have not, and that something has to give [855]. Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid a lawsuit by the attorney general [902]. The headline names no city or builder, so timing is unknown. Dealroom reported Dec 18 that Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project [819]. Yahoo Finance reported the same day that Lennar acquired the 50-acre site for 1,000 homes [911]. The two reports differ by 200 homes, and the Yahoo headline gives no price, so the unit count is unsettled. Either way it is a Nevada deal, not a California one. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. A C.A.R.-backed group sued Los Angeles on Dec 10 [592][650][750]. PG&E's $2 billion spending cut threatens California housing projects [749]."
+      "Toll's Pacific segment (California, Oregon, Washington) saw contracts fall to 235 homes from 285 and backlog to 300 from 521 [468]. A Dec 11 brief puts Toll's Pacific average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. On Nov 23, the Orange County Register reported Southern California home sales at a 21-year low [77]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020 [832][854]. Hoodline dated that low to November on Dec 18 [885]. Patch and NBC Palm Springs reported Dec 18 that San Diego and Riverside County sales fell by double digits, with no figures in the headlines [881][882][830]. Pasadena Now reported Dec 18 that Los Angeles County sales also fell by double digits as the state hit its 2020 low [901]. The Cool Down reported Dec 20 that Los Angeles median asking rent fell 6.8% [915]. BigGo Finance reported Dec 20 that Newsom called housing California's 'original sin' as U.S. sales hit a 16-year low [916].",
+      "On Dec 11, the Register reported a Chapman forecast of an ongoing housing 'recession' for California [630]. Five Point's management said Oct 22 it will likely defer some 2026 land sales rather than sell in a weaker market [163]. Forbes reported Dec 17 that builders have cut prices but land sellers have not, and that something has to give [855]. Yahoo reported Dec 17 that a California city's 11,760-home plan cleared state review amid a lawsuit by the attorney general [902]. The headline names no city or builder, so timing is unknown. Dealroom reported Dec 18 that Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project [819]. Yahoo Finance reported the same day that Lennar acquired the 50-acre site for 1,000 homes [911]. The two reports differ by 200 homes, and the Yahoo headline gives no price, so the unit count is unsettled. Either way it is a Nevada deal, not a California one. KB Home CEO Robert McGibney said a hidden tax on new homebuyers exceeds $70,000 per home, per a Dec 19 repost of a YouTube video [918]. The headline gives no breakdown. NAHB said 46% of builders cut prices in November and 68% offered incentives [493][484]. A C.A.R.-backed group sued Los Angeles on Dec 10 [592][650][750]. PG&E's $2 billion spending cut threatens California housing projects [749]."
     ],
     "ventura": [
       "No public builder discloses at county level. Ventura appears in none of these filings. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown.",
@@ -1149,22 +1156,38 @@
   },
   "changes": [
     {
-      "text": "Yahoo Finance reported Dec 18 that Lennar bought the 50-acre Cashman Center in Las Vegas for 1,000 homes, against the 1,200 homes in the earlier Dealroom report.",
+      "text": "Dec 21 futures show diesel up 58.8% and steel up 56.4% year to date, so development costs stay high for land buyers.",
       "refs": [
-        911,
-        819
+        913
+      ]
+    },
+    {
+      "text": "KB Home CEO Robert McGibney said a hidden tax on new homebuyers exceeds $70,000 per home, per a Dec 19 repost, with no breakdown given.",
+      "refs": [
+        918
+      ]
+    },
+    {
+      "text": "The Cool Down reported Dec 20 that Los Angeles median asking rent fell 6.8%.",
+      "refs": [
+        915
+      ]
+    },
+    {
+      "text": "BigGo Finance reported Dec 20 that Newsom called housing California's 'original sin' as U.S. sales hit a 16-year low.",
+      "refs": [
+        916
       ]
     }
   ],
   "revisions": [
     {
-      "claim_id": "c53",
-      "earlier": "The Dec 19 edition said Dealroom (Dec 18) reported Lennar closed a $36 million Cashman Center purchase in Las Vegas for a 1,200-home project.",
-      "now": "Yahoo Finance (Dec 18) reports Lennar acquired the 50-acre site for a 1,000-unit project, and its headline gives no price.",
-      "why": "Two same-day reports give different unit counts, so the project size is unsettled; the Nevada location, and so the read that it is not a California signal, is unchanged.",
+      "claim_id": "c67",
+      "earlier": "Dec 18: steel was up 50.4% and diesel up 56.0% year to date.",
+      "now": "Dec 21 futures show steel up 56.4% and diesel up 58.8%.",
+      "why": "The Dec 21 feed shows steel unchanged since the last edition, so the 50.4% reading does not reconcile with it or with the 58.2% seen Dec 16. Diesel rose 0.7% since then.",
       "refs": [
-        911,
-        819
+        913
       ]
     }
   ],
@@ -1416,10 +1439,10 @@
       "id": "c42",
       "section": "west",
       "text": "NAHB's finding that 46% of builders cut prices and 68% offered incentives in November (HousingWire, Dec 8) tightens finished lot budgets, so California land sellers who hold out risk fewer trades and may face lower lot prices into early 2027.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-08",
-      "updated": "2026-12-08",
-      "note": ""
+      "updated": "2026-12-21",
+      "note": "Superseded by c68 on seller concessions."
     },
     {
       "id": "c43",
@@ -1640,11 +1663,11 @@
     {
       "id": "c67",
       "section": "national",
-      "text": "With diesel up 56.0% and steel up 50.4% year to date on Dec 18, and November producer prices showing materials up 12.9%, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
-      "status": "open",
+      "text": "With diesel up 58.8% and steel up 56.4% year to date on Dec 21, and November producer prices showing materials up 12.9%, site work and horizontal development costs stay elevated, so land buyers will try to price them into bids.",
+      "status": "contradicted",
       "made": "2026-12-18",
-      "updated": "2026-12-18",
-      "note": ""
+      "updated": "2026-12-21",
+      "note": "Updated with Dec 21 futures; Dec 18 steel figure of 50.4% did not reconcile."
     },
     {
       "id": "c68",
@@ -1689,6 +1712,15 @@
       "status": "open",
       "made": "2026-12-20",
       "updated": "2026-12-20",
+      "note": ""
+    },
+    {
+      "id": "c73",
+      "section": "west",
+      "text": "KB Home CEO Robert McGibney's claim of a hidden tax over $70,000 per home on new homebuyers (Dec 19 repost) is worth tracking for what costs it covers, since fees and regulation that builders cannot pass on come out of lot prices.",
+      "status": "open",
+      "made": "2026-12-21",
+      "updated": "2026-12-21",
       "note": ""
     },
     {
@@ -1819,18 +1851,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-24",
-      "headline": "Simi Valley annexed 302 acres with plans for a large development, a notable land move in a county with a thin new-home pipeline.",
-      "changes": [
-        "Simi Valley annexed 302 acres with plans for a large development, reported Nov 18.",
-        "A Thousand Oaks school district was reported weighing 130 apartments on the Janss site, and financing closed Nov 20 for Chaparral Place farmworker housing in Ojai.",
-        "A Nov 9 recap listed $1.07 billion of Beazer financing under land banking news, with no terms given.",
-        "Toll Brothers kept opening communities (Camas, Johns Creek) and sold out Nocatee ahead of its December annual report.",
-        "A Nov 20 review ranked LGI the best of the builders' third-quarter earnings."
-      ],
-      "revisions": []
-    },
     {
       "date": "2026-11-24",
       "headline": "Five Point, a California land developer, will likely defer some 2026 land sales rather than sell into a weaker market.",
@@ -2173,6 +2193,16 @@
         "TradingView reported Dec 19 that Toll Brothers' net income fell 16%, adding to the margin pressure shown in its 10-K."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Yahoo Finance reported Dec 18 that Lennar's Las Vegas Cashman Center deal covers 50 acres and 1,000 homes, not the 1,200 earlier reported.",
+      "changes": [
+        "Yahoo Finance reported Dec 18 that Lennar bought the 50-acre Cashman Center in Las Vegas for 1,000 homes, against the 1,200 homes in the earlier Dealroom report."
+      ],
+      "revisions": [
+        "Yahoo Finance (Dec 18) reports Lennar acquired the 50-acre site for a 1,000-unit project, and its headline gives no price."
+      ]
     }
   ],
   "sources": {
@@ -2602,9 +2632,37 @@
       "source": "Yahoo Finance",
       "date": "2026-12-18",
       "kind": "news"
+    },
+    "913": {
+      "title": "Construction commodity futures closes through 2026-12-21",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-21",
+      "kind": "market"
+    },
+    "915": {
+      "title": "Los Angeles median asking rent falls 6.8% but still takes $104,000 income under 30% rule",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDhmU2NQdHV5Q25IU19kNWZpczNuODRENzYyaGg2T2hXU0hXYVNPUlhGdUltdGVtbWs0NE12eVFJcVVqLXBfVmJMU2dfdFBDUzJiRFRXRlJwODBHRERsMDkzWU55NHlSTmNpRG1XQy1CTzhIUkdJMFNMcGNiSngxcjJXMA?oc=5",
+      "source": "The Cool Down",
+      "date": "2026-12-20",
+      "kind": "news"
+    },
+    "916": {
+      "title": "Newsom Says Housing Is California's 'Original Sin' as U.S. Sales Hit 16-Year Low",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Rnc1aGhqb0JzaThWYWVfbDRLSGRUbTFsbWxzcEEtblliT05CaFBxVU1ZQ2RuVDN2NWJPSjk4MkpHdGJrYkNabjJJeTVROTl6ZlplWVBVMnQ4MFU?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-20",
+      "kind": "news"
+    },
+    "918": {
+      "title": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers\u2014and it's over $70K per home - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yRnVkNGpNTS1zcTlfVXg4bTVRU1lCb2pTZjA4Vk5pNDA5OU5uMFRWd0ROQjBvWDlkajgw?oc=5",
+      "source": "Howl.link",
+      "date": "2026-12-19",
+      "kind": "news"
     }
   },
-  "evidence_count": 2,
+  "evidence_count": 7,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2736,8 +2794,8 @@
   "x_since": {
     "LEN": "2134317839443988849",
     "PHM": "2083285617983545601",
-    "TOL": "2134468880089362584",
-    "KBH": "2134053597310566443",
+    "TOL": "2134801097172877567",
+    "KBH": "2134634927173873866",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -2749,7 +2807,7 @@
     "richmond": "2134436370655391808",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2133921268667728021",
+    "apollo": "2134798502328975561",
     "blackstone": "2133547778102215066",
     "bam": "2132863268800676228",
     "jbrec": "2030312518435131678",
@@ -2758,17 +2816,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-20",
-    "brookfield": "2026-12-20",
-    "olson": "2026-12-20",
-    "risewell": "2026-12-20",
-    "rmv": "2026-12-20",
-    "MRP": "2026-12-20",
-    "FOR": "2026-12-20",
-    "FPH": "2026-12-20",
-    "varde": "2026-12-20",
-    "kennedy": "2026-12-20",
-    "walton": "2026-12-20"
+    "taylor": "2026-12-21",
+    "brookfield": "2026-12-21",
+    "olson": "2026-12-21",
+    "risewell": "2026-12-21",
+    "rmv": "2026-12-21",
+    "MRP": "2026-12-21",
+    "FOR": "2026-12-21",
+    "FPH": "2026-12-21",
+    "varde": "2026-12-21",
+    "kennedy": "2026-12-21",
+    "walton": "2026-12-21"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -7862,6 +7920,62 @@
     "tulsahousingauthoritydelays30kcontractamidbidprobe": [
       0,
       "2026-12-20"
+    ],
+    "kbhomereportstuesdaywithsharesdown299thisyear": [
+      0,
+      "2026-12-21"
+    ],
+    "californiasplanned88unitaffordablehousingcomplexstartswith44": [
+      1,
+      "2026-12-21"
+    ],
+    "losangelesmedianaskingrentfalls68butstilltakes104000incomeun": [
+      1,
+      "2026-12-21"
+    ],
+    "californiafloats2000monthlyrentsubsidiesforundocumentedimmig": [
+      0,
+      "2026-12-21"
+    ],
+    "newsomsayshousingiscaliforniasoriginalsinasussaleshit16yearl": [
+      1,
+      "2026-12-21"
+    ],
+    "familys12milliongifthelpsturnagingcaliforniamotelintopermane": [
+      1,
+      "2026-12-21"
+    ],
+    "nevadacountysupervisorsrejectrvhousingfixadvocateeyes2028bal": [
+      0,
+      "2026-12-21"
+    ],
+    "lawrenceburglands30minseniorhousingastwoprojectsbreakgroundd": [
+      0,
+      "2026-12-21"
+    ],
+    "minnesotapours1708millioninto56housingprojectsfrommarshallto": [
+      0,
+      "2026-12-21"
+    ],
+    "sanantoniocouncilrejectsjonessbidtowidenveteranhousingvouche": [
+      0,
+      "2026-12-21"
+    ],
+    "otayranchvillage13dealnearchulavistacouldaddupto2750homes": [
+      0,
+      "2026-12-21"
+    ],
+    "montvilledeveloperpitches920unithousingcomplexaselectricboat": [
+      0,
+      "2026-12-21"
+    ],
+    "residentssuewhittieroverthelaurelshousingproject": [
+      1,
+      "2026-12-21"
+    ],
+    "baltimorehousingdepartmentoverhaulfollowsassessment": [
+      0,
+      "2026-12-21"
     ]
   },
   "calls": {
