@@ -929,7 +929,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Rnc1aGhqb0JzaThWYWVfbDRLSGRUbTFsbWxzcEEtblliT05CaFBxVU1ZQ2RuVDN2NWJPSjk4MkpHdGJrYkNabjJJeTVROTl6ZlplWVBVMnQ4MFU?oc=5",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0pCazJ6UDBvaExtM2RaUktYcGVWemRpRkx2eWtKSmtkUC1nbV9CS2s3RWJUVVR0MmhiUzZmNHY4cDhzelVzX0VnU2REMHZBbjBvemlPZmRYZnJ1bjRFUlpULUk3dnFZeU5PUk9yVmdCTHRjYzBObGRmTUJCWmlJelNmMXE2Nm04UVVIT1dhUmxDX0RXcW9YWTVCb3lMbndkMXlOV3lUWDNKQkdmQ2UtSldHVzBEeGtoYmZ1RVVlUlBwZmZKczdldVltUUlrdUxUMlVxZllLOHdXeFJyYm16aEh5YTBOQ0NhMFRpUVJDajk3Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yRnVkNGpNTS1zcTlfVXg4bTVRU1lCb2pTZjA4Vk5pNDA5OU5uMFRWd0ROQjBvWDlkajgw?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJQOFY0YzFfR2lIanlhcVRFbGhoelRuVW4zVUhKaTdScUVYamlzbE42WVQ4bWM3RTRBX0pvYklPakM2enBPNm5vek1BNGxCR2FSQy1Ec3hvNGwtMEdsQ05Jd2hjZWRwOEJuUFRZYmRpV1RsQl9Valpoa3ZnLVYwb3NGYm5RNlB4c2czTXQwVWZUdV9kcWhQN09qeWhQMm1LUlg4?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWJQOFY0YzFfR2lIanlhcVRFbGhoelRuVW4zVUhKaTdScUVYamlzbE42WVQ4bWM3RTRBX0pvYklPakM2enBPNm5vek1BNGxCR2FSQy1Ec3hvNGwtMEdsQ05Jd2hjZWRwOEJuUFRZYmRpV1RsQl9Valpoa3ZnLVYwb3NGYm5RNlB4c2czTXQwVWZUdV9kcWhQN09qeWhQMm1LUlg4?oc=5",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVGo0eWN0TnE1akx4QXkzeTE5VURXZEpkOWRvZ0t4NW92cnlIaDVDMTZiaW5WV1FlY2drSF9femtDR3BZTEJDSExEdTZsR2NUQmd4SWdVZUxFUEUyWngzLUJpcGFDSWIyNDM0TmlYNldqTUpHUUxldUlRMXh6UDRwVldpdm5OVU9aMUpDS3hPRXMzOUN3Yjd2SW9tWGN6Q2JKT0NMQ2tjQkNoWG1lNThoMENER0FkWV9zTmhFcFdKWFNVcVhSM1I3X0IweVdNVGJmbmdJdU1kX0NRU3FYTkNKZERPV2Vpdm9WenFKbGZTSjJrdzdsUGc?oc=5",
+    "https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
+    "https://www.housingwire.com/articles/housing-forecast-2027-repairs/"
   ],
   "brief_as_of": "2026-12-19",
   "marks": {
@@ -1125,14 +1128,14 @@
     "FOR": 19.32,
     "FPH": 4.03,
     "LBR=F": 524.0,
-    "HRC=F": 1470.0,
-    "HG=F": 5.511,
-    "ALI=F": 2814.0,
-    "CL=F": 81.06,
-    "HO=F": 3.3592,
-    "NG=F": 3.516
+    "HRC=F": 1412.0,
+    "HG=F": 5.513,
+    "ALI=F": 2793.0,
+    "CL=F": 80.95,
+    "HO=F": 3.3693,
+    "NG=F": 3.523
   },
-  "next_id": 920,
+  "next_id": 923,
   "since": "2026-12-20",
   "as_of": "2026-12-21",
   "headline": "Diesel reached 58.8% and steel 56.4% above year-start levels on Dec 21, keeping site development costs high for land buyers.",
@@ -2794,7 +2797,7 @@
   "x_since": {
     "LEN": "2134317839443988849",
     "PHM": "2083285617983545601",
-    "TOL": "2134801097172877567",
+    "TOL": "2134832641174331577",
     "KBH": "2134634927173873866",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -7975,6 +7978,30 @@
     ],
     "baltimorehousingdepartmentoverhaulfollowsassessment": [
       0,
+      "2026-12-21"
+    ],
+    "millrosepropertiesmrpstockmaytradeatadiscounttoearnings": [
+      0,
+      "2026-12-21"
+    ],
+    "fivepointholdingsllcstockpricetodayfphlivechartnews": [
+      0,
+      "2026-12-21"
+    ],
+    "kbhomekbhcallputratio1callto79putintoquarterresults": [
+      0,
+      "2026-12-21"
+    ],
+    "holidayweekearningspreviewwhatpaychexpayxandkbhomekbhsignalf": [
+      0,
+      "2026-12-21"
+    ],
+    "newresidentialconstructionpressrelease": [
+      1,
+      "2026-12-21"
+    ],
+    "thehousingconstructionrecessionjustgotworse": [
+      1,
       "2026-12-21"
     ]
   },
