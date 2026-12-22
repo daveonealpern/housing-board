@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-21",
-  "fail_count": 0,
+  "checked": "2026-12-22",
+  "fail_count": 1,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2782,9 +2782,9 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2134317839443988849",
+    "LEN": "2135027512480600364",
     "PHM": "2083285617983545601",
-    "TOL": "2134832641174331577",
+    "TOL": "2135170983195795815",
     "KBH": "2134634927173873866",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2797,26 +2797,26 @@
     "richmond": "2134436370655391808",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2134798502328975561",
-    "blackstone": "2133547778102215066",
-    "bam": "2132863268800676228",
+    "apollo": "2135016498959991057",
+    "blackstone": "2135002665570414904",
+    "bam": "2135041130957771072",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
     "cbia": "2132578542781399178",
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-21",
-    "brookfield": "2026-12-21",
-    "olson": "2026-12-21",
-    "risewell": "2026-12-21",
-    "rmv": "2026-12-21",
-    "MRP": "2026-12-21",
-    "FOR": "2026-12-21",
-    "FPH": "2026-12-21",
-    "varde": "2026-12-21",
-    "kennedy": "2026-12-21",
-    "walton": "2026-12-21"
+    "taylor": "2026-12-22",
+    "brookfield": "2026-12-22",
+    "olson": "2026-12-22",
+    "risewell": "2026-12-22",
+    "rmv": "2026-12-22",
+    "MRP": "2026-12-22",
+    "FOR": "2026-12-22",
+    "FPH": "2026-12-22",
+    "varde": "2026-12-22",
+    "kennedy": "2026-12-22",
+    "walton": "2026-12-22"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -7998,6 +7998,138 @@
     "freelacountyhousingresourcecenteravailable": [
       0,
       "2026-12-21"
+    ],
+    "importantnoticetolongtermshareholdersoferascainc": [
+      0,
+      "2026-12-22"
+    ],
+    "iskbhomekbhabargainafter46drop": [
+      0,
+      "2026-12-22"
+    ],
+    "lennarstockjusthaditsworstweeksinceapril2020isberkshireearly": [
+      0,
+      "2026-12-22"
+    ],
+    "tollbrothersannouncesopeningoflyraa432unitluxurymultifamilyr": [
+      1,
+      "2026-12-22"
+    ],
+    "tollbrothersinctolopens432unitbostonrentalcommunity": [
+      1,
+      "2026-12-22"
+    ],
+    "weeklyrecaptollbrothersreportsflatrevenuenetincomedown16andi": [
+      1,
+      "2026-12-22"
+    ],
+    "weeklyrecapkbhomeschedules2026resultsreleaseandopensdraperra": [
+      1,
+      "2026-12-22"
+    ],
+    "howtoearn500amonthfromkbhomestockaheadofq4earnings": [
+      0,
+      "2026-12-22"
+    ],
+    "kbhomebofaglobalresearchcutspriceobj": [
+      0,
+      "2026-12-22"
+    ],
+    "meritagehomesrecords043declineto5568inmondaymorningtrading": [
+      0,
+      "2026-12-22"
+    ],
+    "kbhomekbhstrueworthisthehomebuilderreallyabargainatcurrentpr": [
+      0,
+      "2026-12-22"
+    ],
+    "centurycommunitiesnyseccshitsnew52weeklowhereswhy": [
+      0,
+      "2026-12-22"
+    ],
+    "nvrincdirectorandrewsgifts70commonshares": [
+      0,
+      "2026-12-22"
+    ],
+    "lgihomesnasdaqlgihsetsnew52weeklowshouldyousell": [
+      0,
+      "2026-12-22"
+    ],
+    "southerncaliforniahousingcrashpersistsasmonthlypaymentsclimb": [
+      1,
+      "2026-12-22"
+    ],
+    "insidefrankievallismultimilliondollarcaliforniahomesafterleg": [
+      0,
+      "2026-12-22"
+    ],
+    "ihpbrandywinejoinforcesonhousingventure": [
+      1,
+      "2026-12-22"
+    ],
+    "investorpays1444mforaffordablehousingapartmentcommunityincen": [
+      1,
+      "2026-12-22"
+    ],
+    "californiahomebuyerscouldgetloanscoveringupto17ofanewhomespr": [
+      1,
+      "2026-12-22"
+    ],
+    "losangelescountycaliforniacouplelosttheirhomeinthe2025eatonf": [
+      0,
+      "2026-12-22"
+    ],
+    "homebuildersshouldwatchthesesixpolicypressurepointsin2027": [
+      1,
+      "2026-12-22"
+    ],
+    "optionsactiontradersbuyhomebuildersdip": [
+      0,
+      "2026-12-22"
+    ],
+    "jdvancesaysgopmusttacklehousingaffordabilitytoretakecongress": [
+      1,
+      "2026-12-22"
+    ],
+    "constructionbeginson86mdetroitaffordablehousingdevelopment": [
+      0,
+      "2026-12-22"
+    ],
+    "thenrpgroupbreaksgroundonsanantonioaffordablehousingdevelopm": [
+      0,
+      "2026-12-22"
+    ],
+    "colliersarranges218msaleofapartmentcomplexinpasadenacaliforn": [
+      1,
+      "2026-12-22"
+    ],
+    "avadlivingbuys448unitapartmentcommunityinbellevuewashington": [
+      0,
+      "2026-12-22"
+    ],
+    "43ofraleighvotersdoubttheirfuturehereoverhousingcostspollfin": [
+      0,
+      "2026-12-22"
+    ],
+    "rivierabeachsubstituteteacherfindshousingafterhomelessness": [
+      0,
+      "2026-12-22"
+    ],
+    "buffaloawarded45mforofficetohousingconversionproject": [
+      0,
+      "2026-12-22"
+    ],
+    "californiakingtidesmenace16billionworthofhomes": [
+      1,
+      "2026-12-22"
+    ],
+    "managementanalysteconomicdevelopmentcityofmoorpark": [
+      0,
+      "2026-12-22"
+    ],
+    "healthnetpours2mintolodicommons55unitseniorhousingproject": [
+      0,
+      "2026-12-22"
     ]
   },
   "calls": {
