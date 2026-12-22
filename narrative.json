@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-22",
-  "fail_count": 2,
+  "fail_count": 3,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -8149,6 +8149,14 @@
     ],
     "seattlessocialhousingagencyplans150unitsatleasthalffamilysiz": [
       0,
+      "2026-12-22"
+    ],
+    "whopaysforthedirtwhenhomesalesslowhortonpultelennar": [
+      1,
+      "2026-12-22"
+    ],
+    "reportwildfirerebuildingcouldcostlacountynearly35billion": [
+      1,
       "2026-12-22"
     ]
   },
