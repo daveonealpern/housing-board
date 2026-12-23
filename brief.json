@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-23",
   "source": "auto",
   "covered": {
     "DHI": "2026-09-30",
@@ -13,12 +13,12 @@
     "LGIH": "2026-09-30",
     "MHO": "2026-09-30"
   },
-  "headline": "Toll's fiscal 2026 margin fell to 23.7% as incentives rose and fourth-quarter orders dropped 15%.",
+  "headline": "KB Home orders fell 24% in its November quarter as cancellations hit 25% and margin slid.",
   "national": [
-    "Toll Brothers filed its annual report for the fiscal year ended October 31, 2026. It delivered 10,484 homes, down 7%. The filing does not state a standalone fourth-quarter delivery figure. Net contracts for fiscal 2026 were 9,862 homes, down 1%, worth $9.81 billion, flat in dollars.",
-    "The fourth quarter, ended October 31, 2026, was much weaker. Net contracts were 2,217, down 15%, and $2.11 billion, down 16%. Management cites a meaningful slowdown in that quarter. It calls near-term demand trends uncertain but stays positive on the longer-term outlook for new homes.",
-    "Home sales gross margin was 23.7% for fiscal 2026, against 25.6% for fiscal 2025. No adjusted figure is given. Home sales cost of revenues rose to 76.3% of revenues from 74.4%. The filing blames higher incentives, mainly on finished spec inventory, and higher impairments. It says it is raising incentives to balance price and margin with pace. It gives no incentive percentage or dollar figure and no cancellation rate.",
-    "Backlog at October 31, 2026 was 4,097 homes worth $4.81 billion, against 4,647 homes and $5.49 billion a year earlier. That is a drop of about 12% in both homes and dollars. About 99% of backlog is expected to deliver in fiscal 2027. Selling communities rose to 488 from 446. For comparison, Lennar's GAAP gross margin for its November 2026 quarter was 12.2%, so Toll sits far above it."
+    "KB Home reported its fiscal fourth quarter, ended November 30, 2026, in an earnings release filed December 22, 2026. It delivered 3,240 homes, down 10%. Net orders were 1,827, down 24%. Cancellations were 25% of gross orders, against 18% in the November 2025 quarter.",
+    "Gross margin was 14.1%, or 15.3% adjusted. Adjusted housing gross margin was 17.8% a year earlier. KB blames the drop primarily on greater pricing pressures and higher relative land costs. That reads as land taking a larger share of a lower price, though the data does not define the term. The data gives no incentive figure.",
+    "Backlog at November 30, 2026 was 2,985 homes and $1.34 billion, both down 5%. Ending community count was 278, up 3%. KB guides to 280 to 285 ending communities for the first quarter of fiscal 2027. Management says it is matching starts with sales and narrowing its pricing premium to resales. It expects revenues and profitability in the first quarter of fiscal 2027 to be the low points of the year.",
+    "For comparison, Toll's home sales gross margin was 23.7% for fiscal 2026, and its net contracts fell 15% in its October 2026 quarter. Lennar's GAAP gross margin was 12.2% in its November 2026 quarter, and it guides to 11% for the first quarter of fiscal 2027. KB's 14.1% sits between them. Its 24% drop in orders was steeper than Toll's October-quarter decline."
   ],
   "metrics": [
     {
@@ -45,19 +45,6 @@
       "lots_optioned": "122,515",
       "communities": "1,077 avg (+7%)",
       "incentives": "elevated, not quantified"
-    },
-    {
-      "ticker": "KBH",
-      "name": "KB Home",
-      "quarter": "Aug 2026",
-      "deliveries": "2,732 (-19%)",
-      "orders": "2,604 (-12%)",
-      "margin": "16.5% (16.8% adj)",
-      "cancels": "18%",
-      "lots_owned": "60% of 61,581",
-      "lots_optioned": "40% of 61,581",
-      "communities": "277 (+5%)",
-      "incentives": "limited by policy"
     },
     {
       "ticker": "NVR",
@@ -149,30 +136,42 @@
       "lots_optioned": "43,440 home sites optioned (approximately 43,400; total controlled 73,905)",
       "communities": "488 selling communities at Oct 31, 2026, vs 446 at Oct 31, 2025",
       "incentives": "The filing cites higher incentives, principally on finished spec inventory, and says it is increasing incentives to balance price and margin with pace. No incentive percentage or dollar figure is given."
+    },
+    {
+      "ticker": "KBH",
+      "name": "KB HOME",
+      "quarter": "Nov 2026",
+      "deliveries": "3,240 (-10% YoY)",
+      "orders": "1,827 (-24% YoY)",
+      "margin": "14.1% (15.3% adj)",
+      "cancels": "25% of gross orders, compared to 18% a year earlier",
+      "lots_owned": null,
+      "lots_optioned": null,
+      "communities": "Ending community count 278, up 3% YoY (average 278, up 4%); Q1 2027 guidance of 280 to 285 ending communities",
+      "incentives": null
     }
   ],
   "land": [
-    "Toll controlled 73,905 home sites at October 31, 2026. It owned 30,465 and optioned 43,440, so about 59% were optioned. That compares with Lennar at 97% of about 488,000 homesites at November 30, 2026, Pulte at 55% and KB at 40% for the September quarter.",
-    "Toll says its land supply is adequate to maintain operations for several years. With orders falling and communities rising to 488, that points to a builder with little urgency to add lots. This is a reading of the data, not a statement from the filing.",
-    "Inventory impairments were $109.8 million in fiscal 2026, or 1.0% of home sales revenues, against $65.9 million, or 0.6%, in fiscal 2025. Toll's October quarter accounted for $48.0 million of that total, up from $16.4 million. The filing data does not split impairments between land and homes in production. It reports no lot walk-aways, no abandoned deposits and no land prices.",
-    "For other builders, KB abandoned 8,777 lots in its first nine months of fiscal 2026. Pulte reported land-related charges of $37.5 million in its September quarter. Lennar took $163 million of impairments in its November quarter and tied part of its margin decline to higher land costs on lots held longer under option. None of the filings tracked reports falling land prices."
+    "KB held 56,064 lots owned or under contract at November 30, 2026, down 13%. About 63% were owned and 37% were under contract. Land investment fell 13% to $2.26 billion for fiscal 2026. Among the builders tracked, that is the largest owned share. Toll had 59% of its 73,905 home sites optioned at October 31, 2026. Lennar had 97% of about 488,000 homesites under options or pending contracts at November 30, 2026. Pulte was at 55% for its September quarter.",
+    "KB's response to weaker orders is to buy less land and start fewer homes. It says it is matching starts with sales. It is also running a companywide effort to cut the cost of every home, including development, directs and overhead. The release data reports no lot walk-aways, no deposit write-offs and no impairment figure for the November quarter. KB had abandoned 8,777 optioned lots in the first nine months of fiscal 2026. The November-quarter data does not update that number.",
+    "Other builders show the same pattern in their land charges. Toll took $109.8 million of inventory impairments in fiscal 2026, against $65.9 million in fiscal 2025, with $48.0 million in its October quarter. Pulte reported land-related charges of $37.5 million in its September quarter. Lennar took $163 million of impairments in its November quarter and tied part of its margin decline to higher land costs on lots held longer under option. None of the filings tracked reports falling land prices. KB's phrase, higher relative land costs, points to land costs that have not adjusted to lower selling prices."
   ],
   "socal": [
-    "Toll's annual report does not break out Southern California. It has a risk factor saying a significant portion of its revenues, inventory and income from operations is concentrated in California. It adds that home sales gross margin in California tends to be higher than the company average. No California margin or share figure is given.",
-    "Toll's Pacific region covers California, Oregon and Washington. For fiscal 2026 it had 1,325 deliveries, down 9%, at an average delivered price of $1,699.3K, up 16%. Net contracts were 1,104, down 9%. Backlog was 300 homes, down 42%. Pre-tax income was $404.8 million, up 1%. The data gives no Pacific margin and no state split, so none of this is a Southern California read.",
-    "Other western reads come from September-quarter filings and Lennar's November quarter. Horton's Southwest region, which includes California, saw cancellations rise to 19% from 15%, tied particularly to Las Vegas and Southern California. Century took a $19.1 million impairment in its West segment, which is California and Washington. KB's West Coast segment was the exception, with orders up 8% and backlog value up 22%. Lennar's West segment delivered 4,629 homes at an average price of $567,000 in its November quarter, with 3,528 orders.",
+    "KB's release does not break out California. Its West Coast segment had 1,210 deliveries out of 3,240 companywide, at an average selling price of $636,500, against $649,700 a year earlier. That is a decline of about 2%. The data gives no West Coast orders, margin or state split. The release also states that KB is relocating its corporate headquarters from Los Angeles, California to Tempe, Arizona in 2027. The data says nothing about what that means for its California divisions or land buying.",
+    "Other western reads are carried from earlier filings and cover multiple states. Toll's Pacific region, which covers California, Oregon and Washington, had 1,325 deliveries in fiscal 2026, down 9%, at an average delivered price of $1,699.3K. Its Pacific net contracts were 1,104, down 9%, and backlog was 300 homes, down 42%. Toll's risk factors say a significant portion of its revenues, inventory and income from operations is concentrated in California, and that California margin tends to be above its company average. No figure is given.",
+    "In its September-quarter filing, D.R. Horton said cancellations in its Southwest region, which includes California, rose to 19% from 15%. It tied the increase particularly to Las Vegas and Southern California. Century took a $19.1 million impairment in its West segment, which is California and Washington, in the September quarter. KB's West Coast orders were up 8% and backlog value up 22% in its August quarter, but its November-quarter orders for that segment are not in the data. Lennar's West segment delivered 4,629 homes at an average price of $567,000 in its November quarter, with 3,528 orders.",
     "Tri Pointe reported Homebuilding Southern California as a named segment until Sumitomo Forestry completed its acquisition on May 14, 2026. Tri Pointe became a private subsidiary on that date, so that disclosure ended."
   ],
   "ventura": [
-    "No public builder discloses at county level. Ventura appears in none of these filings, including Toll's and Lennar's. Anything county-specific attributed to a builder filing is extrapolation.",
+    "No public builder discloses at county level. Ventura appears in none of these filings, including KB's November-quarter release, Toll's annual report and Lennar's November-quarter filing. Anything county-specific attributed to a builder filing is extrapolation.",
     "The resale side, from Redfin's October 2026 county data: median sale price $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%, with a 52-day median time on market and sales at 98.2% of list.",
     "KB Home sells at Beltramo Ranch in the county, and the new-home pipeline countywide is thin for a county of this size. Neither point comes from a filing.",
     "The two items that belong on the radar are regulatory, not corporate. The 2025 California Building Standards Code and local County amendments took effect for all applications submitted on or after January 1, 2026. AB 1308 requires the County to inspect completed residential work of one to ten units within ten business days, with a miss treated as a Housing Accountability Act violation. That second one is real leverage on close-out timing."
   ],
   "takeaway": [
-    "Toll's margin is still high at 23.7%, but it is falling because of incentives on finished spec homes. A builder discounting standing inventory is not short of product. With 30,465 lots owned, 43,440 optioned and several years of supply by its own account, a seller should expect Toll to be selective and slow to commit to new land. That is an inference from the data.",
-    "Toll's Pacific numbers cover three states and a price point near $1.7 million. They say nothing on Ventura. Do not read them onto a Ventura site. The same applies to Lennar's West average of $567,000.",
-    "The September-quarter evidence stands. KB abandoned 8,777 lots and Pulte walked from options, so deposit and extension terms matter as much as headline price. With Lennar guiding to an 11% margin for the first quarter of fiscal 2027, anyone holding a PSA with a high-volume builder should expect slower takedowns and pressure on price."
+    "KB's November quarter shows a builder cutting land exposure. Lots owned or under contract fell 13% and land investment fell 13% to $2.26 billion for fiscal 2026. Management expects the first quarter of fiscal 2027 to be the low point. A seller with a KB contract or a pitch in front of KB should expect slower takedowns and tighter underwriting through that period. This is an inference from the data.",
+    "KB blames margin pressure partly on higher relative land costs. Buyers like that tend to push to reprice land that was underwritten at older, higher home prices. Toll is discounting finished spec homes, Lennar guides to an 11% margin for the first quarter of fiscal 2027, and none of the filings tracked reports falling land prices. Expect pressure on price and on terms rather than outright walk-aways, and treat deposit and extension terms as seriously as headline price.",
+    "KB's West Coast figures, Toll's Pacific figures and Lennar's West figures cover several states and say nothing about Ventura. Do not read them onto a Ventura site. KB's planned move of its headquarters from Los Angeles to Tempe in 2027 is a fact worth noting, but the data gives no read on its Southern California land appetite."
   ],
   "metric_history": {
     "DHI": [
@@ -263,6 +262,16 @@
         "orders_yoy_pct": -11.7,
         "margin_pct": 16.5,
         "cancel_rate_pct": 18.0
+      },
+      {
+        "quarter": "2026-11-30",
+        "source": "earnings release",
+        "deliveries_units": 3240,
+        "deliveries_yoy_pct": -10,
+        "orders_units": 1827,
+        "orders_yoy_pct": -24,
+        "margin_pct": 14.1,
+        "cancel_rate_pct": 25
       }
     ],
     "TOL": [
@@ -345,20 +354,20 @@
   "app": {
     "signals": [
       {
+        "value": "56,064",
+        "text": "KB Home lots owned or under contract at November 30, 2026, down 13%"
+      },
+      {
+        "value": "$2.26B",
+        "text": "KB Home land investment in fiscal 2026, down 13%"
+      },
+      {
         "value": "$109.8M",
         "text": "Toll inventory impairments in fiscal 2026, up from $65.9M"
       },
       {
-        "value": "59%",
-        "text": "of Toll's 73,905 controlled home sites are optioned, not owned"
-      },
-      {
         "value": "$163M",
         "text": "Lennar inventory impairments in its November quarter"
-      },
-      {
-        "value": "97%",
-        "text": "of Lennar's about 488,000 homesites held under options or pending contracts"
       },
       {
         "value": "8,777",
@@ -386,9 +395,9 @@
       },
       {
         "name": "KB Home \u00b7 West Coast",
-        "stat": "Orders up 8%",
-        "tone": "better",
-        "text": "Backlog value up 22%, communities up 25%. The one western book that is growing."
+        "stat": "1,210 deliveries",
+        "tone": "worse",
+        "text": "Average price $636,500, down from $649,700. No West Coast orders given; companywide orders fell 24%."
       },
       {
         "name": "Century \u00b7 West (CA, WA)",
@@ -429,6 +438,14 @@
         "text": "Tri Pointe became a private subsidiary of Sumitomo Forestry on May 14, 2026 and no longer reports its Southern California segment. Dream Finders closed on Beazer on Oct. 20, 2026."
       },
       {
+        "label": "KB HQ move",
+        "text": "KB Home plans to move its corporate headquarters from Los Angeles to Tempe, Arizona in 2027. The data does not say what changes for its California divisions."
+      },
+      {
+        "label": "KB low point",
+        "text": "KB expects revenues and profitability in the first quarter of fiscal 2027 to be the year's low points. It guides to 280 to 285 ending communities."
+      },
+      {
         "label": "Toll pace",
         "text": "Toll's orders fell 15% in its October quarter and backlog fell to 4,097 homes. Communities still rose to 488 from 446, and its October-quarter release guided to 8% to 10% community growth in fiscal 2027."
       },
@@ -439,6 +456,10 @@
     ],
     "cost_notes": [
       {
+        "who": "KB Home",
+        "text": "Its November-quarter release gives no build cost or cycle time figure. Management is running a companywide effort to cut the cost of every home, including development, directs and overhead. Adjusted margin fell to 15.3% from 17.8% on pricing pressure and higher relative land costs."
+      },
+      {
         "who": "Lennar",
         "text": "Cost per square foot fell about 6% in fiscal 2026 and cycle time was 120 days from 130. Both ticked up in the November quarter as immigration enforcement became more prevalent."
       },
@@ -447,21 +468,17 @@
         "text": "The fiscal 2026 annual report gives no build cost figure and no cycle time number, only faster cycles than fiscal 2025. Cost of revenues rose to 76.3% of revenues from 74.4%."
       },
       {
-        "who": "Century, KB, Meritage",
-        "text": "Direct costs were falling: Century down 2% from its June quarter. KB said costs turned up late in its August quarter on tariffs and fuel."
+        "who": "Century, Meritage",
+        "text": "Direct costs were falling in their September-quarter filings, with Century down 2% from its June quarter."
       },
       {
         "who": "Horton, NVR, Pulte, M/I",
         "text": "Lot costs and incentives were the main margin drag in the September quarter. Horton's average cost per home closed rose while its price fell 2%."
       }
     ],
-    "cost_summary": "Lennar cut construction cost per square foot about 6% in fiscal 2026, yet its November-quarter margin was 12.2% on higher land costs and lower revenue per square foot. Toll gives no build cost figure; its margin fell to 23.7% on incentives and $109.8M of impairments.",
-    "macro_note": "Toll calls near-term demand uncertain after a meaningful slowdown in its October quarter and gives no rate comment, while the nine September-quarter filers tied weaker demand to mortgage rates near 7%.",
+    "cost_summary": "KB Home gives no build cost or cycle time figure for its November quarter and blames its adjusted margin drop to 15.3% from 17.8% on pricing pressure and higher relative land costs. It is running a companywide effort to cut the cost of every home, while Lennar cut cost per square foot about 6% in fiscal 2026.",
+    "macro_note": "KB's data gives no rate comment, but it shows weaker demand, with orders down 24% and cancellations at 25% of gross orders against 18%, and management expects the first quarter of fiscal 2027 to be the low point.",
     "next_filings": [
-      {
-        "name": "KB Home annual report",
-        "when": "January"
-      },
       {
         "name": "D.R. Horton first quarter",
         "when": "late January"
@@ -469,8 +486,8 @@
     ]
   },
   "construction": {
-    "as_of": "2026-12-19",
-    "summary": "Toll's annual report gives no build cost figure. It says construction cycle times were faster in fiscal 2026 than in fiscal 2025, with no number, and that build-to-order homes generally take nine to twelve months. Toll's home sales cost of revenues rose to 76.3% of revenues from 74.4%, driven by higher incentives and impairments of $109.8M against $65.9M. For contrast, Lennar cut cost per square foot about 6% in fiscal 2026 and cycle time was 120 days from 130.",
+    "as_of": "2026-12-23",
+    "summary": "KB Home gives no build cost or cycle time figure in its November-quarter release. It says its adjusted margin fell to 15.3% from 17.8% on greater pricing pressures and higher relative land costs. It is running a companywide effort to reduce the cost of every home, including development, directs and overhead. Lennar cut cost per square foot about 6% in fiscal 2026 and cut cycle time to 120 days from 130, while Toll's cost of revenues rose to 76.3% of revenues from 74.4%.",
     "market": [
       {
         "label": "Residential construction inputs",
@@ -536,12 +553,12 @@
       {
         "ticker": "KBH",
         "name": "KB Home",
-        "period": "Aug 2026 qtr",
+        "period": "Nov 2026 qtr",
         "build_cost": "Direct costs on homes started in the quarter were below both the prior quarter and the prior year, but rose late in the quarter on tariffs, fuel and inflation.",
         "cycle_time": "99 days built-to-order, 19% faster than a year earlier; targeting 90",
-        "drivers": "Lower construction costs offset pricing pressure and higher land costs. Names tariffs and U.S.-Canada countervailing duties on steel, lumber, drywall and concrete.",
-        "margin": "16.5%; guides 16.0% to 16.6% for the November quarter, ex charges",
-        "source": "10-Q and Sept. 22 call"
+        "drivers": "Adjusted housing gross margin fell to 15.3% from 17.8%, primarily reflecting greater pricing pressures and higher relative land costs.",
+        "margin": "14.1% (15.3% adj)",
+        "source": "Earnings release for the quarter ending 2026-11-30"
       },
       {
         "ticker": "CCS",
@@ -741,6 +758,11 @@
     "LEN": {
       "acc": "0001628280-26-079770",
       "filed": "2026-12-16",
+      "period": "2026-11-30"
+    },
+    "KBH": {
+      "acc": "0000795266-26-000085",
+      "filed": "2026-12-22",
       "period": "2026-11-30"
     }
   }

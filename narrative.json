@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-22",
-  "fail_count": 3,
+  "checked": "2026-12-23",
+  "fail_count": 4,
   "seen": [
     "market:Public builder share prices:2026-11-23",
     "market:Land banker share prices:2026-11-23",
@@ -2782,10 +2782,10 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2135027512480600364",
+    "LEN": "2135389903558955268",
     "PHM": "2083285617983545601",
-    "TOL": "2135170983195795815",
-    "KBH": "2134634927173873866",
+    "TOL": "2135540973329682825",
+    "KBH": "2135495624589988332",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -2797,26 +2797,26 @@
     "richmond": "2134436370655391808",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2135016498959991057",
+    "apollo": "2135362750796694008",
     "blackstone": "2135002665570414904",
-    "bam": "2135041130957771072",
+    "bam": "2135407809621635313",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
     "cbia": "2132578542781399178",
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-22",
-    "brookfield": "2026-12-22",
-    "olson": "2026-12-22",
-    "risewell": "2026-12-22",
-    "rmv": "2026-12-22",
-    "MRP": "2026-12-22",
-    "FOR": "2026-12-22",
-    "FPH": "2026-12-22",
-    "varde": "2026-12-22",
-    "kennedy": "2026-12-22",
-    "walton": "2026-12-22"
+    "taylor": "2026-12-23",
+    "brookfield": "2026-12-23",
+    "olson": "2026-12-23",
+    "risewell": "2026-12-23",
+    "rmv": "2026-12-23",
+    "MRP": "2026-12-23",
+    "FOR": "2026-12-23",
+    "FPH": "2026-12-23",
+    "varde": "2026-12-23",
+    "kennedy": "2026-12-23",
+    "walton": "2026-12-23"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -8158,6 +8158,274 @@
     "reportwildfirerebuildingcouldcostlacountynearly35billion": [
       1,
       "2026-12-22"
+    ],
+    "millrosepropertiesincmrpdeclares080quarterlydividend": [
+      0,
+      "2026-12-23"
+    ],
+    "millrosepropertiesraisesquarterlydividendto080ashareprioriti": [
+      1,
+      "2026-12-23"
+    ],
+    "millrosepropertiesdeclares080quarterlydividendpershare": [
+      0,
+      "2026-12-23"
+    ],
+    "millrosepropertiesmrpdeclares080quarterlydividend14yield": [
+      0,
+      "2026-12-23"
+    ],
+    "millrosepropertiessets080dividendprioritizesexcessearningsfo": [
+      1,
+      "2026-12-23"
+    ],
+    "form8kmillrosepropertiesfordec22": [
+      0,
+      "2026-12-23"
+    ],
+    "fivepointholdingsllcclassamarketcapfwbfp9": [
+      0,
+      "2026-12-23"
+    ],
+    "millrosepropertiesannouncesfourthquarterdividendandcapitalal": [
+      1,
+      "2026-12-23"
+    ],
+    "form8kmillrosepropertiesincfor22decemberbyinvestingcom": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomeq4earningscallhighlights": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomekbhq4revenuedown10marginfalls": [
+      1,
+      "2026-12-23"
+    ],
+    "231drhortonhomesplannedinmesaadjacenttoapachejunction": [
+      1,
+      "2026-12-23"
+    ],
+    "lenequityactionreminderfaruqifaruqillpremindslennarnyselenin": [
+      0,
+      "2026-12-23"
+    ],
+    "extremenetworksandlennarhavebeenhighlightedaszacksbullandbea": [
+      0,
+      "2026-12-23"
+    ],
+    "lennarstockdives29inpast6monthsshouldinvestorssteerclear": [
+      0,
+      "2026-12-23"
+    ],
+    "tollbrothersincmarketcapnysetol": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomesweakoutlooksignalsmorepainaheadforhomebuilderstocks": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomesalesfallashousingmarketworsens": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeseesrockystartto2027asborrowingcostsstayhigh": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeceosaysthereshiddentaxonnewhomebuyersanditsover70kperh": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeq4earningsdisappointashousingmarketconditionsdeteriora": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomefiscalq4earningssnapshot": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomereportsfourthquarter2026revenuesof154billionanddiluted": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomekbhmissesq4earningsestimates": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeq42026earningscallislive": [
+      1,
+      "2026-12-23"
+    ],
+    "centurycommunitiesincmarketcapfwbcct": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomelacksvisibilityinto2027housingmarketmarkettalk": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomemarketcapnysekbh": [
+      0,
+      "2026-12-23"
+    ],
+    "earningscalltranscriptkbhomemissesq42026estimatessharesslipa": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhome2026q4resultsearningscallpresentationkbh20261222": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomereports2026resultsfourthquarterrevenue154billioneps107": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomekbhq4revenuefalls9dilutedepsdropsto107": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeearningsinfocuscanmarginsholdamidratepressure": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeprofitfallsasordersdrop24andmarginscontract": [
+      1,
+      "2026-12-23"
+    ],
+    "fulltranscriptkbhomeq42026earningscall": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeasofnov30totalliquidityof127bincluding1875mofcashandca": [
+      1,
+      "2026-12-23"
+    ],
+    "centurycommunitiesstockhits52weeklowat4166usd": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomeearningsmissedby015revenuefellshortofestimates": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomeq42026slidesearningsmissasmarginscompresssharply": [
+      1,
+      "2026-12-23"
+    ],
+    "couldkbhomenysekbhpostlowerepsthanusd192asmortgagerateshover": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomekbhq4revenue154beps107bothmiss": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomekbhmissesq4epsby15cmissesonrevenue": [
+      1,
+      "2026-12-23"
+    ],
+    "earningsflashkbhkbhomereportsq4revenue154bvsfactsetestof156b": [
+      1,
+      "2026-12-23"
+    ],
+    "cankbhomenysekbhholdupagainstausd119epsforecastasmortgagecos": [
+      0,
+      "2026-12-23"
+    ],
+    "afterhoursquarterlyresultskbhomedisappointsdoubly": [
+      1,
+      "2026-12-23"
+    ],
+    "kbhomereportsaftertheclosewithepsseenfallingtousd119asmortga": [
+      0,
+      "2026-12-23"
+    ],
+    "kbhomeq42026profitfallsto655million": [
+      1,
+      "2026-12-23"
+    ],
+    "nvrincmarketcapnysenvr": [
+      0,
+      "2026-12-23"
+    ],
+    "lgihomesincmarketcaplsa1w61x": [
+      0,
+      "2026-12-23"
+    ],
+    "mihomesincmarketcapls888374": [
+      0,
+      "2026-12-23"
+    ],
+    "72millioninstatefundingtobuild206housingunitsindowntownlasan": [
+      1,
+      "2026-12-23"
+    ],
+    "newsomoversawbigchangestohousingpolicywhatdoescaliforniahave": [
+      1,
+      "2026-12-23"
+    ],
+    "modularhousingissupposedtobecheaperitscomplicated": [
+      0,
+      "2026-12-23"
+    ],
+    "interrarealtybrokers42msaleofluxuryapartmentbuildinginchicag": [
+      0,
+      "2026-12-23"
+    ],
+    "domainlmxdbreakgroundon1bapartmentdevelopmentonbrooklynwater": [
+      0,
+      "2026-12-23"
+    ],
+    "lincolnavenuecommunitiesunderwayon40unitaffordablehousingcom": [
+      0,
+      "2026-12-23"
+    ],
+    "ryanshomeserviceslauncheslimitedtimechristmassavingspromotio": [
+      0,
+      "2026-12-23"
+    ],
+    "mercyhousingfilesnewproposalnearbroadwayinsacramento": [
+      0,
+      "2026-12-23"
+    ],
+    "sarasotaregionsurveyfinds57nameaffordablehousingatopconcern": [
+      0,
+      "2026-12-23"
+    ],
+    "parepublicansunveilhousingpackagetoeaseshortage": [
+      0,
+      "2026-12-23"
+    ],
+    "venturacountyhomepricesupslightlyinnovember": [
+      1,
+      "2026-12-23"
+    ],
+    "madisoncountyadoptionday2026fosterkidsfindhomes": [
+      0,
+      "2026-12-23"
+    ],
+    "barricadedmanatoxnardmobilehomeeventuallyarrested": [
+      0,
+      "2026-12-23"
+    ],
+    "sanjosemayormahantoutshousingreformhomelesspilotdata": [
+      0,
+      "2026-12-23"
+    ],
+    "431scrockerstaffordablehousingproposalinskidrow": [
+      1,
+      "2026-12-23"
+    ],
+    "spearpartnersexpandsmodularhousinginwarrenmichigan": [
+      0,
+      "2026-12-23"
+    ],
+    "henricohabitatprojectfinishes3dprintedwallshomestarget2027co": [
+      0,
+      "2026-12-23"
     ]
   },
   "calls": {
@@ -8293,46 +8561,46 @@
     "KBH": {
       "ticker": "KBH",
       "name": "KB Home",
-      "acc": "0000795266-26-000068",
-      "filed": "2026-09-22",
-      "release_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000068/kbh-20260922.htm",
-      "transcript_url": "https://finance.yahoo.com/markets/stocks/articles/kb-home-kbh-q3-2026-161319137.html",
-      "transcript_source": "finance.yahoo.com",
-      "source": "call",
-      "period": "Q3 FY2026",
-      "headline": "Weaker demand and higher rates cut the Q4 price and margin outlook, driven by Southern California, while full-year delivery guidance holds.",
-      "west": "Management said Southern California caused the Q4 outlook cut. Slower third quarter sales reduced closings of higher-priced homes, the mix of communities delivering shifted, and some high-ASP openings were missed. Together these account for about $20,000 of the lower Q4 ASP. A more competitive market and price adjustments in response to higher rates also hurt margins. The CEO said he was not pleas",
+      "acc": "0000795266-26-000085",
+      "filed": "2026-12-22",
+      "release_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/kbh-20261222.htm",
+      "transcript_url": null,
+      "transcript_source": null,
+      "source": "release",
+      "period": "Q4 FY2026",
+      "headline": "Management said conditions worsened, so it is cutting costs and pricing closer to resales, and expects Q1 2027 to be the year's low point.",
+      "west": "",
       "points": [
         {
           "topic": "demand",
-          "text": "Management said conditions weakened since June. Traffic was down about 10% year over year, sales softened in July and August, and net orders fell year over year as cautious buyers waited."
+          "text": "Management said conditions became more challenging as buyers paused purchases. Net orders were 1,827, down 24%. Monthly orders per community were 2.2 versus 3.0, and cancellations rose to 25% of gross orders from 18%."
         },
         {
           "topic": "rates",
-          "text": "Management said rising mortgage rates and a Fed hike hurt affordability, and rates rose another 20 to 30 basis points since August. Faster 99 day builds make early rate locks easier, so incentive adjustments stay minimal."
+          "text": "Management blamed mortgage rates rising further early in the quarter, persistent inflation and geopolitical worries for buyer hesitation. It launched a companywide effort to cut the cost of every home to compete on affordability."
+        },
+        {
+          "topic": "pricing",
+          "text": "Management said resale inventory has normalized and resale pricing keeps softening. It plans to narrow its pricing premium to resales in each submarket. Average selling price was $469,900 versus $465,600 a year earlier."
         },
         {
           "topic": "margins_costs",
-          "text": "Reported adjusted housing gross margin was 16.8% versus 18.9% a year ago, up from 15.7% in Q2, helped by a 74% Built to Order mix. Management expects slightly higher Q4 direct costs from fuel and tariffs."
-        },
-        {
-          "topic": "guidance",
-          "text": "Management expects Q4 deliveries of 3,000 to 3,500, housing revenue of $1.45 billion to $1.65 billion, ASP near $480,000 (prior view $500,000), and gross margin of 16% to 16.6%. Full-year gross margin is guided to 16% to 16.2%."
-        },
-        {
-          "topic": "west",
-          "text": "Management said Southern California drove the roughly $20,000 Q4 ASP cut through slower sales, community mix and missed openings, and competitive pricing pressured its margins. Northern California is performing as expected."
+          "text": "Housing gross margin was 14.1% versus 17.0%, or 15.3% versus 17.8% excluding inventory charges. Management cited pricing pressure and higher relative land costs. SG&A improved to 9.4% of housing revenues from 10.0%."
         },
         {
           "topic": "land",
-          "text": "Management cited over 61,000 lots owned or controlled and nearly $725 million of land spend, with the increase mostly development and fees. The executive chairman expects land spend to come down a little."
+          "text": "Land and development investment for the year fell 13% to $2.26 billion. Lots owned or under contract fell 13% to 56,064, about 63% owned. Management said it is matching starts with sales."
         },
         {
           "topic": "capital",
-          "text": "Management repurchased about 890,000 shares and plans up to $50 million more in Q4. Debt-to-capital was 35.7%, liquidity was $942 million, and the long-term 22% gross margin target stays."
+          "text": "Liquidity was $1.27 billion, with $115.0 million borrowed on the credit facility. Debt to capital was 32.1%. The company repurchased $30.0 million of stock in the quarter and $205.0 million for the year."
+        },
+        {
+          "topic": "guidance",
+          "text": "The CEO expects Q1 2027 revenues and profitability to be the year's low points. Guidance: 2,000 to 2,100 deliveries, $900 to $950 million housing revenue, 11.2% to 12.8% gross margin, and 280 to 285 communities."
         }
       ],
-      "as_of": "2026-11-24"
+      "as_of": "2026-12-23"
     },
     "CCS": {
       "ticker": "CCS",

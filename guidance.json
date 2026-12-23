@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "name": "Guidance Track Record",
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "about": "Each row is one promise a public builder made to investors (next-quarter volume and margin guidance, and full-year guidance) and what it later reported. 'verified' means the figure was checked against an SEC filing, a company release or a verbatim call transcript. Operating guidance only; not investment advice.",
  "companies": {
   "TOL": {
@@ -901,14 +901,17 @@
    "metric": "margin",
    "lo": 16.0,
    "hi": 16.6,
-   "actual": null,
+   "actual": 15.3,
    "guide_src": "Q3 FY26 release 2026-09-22 (SEC Ex. 99.1)",
    "guide_type": "filing",
    "guide_verified": true,
    "guide_checked": "2026-12-06",
-   "act_src": null,
-   "act_type": null,
-   "act_verified": false
+   "act_src": "FY26 Q4 release 2026-12-22 (SEC Ex. 99.1, 0000795266-26-000085, auto)",
+   "act_type": "filing",
+   "act_verified": true,
+   "act_checked": "2026-12-23",
+   "auto": true,
+   "act_quote": "Excluding the above-mentioned inventory-related charges, the housing gross profit margin was 15.3%, compared to 17.8%"
   },
   {
    "co": "KBH",
@@ -2957,6 +2960,42 @@
    "act_src": "Pending",
    "act_type": null,
    "act_verified": false
+  },
+  {
+   "co": "KBH",
+   "fq": "FY27 Q1",
+   "period_end": "2027-02",
+   "metric": "volume",
+   "lo": 0.9,
+   "hi": 0.95,
+   "actual": null,
+   "guide_src": "FY26 Q4 release 2026-12-22 (SEC Ex. 99.1, 0000795266-26-000085, auto)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-23",
+   "auto": true,
+   "guide_quote": "Housing revenues in the range of $900.0 million to $950.0 million.",
+   "act_src": "Pending",
+   "act_type": null,
+   "act_verified": false
+  },
+  {
+   "co": "KBH",
+   "fq": "FY27 Q1",
+   "period_end": "2027-02",
+   "metric": "margin",
+   "lo": 11.2,
+   "hi": 12.8,
+   "actual": null,
+   "guide_src": "FY26 Q4 release 2026-12-22 (SEC Ex. 99.1, 0000795266-26-000085, auto)",
+   "guide_type": "filing",
+   "guide_verified": true,
+   "guide_checked": "2026-12-23",
+   "auto": true,
+   "guide_quote": "Housing gross profit margin in the range of 11.2% to 12.8%, assuming no inventory-related charges.",
+   "act_src": "Pending",
+   "act_type": null,
+   "act_verified": false
   }
  ],
  "annual_guides": [
@@ -4319,11 +4358,16 @@
    "seeded": "entered by hand before automation"
   },
   "KBH": {
-   "acc": "0000795266-26-000068",
-   "filed": "2026-09-22",
-   "checked": "2026-12-12",
-   "written": [],
-   "seeded": "entered by hand before automation"
+   "acc": "0000795266-26-000085",
+   "filed": "2026-12-22",
+   "checked": "2026-12-23",
+   "written": [
+    "FY26 Q4 margin",
+    "FY27 Q1 volume guide",
+    "FY27 Q1 margin guide"
+   ],
+   "seeded": "entered by hand before automation",
+   "need_call": false
   },
   "DHI": {
    "acc": "0000882184-26-000119",
