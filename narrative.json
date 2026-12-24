@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -984,7 +984,36 @@
     "https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
     "https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/",
     "https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/",
-    "https://www.housingwire.com/articles/ai-inflation-mortgage-rates/"
+    "https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
+    "data:T10Y2Y:2026-12-23",
+    "data:DGS2:2026-12-22",
+    "data:DGS10:2026-12-22",
+    "data:DGS30:2026-12-22",
+    "data:SOFR:2026-12-22",
+    "data:SOFR30DAYAVG:2026-12-23",
+    "data:SOFR90DAYAVG:2026-12-23",
+    "data:BAMLC0A4CBBB:2026-12-22",
+    "data:BAMLH0A0HYM2:2026-12-22",
+    "data:HSN1F:2026-11-01",
+    "data:MSACSR:2026-11-01",
+    "data:CABPPRIV:2026-11-01",
+    "data:DCOILWTICO:2026-12-22",
+    "market:Public builder share prices:2026-12-22",
+    "market:Land banker share prices:2026-12-22",
+    "market:Construction commodity futures:2026-12-24",
+    "call:0000795266-26-000085:transcript",
+    "https://www.ocregister.com/2026/12/21/southern-california-housing-crash-persists-as-monthly-payments-climb-72/",
+    "https://www.ocbj.com/oc-homepage/ihp-brandywine-join-forces-on-housing-venture/",
+    "https://www.msn.com/en-us/news/other/judge-deals-major-blow-to-huge-backyard-housing-plan-in-california-beach-town/ar-AA2jC6J6",
+    "https://www.msn.com/en-us/money/real-estate/ventura-county-home-prices-up-slightly-in-november/ar-AA2k9v7D",
+    "https://www.msn.com/en-us/money/real-estate/ventura-county-tenants-got-a-break-from-rent-increases-here-s-how/ar-AA2jhk3g",
+    "https://hoodline.com/2026/12/k-hovnanian-locks-up-a-land-deal-at-st-cloud-s-four-seasons-at-crossprairie/",
+    "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
+    "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
+    "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
+    "https://www.housingwire.com/articles/purser-brokerage-owned-back-office-platform-nationwide-launch/",
+    "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+    "https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -994,11 +1023,11 @@
     ],
     "PERMIT": [
       "2026-11-01",
-      1191000.0
+      1214000.0
     ],
     "PERMIT1": [
       "2026-11-01",
-      743000.0
+      752000.0
     ],
     "HOUST1F": [
       "2026-11-01",
@@ -1021,32 +1050,32 @@
       11.06767
     ],
     "T10Y2Y": [
-      "2026-12-22",
+      "2026-12-23",
       0.17
     ],
     "DGS2": [
-      "2026-12-21",
-      4.86
+      "2026-12-22",
+      4.85
     ],
     "DGS10": [
-      "2026-12-21",
+      "2026-12-22",
       5.02
     ],
     "DGS30": [
-      "2026-12-21",
+      "2026-12-22",
       5.41
     ],
     "SOFR": [
-      "2026-12-21",
+      "2026-12-22",
       4.17
     ],
     "SOFR30DAYAVG": [
-      "2026-12-22",
-      4.03936
+      "2026-12-23",
+      4.04772
     ],
     "SOFR90DAYAVG": [
-      "2026-12-22",
-      3.9642
+      "2026-12-23",
+      3.96756
     ],
     "DPRIME": [
       "2026-12-14",
@@ -1061,20 +1090,20 @@
       6.55
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-21",
-      121.0
+      "2026-12-22",
+      122.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-21",
-      357.0
+      "2026-12-22",
+      358.0
     ],
     "HSN1F": [
-      "2026-10-01",
-      701000.0
+      "2026-11-01",
+      562000.0
     ],
     "MSACSR": [
-      "2026-10-01",
-      8.0
+      "2026-11-01",
+      10.1
     ],
     "EXHOSLUSM495S": [
       "2026-11-01",
@@ -1117,8 +1146,8 @@
       1.48
     ],
     "CABPPRIV": [
-      "2026-10-01",
-      8599.0
+      "2026-11-01",
+      6053.0
     ],
     "CASTHPI": [
       "2026-07-01",
@@ -1133,8 +1162,8 @@
       5.0
     ],
     "DCOILWTICO": [
-      "2026-12-15",
-      77.73
+      "2026-12-22",
+      86.64
     ],
     "WPU081": [
       "2026-11-01",
@@ -1166,99 +1195,92 @@
     ]
   },
   "px": {
-    "DHI": 129.98,
-    "LEN": 62.76,
-    "PHM": 112.77,
-    "NVR": 4804.88,
-    "TOL": 130.16,
-    "KBH": 38.7,
-    "MTH": 56.35,
-    "CCS": 43.0,
-    "LGIH": 33.9,
-    "MHO": 114.32,
-    "MRP": 22.85,
-    "FOR": 19.49,
-    "FPH": 3.99,
-    "LBR=F": 541.5,
-    "HRC=F": 1488.0,
-    "HG=F": 5.451,
-    "ALI=F": 2700.0,
-    "CL=F": 81.73,
-    "HO=F": 3.313,
-    "NG=F": 3.179
+    "DHI": 131.24,
+    "LEN": 63.32,
+    "PHM": 113.06,
+    "NVR": 4828.59,
+    "TOL": 130.49,
+    "KBH": 39.59,
+    "MTH": 55.78,
+    "CCS": 42.76,
+    "LGIH": 33.98,
+    "MHO": 114.12,
+    "MRP": 23.66,
+    "FOR": 19.58,
+    "FPH": 4.15,
+    "LBR=F": 526.5,
+    "HRC=F": 1493.0,
+    "HG=F": 5.4835,
+    "ALI=F": 2685.0,
+    "CL=F": 81.33,
+    "HO=F": 3.3064,
+    "NG=F": 3.175
   },
-  "next_id": 975,
-  "since": "2026-12-21",
-  "as_of": "2026-12-23",
-  "headline": "KB Home said Dec 22 that orders fell 24% and cancellations rose to 25%, and guided first-quarter results as the year's low point.",
+  "next_id": 1004,
+  "since": "2026-12-23",
+  "as_of": "2026-12-24",
+  "headline": "November new home sales fell to 562,000, the lowest since 2022, and supply rose to 10.1 months from 8.0.",
   "sections": {
     "national": [
-      "KB Home reported Dec 22 that fourth-quarter net orders fell 24% to 1,827 and cancellations rose to 25% of gross orders from 18% [940]. Housing gross margin was 14.1% against 17.0%, and management cited pricing pressure and higher relative land costs [940]. CEO Robert McGibney said first-quarter revenue and profit will be the year's low points [938]. KB guided 2,000 to 2,100 deliveries and a margin of 11.2% to 12.8% [940]. Management said it will narrow its premium to resales and cut the cost of every home, including development [938]. Lots owned or under contract fell 13% to 56,064 [940]. TradingView and BigGo reported it withheld full-year guidance [945][947].",
+      "KB Home reported Dec 22 that fourth-quarter net orders fell 24% to 1,827 and cancellations rose to 25% of gross orders from 18% [940]. Housing gross margin was 14.1% against 17.0% [940]. CEO Robert McGibney said first-quarter revenue and profit will be the year's low points [938]. KB guided 2,000 to 2,100 deliveries and a margin of 11.2% to 12.8% [940]. KB's management confirmed on the call that it is deferring full-year guidance [991]. It targets a 10% premium to resale [991]. Lots owned or under contract fell 13% to 56,064 and land spend fell 28% to $477 million [940][991]. Management said weak deals are being deferred and it expects sellers to become more flexible [991].",
       "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 and deliveries fell 16% to 19,448, both below the guidance this narrative cited on Nov 23 [815][816]. Gross margin was 12.2%, or 14.4% before $163 million of impairments, against 15.5% to 16.0% guided [815][816]. Profit sank to $14 million from $490 million [852]. Lennar's management said the market weakened faster than expected and incentives rose to 12.8% of revenue [816]. It guided the first quarter to about 16,000 orders and an 11% margin, and about 70,000 deliveries for 2027 [816]. Miami Today's Dec 23 headline says Lennar sees 10% fewer home sales in 2027 [941].",
-      "On land, Lennar's management said prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. Toll filed its 10-K on Dec 18, showing a 23.7% fiscal 2026 margin, 30,465 lots owned and 43,440 optioned, so expect it to be selective [869][870]. Toll's management said it assumes 9% incentives for fiscal 2027 and renegotiated several deals [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178]. Net orders fell at every other builder that reported the summer quarter, from M/I down 2% to Meritage down 15% [155][8].",
-      "Single-family starts fell 15.4% year on year to 786,000 in November, and permits fell 18.2% to 743,000 [793][794]. Most forecasters expect starts to fall 1% to 4% in 2027 [849]. The 10-year rose to 5.02% on Dec 21 from 4.99% on Dec 17 [927]. At the Dec 17 spread of 216 basis points over the 7.15% 30-year, sub-7% needs the 10-year near 4.84% [861]. Prime held at 7.25% on Dec 14 [732]. High yield spreads eased to 357 basis points and BBB to 121 on Dec 21, from 371 and 125 [933][932]. SOFR's 30-day average was 4.04% on Dec 22 [930]. Steel was up 58.3% and diesel 56.6% year to date on Dec 23 [936]."
+      "On land, Lennar's management said prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. Toll filed its 10-K on Dec 18, showing a 23.7% fiscal 2026 margin, 30,465 lots owned and 43,440 optioned, so expect it to be selective [869][870]. Toll's management said it assumes 9% incentives for fiscal 2027 and renegotiated several deals [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178].",
+      "New home sales fell to 562,000 in November, the lowest since 2022, and supply rose to 10.1 months from 8.0 [984][985][1002]. HousingWire put the drop at 11%, so October may have been revised [1002]. Starts fell 15.4% to 786,000 and permits fell 18.2% to 743,000 [793][794]. The 10-year was 5.02% on Dec 22, and sub-7% needs it near 4.84% at the Dec 17 spread of 216 basis points [977][861]. Prime held at 7.25% on Dec 14 [732]. High yield spreads were 358 basis points and BBB 122 on Dec 22, and SOFR's 30-day average was 4.05% on Dec 23 [983][982][980]. Steel was up 58.8% and diesel 56.3% year to date on Dec 24 [990]."
     ],
     "west": [
-      "Horton's Southwest region lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looked like the exception in its summer quarter, with net orders up 8% to 937, but KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. The Dec 22 release excerpt gives no West Coast figures, and company-wide orders fell 24% [938][940]. Century's West segment lost $13.5 million before tax after $19.1 million of impairments [159].",
+      "Horton's Southwest region lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looked like the exception in its summer quarter, with net orders up 8% to 937, but KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. The Dec 22 call ended that exception: West Coast orders fell to 645 from 823 and the average price to $636,500 from $649,700 [991]. KB's CEO said its Northern California pipeline of homes at $1.4 million and up is still strong [991].",
       "Toll's Pacific segment saw contracts fall to 235 from 285 and backlog to 300 from 521 [468]. A Dec 11 brief puts its average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020 [832][854]. Patch and NBC Palm Springs reported Dec 18 that San Diego and Riverside County sales fell by double digits [881][882], and Pasadena Now said Los Angeles County did too [901]. Mortgage Professional America reported Dec 21 that California pending home sales plunged 20.5% [923]. Pending sales lead closings, so that points to weaker closings into early 2027. KB's management said Dec 22 that resale inventory has normalized and resale pricing keeps softening [940].",
-      "Millrose declared a $0.80 quarterly dividend on Dec 22 and said it will put earnings above that into buybacks under its $250 million authorization, rather than expand its balance sheet [939]. That suggests less new land bank capital for sellers, which is an inference. TOKENPOST called the dividend a 1.3% raise, but the 8-K gives no prior figure [966]. Forbes reported Dec 17 that builders have cut prices but land sellers have not [855]. Five Point's management said Oct 22 it will likely defer some 2026 land sales [163]. Lennar's Las Vegas Cashman Center deal is reported at 1,200 homes and $36 million by Dealroom and 1,000 homes on 50 acres by Yahoo Finance, so the count is unsettled [819][911]."
+      "Millrose declared a $0.80 quarterly dividend on Dec 22 and said it will put earnings above that into buybacks under its $250 million authorization, rather than expand its balance sheet [939]. That suggests less new land bank capital for sellers, which is an inference. Forbes reported Dec 17 that builders have cut prices but land sellers have not [855]. California permits fell 23% year on year to 6,053 in November [986]. That points to fewer starts and lot takedowns into 2027, which is an inference. Lennar's Las Vegas Cashman Center deal is reported at 1,200 homes and $36 million by Dealroom and 1,000 homes on 50 acres by Yahoo Finance, so the count is unsettled [819][911]."
     ],
     "ventura": [
-      "No public builder discloses at county level. Ventura appears in none of these filings, including KB Home's Dec 22 results [938]. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and KB's management said Dec 22 it will narrow its pricing premium to resales in each submarket [940]. Whether that reaches Beltramo Ranch is unknown. The new-home pipeline countywide is thin for a county of this size.",
+      "No public builder discloses at county level. Ventura appears in none of these filings, including KB Home's Dec 22 results [938]. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and KB's management said Dec 22 it will narrow its pricing premium to resales in each submarket [940]. It targets about 10% all-in and says most pricing moves are already made [991]. Whether that reaches Beltramo Ranch is unknown, and the call gave West Coast figures only. The new-home pipeline countywide is thin for a county of this size.",
       "City Ventures, a private builder, held a grand opening for Walnut Park in Simi Valley on Nov 14 [42]. The Ventura County Star reported on Nov 18 that Simi Valley annexed 302 acres with plans for a large development [153]. The reporting seen here gives no unit count or builder, so timing and entitlement path are unknown. AB 1308 requires the County to inspect completed work on one to ten units within ten business days, real leverage on close-out timing. On Dec 10, Hoodline reported the Thousand Oaks Council voted to purchase the stalled Quality Inn housing site [616].",
-      "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%. The Ventura County Star reported on Nov 18 that county home prices dipped to a two-year low in October [168]. On Nov 24 this narrative said prices may soften further. The Star reported Dec 22 that county prices rose slightly in November [960]. The headline gives no figure or comparison period, so it does not yet settle the gap with Redfin. Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall [398]."
+      "Redfin's October county data show a median sale price of $862,100, up 0.5% from a year earlier, on 509 sales, down 12.7%. The Ventura County Star reported on Nov 18 that county home prices dipped to a two-year low in October [168]. On Nov 24 this narrative said prices may soften further. The Star reported Dec 22 that county prices rose slightly in November [960][995]. The headline gives no figure or comparison period, so it does not yet settle the gap with Redfin. Realtor.com reported Dec 4 that Oxnard has more homes available as list prices fall [398]."
     ]
   },
   "changes": [
     {
-      "text": "KB Home reported Dec 22 that fourth-quarter orders fell 24%, cancellations rose to 25% and housing gross margin fell to 14.1%, citing higher relative land costs.",
+      "text": "New home sales fell to 562,000 in November, the lowest since 2022, and months of supply rose to 10.1 from 8.0.",
       "refs": [
-        938,
-        940,
-        937
+        984,
+        985,
+        1002
       ]
     },
     {
-      "text": "KB guided first-quarter fiscal 2027 to 2,000 to 2,100 deliveries and an 11.2% to 12.8% margin as the year's low point, launched a cost-cutting push including development, and withheld full-year guidance.",
+      "text": "KB Home's Dec 22 call showed West Coast orders of 645 against 823 and an average price of $636,500 against $649,700, ending its West Coast exception.",
       "refs": [
-        938,
-        940,
-        945,
-        947
+        991
       ]
     },
     {
-      "text": "Millrose declared a $0.80 dividend on Dec 22 and will direct excess earnings to buybacks rather than balance sheet growth.",
+      "text": "KB's land and development spend fell 28% to $477 million, weak deals are being deferred, and management expects sellers to become more flexible.",
       "refs": [
-        939,
-        965,
-        966
+        991,
+        998
       ]
     },
     {
-      "text": "The Ventura County Star reported Dec 22 that county home prices rose slightly in November, with no figure given.",
+      "text": "KB targets about a 10% premium to resale, $20,000 of cost savings per home and confirmed it defers full-year guidance.",
       "refs": [
-        960
+        991
       ]
     },
     {
-      "text": "Credit spreads eased further (high yield 357 basis points, BBB 121 on Dec 21) while the 10-year rose to 5.02% and steel reached 58.3% above its year-start level.",
+      "text": "California permits fell 23% year on year to 6,053 in November.",
       "refs": [
-        927,
-        932,
-        933,
-        936
+        986
       ]
     }
   ],
   "revisions": [
     {
-      "claim_id": "c20",
-      "earlier": "On Nov 24 this narrative said Ventura County resale prices, at a two-year low in October, may soften further as sales stay down, and that November data should settle the gap with Redfin's 0.5% annual gain.",
-      "now": "The Ventura County Star reported Dec 22 that county home prices rose slightly in November, with no figure or comparison period in the headline.",
-      "why": "A single month's headline points up, not down, but without a figure it cannot be reconciled with the October low or Redfin's 0.5% gain, so the softening call is withdrawn pending data.",
+      "claim_id": "c84",
+      "earlier": "The Dec 23 narrative said KB's West Coast segment looked like the exception in its summer quarter, and that the Dec 22 release excerpt gave no West Coast figures.",
+      "now": "KB's Dec 22 call shows West Coast orders of 645 against 823 and an average price of $636,500 against $649,700.",
+      "why": "The earnings call transcript supplied the West Coast numbers the release excerpt lacked, and they show the segment weakened as well.",
       "refs": [
-        960
+        991
       ]
     }
   ],
@@ -1282,15 +1304,6 @@
       "note": "Lennar missed both on Dec 16."
     },
     {
-      "id": "c7",
-      "section": "national",
-      "text": "LGI expects 4,600 to 4,800 closings in 2026 (narrowed guidance, Nov 3).",
-      "status": "retired",
-      "made": "2026-11-23",
-      "updated": "2026-12-09",
-      "note": "Stale; covered by the entry-level takedown claim c4."
-    },
-    {
       "id": "c12",
       "section": "ventura",
       "text": "AB 1308's ten-business-day inspection deadline for one to ten unit projects gives real leverage on close-out timing.",
@@ -1300,15 +1313,6 @@
       "note": ""
     },
     {
-      "id": "c13",
-      "section": "national",
-      "text": "Century's lowered 2026 delivery forecast points to more entry-level builders trimming volume, which would slow lot takedowns into 2027.",
-      "status": "retired",
-      "made": "2026-11-24",
-      "updated": "2026-12-09",
-      "note": "Merged into c4, c34 and c44."
-    },
-    {
       "id": "c14",
       "section": "west",
       "text": "With Southern California sales at a 21-year low and the California median price now dipping to $886,760 (Nov 23), land buyers will press on price and terms before resale prices fall much further.",
@@ -1316,15 +1320,6 @@
       "made": "2026-11-24",
       "updated": "2026-11-24",
       "note": "Dec 21 pending sales plunge of 20.5% (mpamag) supports the view."
-    },
-    {
-      "id": "c15",
-      "section": "ventura",
-      "text": "Ventura Planning's employee housing code and zoning changes (supported Nov 23) are worth tracking through adoption.",
-      "status": "retired",
-      "made": "2026-11-24",
-      "updated": "2026-12-09",
-      "note": "Stale; no new evidence and minor for market-rate land."
     },
     {
       "id": "c16",
@@ -1402,10 +1397,10 @@
       "id": "c27",
       "section": "national",
       "text": "New home supply of 8.0 months (October) is still above the roughly six months that has historically preceded builder price cuts, so incentives stay elevated even as October sales rose.",
-      "status": "open",
+      "status": "confirmed",
       "made": "2026-11-30",
-      "updated": "2026-11-30",
-      "note": ""
+      "updated": "2026-12-24",
+      "note": "November supply rose to 10.1 months and sales fell to 562,000 (Dec 23)."
     },
     {
       "id": "c32",
@@ -1451,15 +1446,6 @@
       "made": "2026-12-07",
       "updated": "2026-12-18",
       "note": "Replaced by a claim using Dec 18 readings: diesel 56.0%, steel 50.4%."
-    },
-    {
-      "id": "c40",
-      "section": "national",
-      "text": "Toll's fiscal 2027 guide of 8,500 to 9,500 deliveries at about 25.0% adjusted margin, after contracts per community fell to 4.6 from 6.0, points to slower luxury demand; expect Toll to stay selective on land despite planned 8% to 10% community growth.",
-      "status": "confirmed",
-      "made": "2026-12-08",
-      "updated": "2026-12-09",
-      "note": "Dec 11 brief: 59% of lots under option, disciplined land buying"
     },
     {
       "id": "c41",
@@ -1707,7 +1693,7 @@
     {
       "id": "c68",
       "section": "west",
-      "text": "Lennar's statement that sellers are offering better terms (Dec 16) and C.A.R.'s report of California home sales at their lowest since May 2020 (Dec 17) point to more California land sellers conceding terms before price; watch for closed trades and land banker strain.",
+      "text": "Lennar's statement that sellers are offering better terms (Dec 16), C.A.R.'s report of California home sales at their lowest since May 2020 (Dec 17) and KB's expectation on Dec 22 that sellers become more flexible point to more California land sellers conceding terms before price; watch for closed trades and land banker strain.",
       "status": "open",
       "made": "2026-12-18",
       "updated": "2026-12-18",
@@ -1770,7 +1756,7 @@
     {
       "id": "c75",
       "section": "national",
-      "text": "KB Home's first-quarter fiscal 2027 guide (2,000 to 2,100 deliveries, 11.2% to 12.8% margin, Dec 22), with orders down 24% and lots owned or under contract down 13%, means sellers with KB contracts should expect slower takedowns and repricing requests through spring 2027, with pressure on price and terms rather than walk-aways.",
+      "text": "KB Home's first-quarter fiscal 2027 guide (2,000 to 2,100 deliveries, 11.2% to 12.8% margin, Dec 22), with orders down 24%, lots owned or under contract down 13% and land spend down 28% to $477 million, means sellers with KB contracts should expect slower takedowns, deferrals of weak deals and repricing requests through spring 2027.",
       "status": "open",
       "made": "2026-12-23",
       "updated": "2026-12-23",
@@ -1779,7 +1765,7 @@
     {
       "id": "c76",
       "section": "national",
-      "text": "With the 10-year at 5.02% on Dec 21 and the Dec 17 spread of 216 basis points, sub-7% needs the 10-year near 4.84%, so mortgage rates stay above 7% unless the 10-year falls about 18 basis points or the spread narrows.",
+      "text": "With the 10-year at 5.02% on Dec 22 and the Dec 17 spread of 216 basis points, sub-7% needs the 10-year near 4.84%, so mortgage rates stay above 7% unless the 10-year falls about 18 basis points or the spread narrows.",
       "status": "open",
       "made": "2026-12-23",
       "updated": "2026-12-23",
@@ -1788,7 +1774,7 @@
     {
       "id": "c77",
       "section": "national",
-      "text": "With high yield at 357 basis points and BBB at 121 on Dec 21 and SOFR's 30-day average at 4.04% on Dec 22, floating land and construction loan costs stay high; renewed spread widening would tighten financing for smaller land buyers.",
+      "text": "With high yield at 358 basis points and BBB at 122 on Dec 22 and SOFR's 30-day average at 4.05% on Dec 23, floating land and construction loan costs stay high; renewed spread widening would tighten financing for smaller land buyers.",
       "status": "open",
       "made": "2026-12-23",
       "updated": "2026-12-23",
@@ -1797,7 +1783,7 @@
     {
       "id": "c78",
       "section": "national",
-      "text": "With steel up 58.3% and diesel up 56.6% year to date on Dec 23, and KB's companywide push to cut development costs (Dec 22), expect builders to press land sellers to absorb site work costs in bids.",
+      "text": "With steel up 58.8% and diesel up 56.3% year to date on Dec 24, and KB's target of $20,000 of savings per home (Dec 22), expect builders to press land sellers to absorb site work costs in bids.",
       "status": "open",
       "made": "2026-12-23",
       "updated": "2026-12-23",
@@ -1824,11 +1810,74 @@
     {
       "id": "c81",
       "section": "ventura",
-      "text": "KB's plan to narrow its premium to resales in each submarket (Dec 22) may affect pricing at Beltramo Ranch, but KB gives no county data; look for local price moves rather than reading its filings onto Ventura.",
+      "text": "KB's plan to narrow its premium to resales in each submarket, with a 10% all-in target (Dec 22), may affect pricing at Beltramo Ranch, but KB gives no county data; look for local price moves rather than reading its filings onto Ventura.",
       "status": "open",
       "made": "2026-12-23",
       "updated": "2026-12-23",
       "note": ""
+    },
+    {
+      "id": "c82",
+      "section": "national",
+      "text": "With new home supply at 10.1 months and November sales at 562,000 (Dec 23), builders will keep cutting price and leaning on incentives through winter, so lot takedowns stay slow; watch December sales and whether October was revised.",
+      "status": "open",
+      "made": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "id": "c83",
+      "section": "west",
+      "text": "California permits down 23% year on year to 6,053 in November (Dec 23) point to fewer starts and lot takedowns in the state into early 2027; the series does not say whether it is single-family only.",
+      "status": "open",
+      "made": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": ""
+    },
+    {
+      "id": "c84",
+      "section": "west",
+      "text": "KB's West Coast segment is an exception to weak California demand (summer quarter orders up 8% to 937).",
+      "status": "contradicted",
+      "made": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": "Dec 22 call showed West Coast orders of 645 against 823 and a lower average price."
+    },
+    {
+      "id": "c7",
+      "section": "national",
+      "text": "LGI expects 4,600 to 4,800 closings in 2026 (narrowed guidance, Nov 3).",
+      "status": "retired",
+      "made": "2026-11-23",
+      "updated": "2026-12-09",
+      "note": "Stale; covered by the entry-level takedown claim c4."
+    },
+    {
+      "id": "c13",
+      "section": "national",
+      "text": "Century's lowered 2026 delivery forecast points to more entry-level builders trimming volume, which would slow lot takedowns into 2027.",
+      "status": "retired",
+      "made": "2026-11-24",
+      "updated": "2026-12-09",
+      "note": "Merged into c4, c34 and c44."
+    },
+    {
+      "id": "c15",
+      "section": "ventura",
+      "text": "Ventura Planning's employee housing code and zoning changes (supported Nov 23) are worth tracking through adoption.",
+      "status": "retired",
+      "made": "2026-11-24",
+      "updated": "2026-12-09",
+      "note": "Stale; no new evidence and minor for market-rate land."
+    },
+    {
+      "id": "c40",
+      "section": "national",
+      "text": "Toll's fiscal 2027 guide of 8,500 to 9,500 deliveries at about 25.0% adjusted margin, after contracts per community fell to 4.6 from 6.0, points to slower luxury demand; expect Toll to stay selective on land despite planned 8% to 10% community growth.",
+      "status": "confirmed",
+      "made": "2026-12-08",
+      "updated": "2026-12-09",
+      "note": "Dec 11 brief: 59% of lots under option, disciplined land buying"
     },
     {
       "id": "c3",
@@ -1994,18 +2043,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25",
-      "headline": "D.R. Horton's CEO says the builder is not betting on lower mortgage rates in 2027 as it trims starts.",
-      "changes": [
-        "On Nov 25, ResiClub reported that D.R. Horton's CEO said the company is not betting on lower mortgage rates in 2027.",
-        "Lance Lambert wrote Nov 24 that Horton is cutting starts as unsold inventory climbs above pre-pandemic levels.",
-        "The Los Angeles Case-Shiller index slowed to 1.0% year over year in September, and California's house price index was 970.6 for July, up 0.6% from a year earlier.",
-        "Steel futures rose to 52.4% and diesel to 73.0% year to date on Nov 25, and the 10-year held at 4.92% on Nov 23.",
-        "Yahoo reported Nov 24 that developers are eyeing Southern California golf courses for housing, with neighbors opposed."
-      ],
-      "revisions": []
-    },
     {
       "date": "2026-11-30",
       "headline": "October new-home sales rose to 701,000, the highest this year, even as builders trimmed starts and mortgage rates held near 7.2%.",
@@ -2338,16 +2375,23 @@
         "Mortgage Professional America reported Dec 21 that California pending home sales plunged 20.5%, adding to the statewide sales slump and pointing to weaker closings into early 2027."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "KB Home said Dec 22 that orders fell 24% and cancellations rose to 25%, and guided first-quarter results as the year's low point.",
+      "changes": [
+        "KB Home reported Dec 22 that fourth-quarter orders fell 24%, cancellations rose to 25% and housing gross margin fell to 14.1%, citing higher relative land costs.",
+        "KB guided first-quarter fiscal 2027 to 2,000 to 2,100 deliveries and an 11.2% to 12.8% margin as the year's low point, launched a cost-cutting push including development, and withheld full-year guidance.",
+        "Millrose declared a $0.80 dividend on Dec 22 and will direct excess earnings to buybacks rather than balance sheet growth.",
+        "The Ventura County Star reported Dec 22 that county home prices rose slightly in November, with no figure given.",
+        "Credit spreads eased further (high yield 357 basis points, BBB 121 on Dec 21) while the 10-year rose to 5.02% and steel reached 58.3% above its year-start level."
+      ],
+      "revisions": [
+        "The Ventura County Star reported Dec 22 that county home prices rose slightly in November, with no figure or comparison period in the headline."
+      ]
     }
   ],
   "sources": {
-    "8": {
-      "title": "LGI Homes, Inc. 8-K (results of operations, Reg FD disclosure)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1580670/000158067026000085/lgih-20261103.htm",
-      "source": "SEC EDGAR",
-      "date": "2026-11-03",
-      "kind": "8-K"
-    },
     "42": {
       "title": "City Ventures Celebrates Grand Opening of Walnut Park in Simi Valley This Saturday, November 14th",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUnB4aWdNNXZmVlpzYUdlZzhCa0VIdDduenFoN08yOWlmemJGZVJHUURBdHM3Zkp3UnJ0T2lrc1YzRUJzWjZwZEVfanBlMzJzbnhRUGg2ajY0dFBGdHJtbGpDSDhMU1VLV2xFM3IzZVRrM2ZwTFRsS01mVWhyWGtTQml6RGNKODdSdnpIYlM4N2syQjdDdmJsQXRTME1XSnZhQ2VCY1BkRXc5WDVXQWk2dVhqR2J4OUVkZFZsSjVJU1ZBTlE4NG9fbkswSjMzWENSUk02Vl9zdEo0SElsc1NjaEZkSVN4ZTJ4?oc=5",
@@ -2361,27 +2405,6 @@
       "source": "Ventura County Star",
       "date": "2026-11-18",
       "kind": "news"
-    },
-    "155": {
-      "title": "LGI Homes management, Q3 FY2026: Management said affordability and higher rates cut orders 61%, but margins, costs and balance sheet improved; closings guidance narrowed to 4,600 to 4,800.",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/lgi-homes-lgih-q3-2026-earnings-call-transcript/",
-      "source": "earnings call",
-      "date": "2026-11-03",
-      "kind": "call"
-    },
-    "159": {
-      "title": "Century Communities management, Q3 FY2026: Management said a sharp rise in mortgage rates hurt orders, deliveries and margins, so it cut full year guidance and expects higher incentives in Q4.",
-      "url": "https://finance.yahoo.com/real-estate/articles/century-communities-ccs-q3-2026-041351373.html",
-      "source": "earnings call",
-      "date": "2026-10-28",
-      "kind": "call"
-    },
-    "163": {
-      "title": "Five Point Holdings management, Q3 2026: Weak housing demand leads Five Point to likely defer 2026 land sales and revise full-year net income guidance to about $20 million.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1574197/000157419726000032/fph-20261022.htm",
-      "source": "earnings release",
-      "date": "2026-10-22",
-      "kind": "call"
     },
     "165": {
       "title": "KB Home management, Q3 FY2026: Weaker demand and higher rates cut the Q4 price and margin outlook, driven by Southern California, while full-year delivery guidance holds.",
@@ -2502,13 +2525,6 @@
       "date": "2026-12-17",
       "kind": "news"
     },
-    "849": {
-      "title": "Single-family starts plunge to COVID-level low, with no relief in sight",
-      "url": "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
-      "source": "HousingWire",
-      "date": "2026-12-17",
-      "kind": "news"
-    },
     "852": {
       "title": "Lennar\u2019s quarterly profit sinks from $490 million to $14 million",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNjFpd2IzWkdHNnFjOXQyVE5jcHdwc1lzU293dTJjWUU1V2w5bXBLNk9FTUFUY1Y3RnFmMnNVLXptT0pBMk5rMHp4UkJqT1dFWmNRRURKX3NFMUg1Nm5IV3hMVngyblZ4UW8za21jb3A1OXhLbUNUQUlFbGhQSnM?oc=5",
@@ -2586,48 +2602,6 @@
       "date": "2026-12-21",
       "kind": "news"
     },
-    "927": {
-      "title": "10-year Treasury: 5.02% for 2026-12-21",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "source": "FRED",
-      "date": "2026-12-21",
-      "kind": "data"
-    },
-    "930": {
-      "title": "SOFR 30-day average: 4.04% for 2026-12-22",
-      "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG",
-      "source": "FRED",
-      "date": "2026-12-22",
-      "kind": "data"
-    },
-    "932": {
-      "title": "BBB corporate spread: 121.0 for 2026-12-21",
-      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-      "source": "FRED",
-      "date": "2026-12-21",
-      "kind": "data"
-    },
-    "933": {
-      "title": "High yield spread: 357.0 for 2026-12-21",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "source": "FRED",
-      "date": "2026-12-21",
-      "kind": "data"
-    },
-    "936": {
-      "title": "Construction commodity futures closes through 2026-12-23",
-      "url": "",
-      "source": "Yahoo Finance",
-      "date": "2026-12-23",
-      "kind": "market"
-    },
-    "937": {
-      "title": "Filing brief rewritten 2026-12-23: KB Home orders fell 24% in its November quarter as cancellations hit 25% and margin slid.",
-      "url": "",
-      "source": "Builder brief on this board",
-      "date": "2026-12-23",
-      "kind": "brief"
-    },
     "938": {
       "title": "KB HOME 8-K (results of operations)",
       "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/kbh-20261222.htm",
@@ -2656,20 +2630,6 @@
       "date": "2026-12-23",
       "kind": "news"
     },
-    "945": {
-      "title": "KB Home Sounds Alarm on Housing Demand, Defers Full-Year Outlook",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEhSWXQxenJYUTVYRnpwb0RDRXdzUEhrc1NyLVUtbEtKNXVCbDRYSDN3VWtjdUJzT3h4eG5xRE5xbGdKZXpxOHU4aTRwTnpSTk9MejZJbXI4R1oweWNiSnNiMVlKTmNqYy03NW5hYmZiUDM2WEZYb2tmLUlnSXFrN0h3VHpQSFBFdTlwTmgyc3pMOGVSQXlmeFJUeWstTGZDVkNzd2laTjB6R2dxTlF5aElfekVMZmZ3RE95eHFtQQ?oc=5",
-      "source": "TradingView",
-      "date": "2026-12-23",
-      "kind": "news"
-    },
-    "947": {
-      "title": "KB Home Posts 8.5% Revenue Drop in Fiscal Q4 as Mortgage Rates, Inflation Weigh; Withholds Full-Year Outlook",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DZXJnNExqTnFHb1hDTnI0WXNEcUhKZHAydkw0ci1kRzl1V0lRWTJNS1NFMWJRZGhVRUV2V3dkOTNkb3MtMkJIUjNjaDZkUnRpV3hreW9yYVdJR3ZTX3ZpLWpaMzM5Z0JYZG1TamY2X3FyU2hfNEE?oc=5",
-      "source": "BigGo Finance",
-      "date": "2026-12-23",
-      "kind": "news"
-    },
     "960": {
       "title": "Ventura County home prices up slightly in November",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnlXYzdVNU9JaDhubExxMUdZd1pSNTh2Mk5NTTM1ZDRTM1czWUx6b2ZrQ2RlXzUxaWhMZ1JxaEJPTzhyQ0NuenhkcEdKLVRxcU5qNUtqc3Q0aDNuaks4eWNzWlJRaXNxZmFfYzB1X0w5cFRJdkFIOWVXemNwWm5qdHdWRVdEZmdtbG80WjVCMWE1a2tGbEJIejlKRjVxUngy?oc=5",
@@ -2677,22 +2637,92 @@
       "date": "2026-12-22",
       "kind": "news"
     },
-    "965": {
-      "title": "Millrose Properties Sets $0.80 Dividend, Prioritizes Excess Earnings for Buybacks",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVDBSSTRhZUktUGh0OUw4QVRTaXJwWnJVQ2R0bjh3dkdFRVdrVzEwSG9pTTZYWURqYjlZaXlOaE1Pc0FKMVVZSHRIOE1DdGR5S3NHTmtrUU45SDU5R1Q3UmNrdWZSZGZPaEdBNDVINEpkdkdSNE9jaGgwVjJkOG1PTHpYMlVlNXh5UHZtck90TUZsQ3g2di1rMTVrQWQ1TVBGZFJIekZWclNwc0tqYklGRHoxZmdaUW95alRXTXVPcEdIRFNiZ0FLOXJQa2NoQkhjRHFxYUt6OVE?oc=5",
-      "source": "TradingView",
+    "977": {
+      "title": "10-year Treasury: 5.02% for 2026-12-22",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source": "FRED",
+      "date": "2026-12-22",
+      "kind": "data"
+    },
+    "980": {
+      "title": "SOFR 30-day average: 4.05% for 2026-12-23",
+      "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG",
+      "source": "FRED",
+      "date": "2026-12-23",
+      "kind": "data"
+    },
+    "982": {
+      "title": "BBB corporate spread: 122.0 for 2026-12-22",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+      "source": "FRED",
+      "date": "2026-12-22",
+      "kind": "data"
+    },
+    "983": {
+      "title": "High yield spread: 358.0 for 2026-12-22",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source": "FRED",
+      "date": "2026-12-22",
+      "kind": "data"
+    },
+    "984": {
+      "title": "New home sales: 562,000 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/HSN1F",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "985": {
+      "title": "Months supply, new homes: 10.10 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/MSACSR",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "986": {
+      "title": "California permits authorized: 6,053 for 2026-11-01",
+      "url": "https://fred.stlouisfed.org/series/CABPPRIV",
+      "source": "FRED",
+      "date": "2026-11-01",
+      "kind": "data"
+    },
+    "990": {
+      "title": "Construction commodity futures closes through 2026-12-24",
+      "url": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-24",
+      "kind": "market"
+    },
+    "991": {
+      "title": "KB Home management, Q4 FY2026: Weak demand hit margins; management is pricing near resale levels, cutting costs, expects Q1 to be the year's low, and defers full-year guidance.",
+      "url": "https://finance.yahoo.com/real-estate/articles/kb-home-kbh-q4-2026-152826121.html",
+      "source": "earnings call",
+      "date": "2026-12-22",
+      "kind": "call"
+    },
+    "995": {
+      "title": "Ventura County home prices up slightly in November",
+      "url": "https://www.msn.com/en-us/money/real-estate/ventura-county-home-prices-up-slightly-in-november/ar-AA2k9v7D",
+      "source": "",
       "date": "2026-12-22",
       "kind": "news"
     },
-    "966": {
-      "title": "Millrose Properties Raises Quarterly Dividend 1.3% to $0.80",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tb2VydWM1WFdPNTRLZEhjZ1ZQczQ4d2d4UGhvZ2RINXp2eF9hdWpCbmhqMS1wcmt0LUpYMFU5eTY5TEE0WndDWUhGLVZUX1VTdERtRTFxaWs?oc=5",
-      "source": "TOKENPOST",
-      "date": "2026-12-22",
+    "998": {
+      "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
+      "url": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
+      "source": "HousingWire",
+      "date": "2026-12-23",
+      "kind": "news"
+    },
+    "1002": {
+      "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
+      "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+      "source": "HousingWire",
+      "date": "2026-12-23",
       "kind": "news"
     }
   },
-  "evidence_count": 50,
+  "evidence_count": 29,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -2822,10 +2852,10 @@
   },
   "x_resolved": "2026-11-24",
   "x_since": {
-    "LEN": "2135389903558955268",
+    "LEN": "2135752288710869284",
     "PHM": "2083285617983545601",
-    "TOL": "2135540973329682825",
-    "KBH": "2135495624589988332",
+    "TOL": "2135888262279700722",
+    "KBH": "2135722089155837964",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -2837,8 +2867,8 @@
     "richmond": "2134436370655391808",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2135362750796694008",
-    "blackstone": "2135002665570414904",
+    "apollo": "2135743838920618188",
+    "blackstone": "2135781492177469550",
     "bam": "2135407809621635313",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -2846,17 +2876,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-23",
-    "brookfield": "2026-12-23",
-    "olson": "2026-12-23",
-    "risewell": "2026-12-23",
-    "rmv": "2026-12-23",
-    "MRP": "2026-12-23",
-    "FOR": "2026-12-23",
-    "FPH": "2026-12-23",
-    "varde": "2026-12-23",
-    "kennedy": "2026-12-23",
-    "walton": "2026-12-23"
+    "taylor": "2026-12-24",
+    "brookfield": "2026-12-24",
+    "olson": "2026-12-24",
+    "risewell": "2026-12-24",
+    "rmv": "2026-12-24",
+    "MRP": "2026-12-24",
+    "FOR": "2026-12-24",
+    "FPH": "2026-12-24",
+    "varde": "2026-12-24",
+    "kennedy": "2026-12-24",
+    "walton": "2026-12-24"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -8582,6 +8612,14 @@
     "whatdoeskbhomenysekbhexpectafterafourthquarterwithlowerdeliv": [
       1,
       "2026-12-23"
+    ],
+    "khovnanianlocksupalanddealatstcloudsfourseasonsatcrossprairi": [
+      1,
+      "2026-12-24"
+    ],
+    "visionaryhomebuildersnamesnewceo": [
+      0,
+      "2026-12-24"
     ]
   },
   "calls": {
@@ -8720,43 +8758,44 @@
       "acc": "0000795266-26-000085",
       "filed": "2026-12-22",
       "release_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/kbh-20261222.htm",
-      "transcript_url": null,
-      "transcript_source": null,
-      "source": "release",
+      "transcript_url": "https://finance.yahoo.com/real-estate/articles/kb-home-kbh-q4-2026-152826121.html",
+      "transcript_source": "finance.yahoo.com",
+      "source": "call",
       "period": "Q4 FY2026",
-      "headline": "Management said conditions worsened, so it is cutting costs and pricing closer to resales, and expects Q1 2027 to be the year's low point.",
-      "west": "",
+      "headline": "Weak demand hit margins; management is pricing near resale levels, cutting costs, expects Q1 to be the year's low, and defers full-year guidance.",
+      "west": "The CEO said the Northern California lot and community pipeline is still coming through strong, with homes at $1.4 million and up that can move revenue and margin mix. Weaker Q4 sales mean less Q1 pull-through, but he expects a ramp through 2027. West Coast results showed orders of 645 versus 823, and average price of $636,500 versus $649,700. Management also said it is optimistic that California'",
       "points": [
         {
           "topic": "demand",
-          "text": "Management said conditions became more challenging as buyers paused purchases. Net orders were 1,827, down 24%. Monthly orders per community were 2.2 versus 3.0, and cancellations rose to 25% of gross orders from 18%."
+          "text": "Net orders fell 24% to 1,827, monthly orders per community were 2.2 versus 3.0, and cancellations hit 25%. Management said it chose not to chase price on build-to-order sales; backlog ended down 5%."
         },
         {
           "topic": "rates",
-          "text": "Management blamed mortgage rates rising further early in the quarter, persistent inflation and geopolitical worries for buyer hesitation. It launched a companywide effort to cut the cost of every home to compete on affordability."
+          "text": "Management said higher mortgage rates and inflation early in the quarter pushed buyers aside. It expects affordability to stay difficult after the Fed's latest rate increase, and buydowns now cost more."
         },
         {
           "topic": "pricing",
-          "text": "Management said resale inventory has normalized and resale pricing keeps softening. It plans to narrow its pricing premium to resales in each submarket. Average selling price was $469,900 versus $465,600 a year earlier."
+          "text": "Average selling price was $470,000, below the prior implied $480,000, after more price cuts and concessions. Management targets about a 10% all-in premium to resale and said most pricing moves are already made."
         },
         {
           "topic": "margins_costs",
-          "text": "Housing gross margin was 14.1% versus 17.0%, or 15.3% versus 17.8% excluding inventory charges. Management cited pricing pressure and higher relative land costs. SG&A improved to 9.4% of housing revenues from 10.0%."
-        },
-        {
-          "topic": "land",
-          "text": "Land and development investment for the year fell 13% to $2.26 billion. Lots owned or under contract fell 13% to 56,064, about 63% owned. Management said it is matching starts with sales."
-        },
-        {
-          "topic": "capital",
-          "text": "Liquidity was $1.27 billion, with $115.0 million borrowed on the credit facility. Debt to capital was 32.1%. The company repurchased $30.0 million of stock in the quarter and $205.0 million for the year."
+          "text": "Reported housing gross margin was 14.1%, or 15.3% adjusted, 70 basis points under guidance. Management is targeting $20,000 of cost savings per home and a 90-day build time in the first half of 2027."
         },
         {
           "topic": "guidance",
-          "text": "The CEO expects Q1 2027 revenues and profitability to be the year's low points. Guidance: 2,000 to 2,100 deliveries, $900 to $950 million housing revenue, 11.2% to 12.8% gross margin, and 280 to 285 communities."
+          "text": "Q1 guidance is 2,000 to 2,100 deliveries, $900 million to $950 million revenue, 11.2% to 12.8% gross margin and 12.7% to 13.7% SG&A. Management expects Q1 to be the year's low point."
+        },
+        {
+          "topic": "land",
+          "text": "Q4 land and development spend fell 28% to $477 million. Management said its 56,000 lots (37% optioned) support future deliveries, weak deals are being deferred, and it expects sellers to become more flexible."
+        },
+        {
+          "topic": "capital",
+          "text": "Management cut the revolver by $300 million to $115 million drawn and returned $45 million to shareholders. Liquidity was $1.3 billion. It plans to address $300 million of notes due mid-2027 early next year."
         }
       ],
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24",
+      "upgraded": true
     },
     "CCS": {
       "ticker": "CCS",
