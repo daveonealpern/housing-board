@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -1037,7 +1037,22 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1FHLWU5ZFNOQnBGdW9BazdGczJrN3BseUJUeU0wcUNHZnZiR1FPN3JuX2prYWJtVVktdDdLMjE0VlE0VDJBUGtNV1E3WVR4V1gtSThSdGVyd3FlUEk1cHZVMFpNdDU3THY3WmJBVm9KSl9aQmJRNFdWUEpoOXBuaTV3TGNOeG5ObFVxUVBPNTl5Z1FRQ0FBcWJPeUc0bWVnSDdnODVFd2Jvb2R3OUQxa180Qmdjd1BnYkQxMkRqRTI2OTdIaW9yY0owWQ?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX19INzY3TjVOejhhck9MUnhERUdzSWFYaG0xTUNxY084YWplUENxekxxQURjTWRSdV94dncxMGhHTjIwQ0hpYmdsaElMTlpYdV9ZQ0RsR3lTWEZ4OEJLNlBGOHZybWtOQXNWTHpnaVBvc09vVWwyTndPaS1JYllJWmNlVHk1NEhBbzJrMWlJcVNsYUVjd0FBelFZUVROZ2xRY0FqcXFJVlg0TWdLM2NmSTI4dWFGdTdCclhjRTNReHd3bTdCVTNQOTdDTmpCTUR5?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHZPNmZkSkNqeDNTcGZCUy00QlhIUUJiTFV4RDJXTmw3SUtsSmNHa294NWYxNlpibTV5YmI1VmU3Sm9pT3p4a3dIM1k3c05od282R0lRRmlIRmZlcXZ6aElKR1M4Rl9PRDRfNEZfcnRfbk00SHhwU0JRSXJsWndsQllvX0x1RHpOc2JkME9pRG1tZ3c5NFJtUVhqc2tSVTlCWlRjay1RWGRaaGtHSHk0ZjgyYmkzRU1qMDBkZTlMUEJlcVk0NF82Mg?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVFLVlhOZDNrRUtfd3M0cC1IS29fOFZhSkY2TzFCclZMY1B4bVNZSFZFcTgzczJwLTFCNW9oZEJPSnpCZWZDTFY5QWdXZ0VoSkMwQlpOS2R4LUN1NFlfV1Y3WF9IRFdXb2o2ZnJQMFhtSWVQc19tTTZoUW5kMnJVaDgyc0hzUEoxVjNNNER0NE5KTVZ6ZF9PR3hLZzJvbGdiVVZIR3l0UzM?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVFLVlhOZDNrRUtfd3M0cC1IS29fOFZhSkY2TzFCclZMY1B4bVNZSFZFcTgzczJwLTFCNW9oZEJPSnpCZWZDTFY5QWdXZ0VoSkMwQlpOS2R4LUN1NFlfV1Y3WF9IRFdXb2o2ZnJQMFhtSWVQc19tTTZoUW5kMnJVaDgyc0hzUEoxVjNNNER0NE5KTVZ6ZF9PR3hLZzJvbGdiVVZIR3l0UzM?oc=5",
+    "data:MORTGAGE30US:2026-12-24",
+    "data:T10Y2Y:2026-12-24",
+    "data:SOFR:2026-12-23",
+    "data:SOFR30DAYAVG:2026-12-24",
+    "data:SOFR90DAYAVG:2026-12-24",
+    "data:MORTGAGE15US:2026-12-24",
+    "data:BAMLC0A4CBBB:2026-12-23",
+    "data:BAMLH0A0HYM2:2026-12-23",
+    "data:SPREAD:2026-12-24",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNNSkJLWWpiX0x2Y1RmcVlMcExsc3BWMDB1R3NWb3hUUzI0V0Zza0tReVhTeTVQTHJkcEtDdmxxb215NmUxRXZ1aXpKemh1QTBzNTEwMnVkYW9rbzhNNmw3ZWNxekJESTJjdjlqaml0eE8yOGtFcW5jRmdpZ2tvM1JwelZYVXBFUDdWaHZvOG9IZXdCSFdISG92NW9ibGZxNkpFTVd1Q01mUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTG1TNS1wX0czc1NrV3E5ejFhdmk0aEFQTG1haHo0UUZRcWNESUZyby01UmtuMUNlWEMzdGsybDhjVXMtUW1LcDAxMnlhcFd3LXpucDJ5UUhKQlUtN2pzTmluUkVTTE9IaXBsUXBJOHZoTUVrZnQzbnk3MTVhS21sTVUtSWJlZ0RaQnJmUjVGVmMzbE5zZlBVc3c3Rm5obWpZVzA2blNVYlp0VTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa19MNHY3cFN3N0EtN2ZiSUpoSEVWbW5rSEQwNDRNUjBXZ01hSkJFMUJIZ0ZkWFVNUmp5Q0tRU0NySnpPcUpfcGRwRkJYN2tzd0RXOVo4RFhieDFfVU8zcmQxQ21pcHhkY0xFZEd0bFcyOXpGamlVNGl4S29wUk5mYjBURC1tVjJTSHQ1NnI4MHVaSm8ycm5laWVIS2FyTTZFaDU2dW1fd3NBQnpGUXc?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1R0Qk8yNVZkckNIVUEwLUdNYTdWZ2tieHl0T0pPRXRlcDA3cW9uYXF5eEZROHgyOHZ3MWZYM01ac00teS1KM2xTeHAyU09BbUJlb2pVMnF0X3hTR1dXMm9GNy14X2lpQW8tNXVPSUZoZmduazRCMGI4NFhvcDkzQzhQb3lrMXQ1dGNtc3hDMm51SHduRDZvS3YtdHlUZGREN0pRWkpkb2Q0SWdtdm5EZzdMazFjdGNOa0g2ajVZSkg5WlNkUUluUzZCOTFRUFdUc19yUE9WOE15QUVDUjFfUg?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXBzWmVaWldWM2lfb3pNZnZqUWFKYzB6RFIyZTBiWGlORTRoTzU1TjZjVmxYTERsdDU5c0tHQVVWN0ctOXl2d05sUm9zV3BLSGhfRVVHWERSMjZtTzZoeDlqUW1mQ3kwd3FzLXBqdUNrdlN6YUNpQVcwT3ZQMjFtUVYyMjViZHZMdlF4ODRwX1I0OUktbE5JRkN2WXd3UlNiWXpXeS1OcDdJRjY2WU4yYlAwbVRYX3MyZUg2akVMaDhXN2EzSWxXTw?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXRpSU1VN1gxNzZGWTdsdE1taUh5bTc3YmxZSklCa2NfRzFzR1ZkaWhncEZhUzl5OGNMVWZlQmp4cTFNSm80QlQ1S2s2QzVwVTZDeUFmc0tibWRVS1hYazRjQXI1TFVuMzRJOTItd0Z1b1c1OHJpMEV3Z1J1M19EeUxuQm1PR3lLNU84MEJNNWh4bmpGWWxqNVVhOGE2WGpyY0ZueXpfZ28yUTR0ZkhJdEhtaUdiakRvdHZhVzNFV0JhY0dBeTI1Ug?oc=5"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1062,8 +1077,8 @@
       1191000.0
     ],
     "MORTGAGE30US": [
-      "2026-12-17",
-      7.15
+      "2026-12-24",
+      7.21
     ],
     "UMCSENT": [
       "2026-11-01",
@@ -1074,8 +1089,8 @@
       11.06767
     ],
     "T10Y2Y": [
-      "2026-12-23",
-      0.17
+      "2026-12-24",
+      0.19
     ],
     "DGS2": [
       "2026-12-22",
@@ -1090,16 +1105,16 @@
       5.41
     ],
     "SOFR": [
-      "2026-12-22",
-      4.17
+      "2026-12-23",
+      4.19
     ],
     "SOFR30DAYAVG": [
-      "2026-12-23",
-      4.04772
+      "2026-12-24",
+      4.05675
     ],
     "SOFR90DAYAVG": [
-      "2026-12-23",
-      3.96756
+      "2026-12-24",
+      3.97104
     ],
     "DPRIME": [
       "2026-12-14",
@@ -1110,16 +1125,16 @@
       3.88
     ],
     "MORTGAGE15US": [
-      "2026-12-17",
-      6.55
+      "2026-12-24",
+      6.59
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-22",
-      122.0
+      "2026-12-23",
+      121.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-22",
-      358.0
+      "2026-12-23",
+      355.0
     ],
     "HSN1F": [
       "2026-11-01",
@@ -1214,42 +1229,42 @@
       360.048
     ],
     "SPREAD": [
-      "2026-12-17",
-      222
+      "2026-12-24",
+      219
     ]
   },
   "px": {
-    "DHI": 131.24,
-    "LEN": 63.32,
-    "PHM": 113.06,
-    "NVR": 4828.59,
-    "TOL": 130.49,
-    "KBH": 39.59,
-    "MTH": 55.78,
-    "CCS": 42.76,
-    "LGIH": 33.98,
-    "MHO": 114.12,
-    "MRP": 23.66,
-    "FOR": 19.58,
-    "FPH": 4.15,
-    "LBR=F": 532.5,
-    "HRC=F": 1414.0,
-    "HG=F": 5.503,
-    "ALI=F": 2678.0,
-    "CL=F": 81.04,
-    "HO=F": 3.2878,
-    "NG=F": 3.105
+    "DHI": 131.49,
+    "LEN": 63.16,
+    "PHM": 113.93,
+    "NVR": 4857.21,
+    "TOL": 131.23,
+    "KBH": 39.9,
+    "MTH": 56.3,
+    "CCS": 43.25,
+    "LGIH": 34.45,
+    "MHO": 115.21,
+    "MRP": 23.4,
+    "FOR": 19.79,
+    "FPH": 4.19,
+    "LBR=F": 526.0,
+    "HRC=F": 1466.0,
+    "HG=F": 5.5135,
+    "ALI=F": 2644.5,
+    "CL=F": 80.93,
+    "HO=F": 3.1708,
+    "NG=F": 3.125
   },
-  "next_id": 1028,
-  "since": "2026-12-23",
-  "as_of": "2026-12-24",
-  "headline": "November new home sales fell to 562,000, the lowest since 2022, and supply rose to 10.1 months from 8.0.",
+  "next_id": 1043,
+  "since": "2026-12-24",
+  "as_of": "2026-12-25",
+  "headline": "Toll Brothers and Tri Pointe will jointly develop a former Cypress golf course into move-up homes, a named land deal.",
   "sections": {
     "national": [
       "KB Home reported Dec 22 that fourth-quarter net orders fell 24% to 1,827 and cancellations rose to 25% of gross orders from 18% [940]. Housing gross margin was 14.1% against 17.0% [940]. CEO Robert McGibney said first-quarter revenue and profit will be the year's low points [938]. KB guided 2,000 to 2,100 deliveries and a margin of 11.2% to 12.8% [940]. KB's management confirmed on the call that it is deferring full-year guidance [991]. It targets a 10% premium to resale [991]. Lots owned or under contract fell 13% to 56,064 and land spend fell 28% to $477 million [940][991]. Management said weak deals are being deferred and it expects sellers to become more flexible [991].",
       "Lennar reported Dec 16 that fourth-quarter orders fell 20% to 15,954 and deliveries fell 16% to 19,448, both below the guidance this narrative cited on Nov 23 [815][816]. Gross margin was 12.2%, or 14.4% before $163 million of impairments, against 15.5% to 16.0% guided [815][816]. Profit sank to $14 million from $490 million [852]. Lennar's management said the market weakened faster than expected and incentives rose to 12.8% of revenue [816]. It guided the first quarter to about 16,000 orders and an 11% margin, and about 70,000 deliveries for 2027 [816]. Miami Today's Dec 23 headline says Lennar sees 10% fewer home sales in 2027 [941].",
-      "On land, Lennar's management said prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. Toll filed its 10-K on Dec 18, showing a 23.7% fiscal 2026 margin, 30,465 lots owned and 43,440 optioned, so expect it to be selective [869][870]. Toll's management said it assumes 9% incentives for fiscal 2027 and renegotiated several deals [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178].",
-      "New home sales fell to 562,000 in November, the lowest since 2022, and supply rose to 10.1 months from 8.0 [984][985][1002]. HousingWire put the drop at 11%, so October may have been revised [1002]. Starts fell 15.4% to 786,000 and permits fell 18.2% to 743,000 [793][794]. The 10-year was 5.02% on Dec 22, and sub-7% needs it near 4.84% at the Dec 17 spread of 216 basis points [977][861]. Prime held at 7.25% on Dec 14 [732]. High yield spreads were 358 basis points and BBB 122 on Dec 22, and SOFR's 30-day average was 4.05% on Dec 23 [983][982][980]. Steel was up 58.8% and diesel 56.3% year to date on Dec 24 [990]."
+      "On land, Lennar's management said prices have not capitulated but sellers are offering better terms, and new deals assume slower absorption and a 20% normalized margin [816]. Toll filed its 10-K on Dec 18, showing a 23.7% fiscal 2026 margin, 30,465 lots owned and 43,440 optioned, so expect it to be selective [869][870]. Toll's management said it assumes 9% incentives for fiscal 2027 and renegotiated several deals [504]. Fast Company reported Dec 12 that Toll is preparing to buy land from distressed builders [643]. The Business Journals reported Dec 24 that Toll and Tri Pointe will jointly develop a former Cypress golf course into a move-up neighborhood [1037]. The headline gives no location, price or unit count. Forestar guided on Oct 29 to 12,000 to 13,000 lots in fiscal 2027 against 13,545 [178].",
+      "New home sales fell to 562,000 in November, the lowest since 2022, and supply rose to 10.1 months from 8.0 [984][985][1002]. HousingWire put the drop at 11%, so October may have been revised [1002]. Starts fell 15.4% to 786,000 and permits fell 18.2% to 743,000 [793][794]. The 30-year mortgage rate rose to 7.21% on Dec 24 from 7.15% on Dec 17, and the spread over the 10-year was 219 basis points [1028][1036]. The Dec 23 edition used a Dec 17 spread of 216; the feed now shows 222 for that date [1036]. At 219, sub-7% needs the 10-year near 4.81%, against 5.02% on Dec 22 [977]. Prime held at 7.25% on Dec 14 [732]. High yield spreads eased to 355 basis points and BBB to 121 on Dec 23, and SOFR's 30-day average was 4.06% on Dec 24 [1035][1034][1031]. Steel was up 58.8% and diesel 56.3% year to date on Dec 24 [990]."
     ],
     "west": [
       "Horton's Southwest region lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looked like the exception in its summer quarter, with net orders up 8% to 937, but KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. The Dec 22 call ended that exception: West Coast orders fell to 645 from 823 and the average price to $636,500 from $649,700 [991]. KB's CEO said its Northern California pipeline of homes at $1.4 million and up is still strong [991].",
@@ -1264,47 +1279,42 @@
   },
   "changes": [
     {
-      "text": "New home sales fell to 562,000 in November, the lowest since 2022, and months of supply rose to 10.1 from 8.0.",
+      "text": "The Business Journals reported Dec 24 that Toll and Tri Pointe will jointly develop a former Cypress golf course into a move-up neighborhood, with no location, price or unit count given.",
       "refs": [
-        984,
-        985,
-        1002
+        1037
       ]
     },
     {
-      "text": "KB Home's Dec 22 call showed West Coast orders of 645 against 823 and an average price of $636,500 against $649,700, ending its West Coast exception.",
+      "text": "The 30-year mortgage rate rose to 7.21% on Dec 24 from 7.15% on Dec 17, with the spread at 219 basis points, so sub-7% needs the 10-year near 4.81%.",
       "refs": [
-        991
+        1028,
+        1036
       ]
     },
     {
-      "text": "KB's land and development spend fell 28% to $477 million, weak deals are being deferred, and management expects sellers to become more flexible.",
+      "text": "The data feed shows a Dec 17 spread of 222 basis points, not the 216 the Dec 23 edition used.",
       "refs": [
-        991,
-        998
+        1036
       ]
     },
     {
-      "text": "KB targets about a 10% premium to resale, $20,000 of cost savings per home and confirmed it defers full-year guidance.",
+      "text": "High yield spreads eased to 355 basis points and BBB to 121 on Dec 23, while SOFR's 30-day average edged up to 4.06% on Dec 24.",
       "refs": [
-        991
-      ]
-    },
-    {
-      "text": "California permits fell 23% year on year to 6,053 in November.",
-      "refs": [
-        986
+        1035,
+        1034,
+        1031
       ]
     }
   ],
   "revisions": [
     {
-      "claim_id": "c84",
-      "earlier": "The Dec 23 narrative said KB's West Coast segment looked like the exception in its summer quarter, and that the Dec 22 release excerpt gave no West Coast figures.",
-      "now": "KB's Dec 22 call shows West Coast orders of 645 against 823 and an average price of $636,500 against $649,700.",
-      "why": "The earnings call transcript supplied the West Coast numbers the release excerpt lacked, and they show the segment weakened as well.",
+      "claim_id": "c76",
+      "earlier": "On Dec 23 this narrative said that at the Dec 17 spread of 216 basis points, sub-7% needs the 10-year near 4.84%.",
+      "now": "The feed shows a Dec 17 spread of 222 and a Dec 24 spread of 219, with the 30-year at 7.21%, so sub-7% needs the 10-year near 4.81%.",
+      "why": "The earlier spread figure does not match the feed's history for Dec 17, and the Dec 24 rate and spread are newer.",
       "refs": [
-        991
+        1036,
+        1028
       ]
     }
   ],
@@ -1317,15 +1327,6 @@
       "made": "2026-11-23",
       "updated": "2026-12-11",
       "note": "LGI basis conflict unresolved; Lennar's Dec 16 results support slower takedowns, tracked in a new claim."
-    },
-    {
-      "id": "c6",
-      "section": "national",
-      "text": "Lennar guides fourth-quarter orders of 19,500 to 20,500 against deliveries of 22,000 to 23,000.",
-      "status": "retired",
-      "made": "2026-11-23",
-      "updated": "2026-12-10",
-      "note": "Lennar missed both on Dec 16."
     },
     {
       "id": "c12",
@@ -1409,15 +1410,6 @@
       "note": ""
     },
     {
-      "id": "c24",
-      "section": "national",
-      "text": "Horton's CEO is not betting on lower mortgage rates in 2027 (ResiClub, Nov 25), so land underwriting for Horton-linked deals should assume mortgage rates stay near current levels.",
-      "status": "retired",
-      "made": "2026-11-25",
-      "updated": "2026-12-10",
-      "note": "Covered by the broader rate claim c48."
-    },
-    {
       "id": "c27",
       "section": "national",
       "text": "New home supply of 8.0 months (October) is still above the roughly six months that has historically preceded builder price cuts, so incentives stay elevated even as October sales rose.",
@@ -1425,15 +1417,6 @@
       "made": "2026-11-30",
       "updated": "2026-12-24",
       "note": "November supply rose to 10.1 months and sales fell to 562,000 (Dec 23)."
-    },
-    {
-      "id": "c32",
-      "section": "national",
-      "text": "At a 213 to 214 basis point spread (Dec 3), the 30-year falls below 7% only if the 10-year drops below about 4.86%; it was 5.01% on Dec 4.",
-      "status": "retired",
-      "made": "2026-12-04",
-      "updated": "2026-12-10",
-      "note": "Superseded: the 30-year was 7.35% on Dec 9 with the 10-year at 5.01%, and HousingWire expects mortgage costs to stay above 7% after the Fed hike."
     },
     {
       "id": "c34",
@@ -1452,15 +1435,6 @@
       "made": "2026-12-04",
       "updated": "2026-12-15",
       "note": "Folded into c20, which already tracks November data."
-    },
-    {
-      "id": "c37",
-      "section": "national",
-      "text": "If the Fed hikes on Dec 9 as HousingWire (Dec 4) and Curzio Research (Dec 9) expect, the 7.00% prime rate that prices smaller land and construction loans will rise, and mortgage rates are unlikely to fall, which keeps land bids cautious into early 2027.",
-      "status": "confirmed",
-      "made": "2026-12-05",
-      "updated": "2026-12-10",
-      "note": "Prime rose to 7.25% on Dec 11 from 7.00% on Dec 3 [702]."
     },
     {
       "id": "c39",
@@ -1499,15 +1473,6 @@
       "note": "Folded into c71 after Toll's 10-K."
     },
     {
-      "id": "c44",
-      "section": "national",
-      "text": "Optimal Blue's 33% drop in rate locks over three months (Dec 9) points to weak builder orders in the winter quarter, which would slow lot takedowns.",
-      "status": "retired",
-      "made": "2026-12-09",
-      "updated": "2026-12-10",
-      "note": "Merged into c45 and c49, which cover the same winter demand risk."
-    },
-    {
       "id": "c45",
       "section": "national",
       "text": "With the 30-year at 7.35%, purchase applications down 4% (Dec 9) and November existing home sales down 14.7% year over year, the winter selling season starts weak, so builders keep incentives near 9% and slow lot takedowns.",
@@ -1515,15 +1480,6 @@
       "made": "2026-12-09",
       "updated": "2026-12-11",
       "note": "Folded into c48 and c49 to keep the ledger short."
-    },
-    {
-      "id": "c46",
-      "section": "national",
-      "text": "TradingView's 17% contracts decline for Toll (Dec 9) differs from the 15% unit decline reported Dec 7; look for Toll's own basis and details of the build-to-order shift.",
-      "status": "retired",
-      "made": "2026-12-09",
-      "updated": "2026-12-10",
-      "note": "Dec 11 brief puts the drop at 14.7%, consistent with 15%"
     },
     {
       "id": "c47",
@@ -1550,7 +1506,7 @@
       "status": "open",
       "made": "2026-12-10",
       "updated": "2026-12-10",
-      "note": ""
+      "note": "The Toll and Tri Pointe golf course deal (Dec 24) is a named land deal but not from a distressed builder; keep watching."
     },
     {
       "id": "c50",
@@ -1754,10 +1710,10 @@
       "id": "c72",
       "section": "west",
       "text": "Lennar's Cashman Center purchase in Las Vegas is reported as 1,200 homes (Dealroom, Dec 18) and 1,000 homes on 50 acres (Yahoo Finance, Dec 18); look for a filing or Lennar statement to settle the unit count and price.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-20",
-      "updated": "2026-12-20",
-      "note": ""
+      "updated": "2026-12-25",
+      "note": "Nevada deal with no new evidence; retired to keep the ledger focused on California."
     },
     {
       "id": "c73",
@@ -1790,19 +1746,19 @@
       "id": "c76",
       "section": "national",
       "text": "With the 10-year at 5.02% on Dec 22 and the Dec 17 spread of 216 basis points, sub-7% needs the 10-year near 4.84%, so mortgage rates stay above 7% unless the 10-year falls about 18 basis points or the spread narrows.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-23",
-      "updated": "2026-12-23",
-      "note": ""
+      "updated": "2026-12-25",
+      "note": "Replaced by a new claim using the Dec 24 rate and 219 basis point spread."
     },
     {
       "id": "c77",
       "section": "national",
       "text": "With high yield at 358 basis points and BBB at 122 on Dec 22 and SOFR's 30-day average at 4.05% on Dec 23, floating land and construction loan costs stay high; renewed spread widening would tighten financing for smaller land buyers.",
-      "status": "open",
+      "status": "retired",
       "made": "2026-12-23",
-      "updated": "2026-12-23",
-      "note": ""
+      "updated": "2026-12-25",
+      "note": "Replaced by a new claim with Dec 23 and Dec 24 figures."
     },
     {
       "id": "c78",
@@ -1866,6 +1822,87 @@
       "made": "2026-12-24",
       "updated": "2026-12-24",
       "note": "Dec 22 call showed West Coast orders of 645 against 823 and a lower average price."
+    },
+    {
+      "id": "c85",
+      "section": "national",
+      "text": "With the 30-year at 7.21% and the spread at 219 basis points on Dec 24, sub-7% needs the 10-year near 4.81% against 5.02% on Dec 22, so mortgage rates stay above 7% unless the 10-year falls about 21 basis points or the spread narrows.",
+      "status": "open",
+      "made": "2026-12-25",
+      "updated": "2026-12-25",
+      "note": ""
+    },
+    {
+      "id": "c86",
+      "section": "national",
+      "text": "With high yield at 355 basis points and BBB at 121 on Dec 23 and SOFR's 30-day average at 4.06% on Dec 24, floating land and construction loan costs stay high; renewed spread widening would tighten financing for smaller land buyers.",
+      "status": "open",
+      "made": "2026-12-25",
+      "updated": "2026-12-25",
+      "note": ""
+    },
+    {
+      "id": "c87",
+      "section": "national",
+      "text": "Toll and Tri Pointe's joint plan for a former Cypress golf course (The Business Journals, Dec 24) is a named land deal by a public builder pair; look for the location, price, unit count and whether the partners share land risk, before reading it as a sign of stronger land demand.",
+      "status": "open",
+      "made": "2026-12-25",
+      "updated": "2026-12-25",
+      "note": ""
+    },
+    {
+      "id": "c6",
+      "section": "national",
+      "text": "Lennar guides fourth-quarter orders of 19,500 to 20,500 against deliveries of 22,000 to 23,000.",
+      "status": "retired",
+      "made": "2026-11-23",
+      "updated": "2026-12-10",
+      "note": "Lennar missed both on Dec 16."
+    },
+    {
+      "id": "c24",
+      "section": "national",
+      "text": "Horton's CEO is not betting on lower mortgage rates in 2027 (ResiClub, Nov 25), so land underwriting for Horton-linked deals should assume mortgage rates stay near current levels.",
+      "status": "retired",
+      "made": "2026-11-25",
+      "updated": "2026-12-10",
+      "note": "Covered by the broader rate claim c48."
+    },
+    {
+      "id": "c32",
+      "section": "national",
+      "text": "At a 213 to 214 basis point spread (Dec 3), the 30-year falls below 7% only if the 10-year drops below about 4.86%; it was 5.01% on Dec 4.",
+      "status": "retired",
+      "made": "2026-12-04",
+      "updated": "2026-12-10",
+      "note": "Superseded: the 30-year was 7.35% on Dec 9 with the 10-year at 5.01%, and HousingWire expects mortgage costs to stay above 7% after the Fed hike."
+    },
+    {
+      "id": "c37",
+      "section": "national",
+      "text": "If the Fed hikes on Dec 9 as HousingWire (Dec 4) and Curzio Research (Dec 9) expect, the 7.00% prime rate that prices smaller land and construction loans will rise, and mortgage rates are unlikely to fall, which keeps land bids cautious into early 2027.",
+      "status": "confirmed",
+      "made": "2026-12-05",
+      "updated": "2026-12-10",
+      "note": "Prime rose to 7.25% on Dec 11 from 7.00% on Dec 3 [702]."
+    },
+    {
+      "id": "c44",
+      "section": "national",
+      "text": "Optimal Blue's 33% drop in rate locks over three months (Dec 9) points to weak builder orders in the winter quarter, which would slow lot takedowns.",
+      "status": "retired",
+      "made": "2026-12-09",
+      "updated": "2026-12-10",
+      "note": "Merged into c45 and c49, which cover the same winter demand risk."
+    },
+    {
+      "id": "c46",
+      "section": "national",
+      "text": "TradingView's 17% contracts decline for Toll (Dec 9) differs from the 15% unit decline reported Dec 7; look for Toll's own basis and details of the build-to-order shift.",
+      "status": "retired",
+      "made": "2026-12-09",
+      "updated": "2026-12-10",
+      "note": "Dec 11 brief puts the drop at 14.7%, consistent with 15%"
     },
     {
       "id": "c7",
@@ -2067,18 +2104,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-30",
-      "headline": "October new-home sales rose to 701,000, the highest this year, even as builders trimmed starts and mortgage rates held near 7.2%.",
-      "changes": [
-        "October new home sales rose to a 701,000 annual rate from 676,000, the highest this year, and months supply fell to 8.0 from 8.4.",
-        "The 30-year mortgage eased to 7.21% and the 10-year to 4.85% on Nov 25, but a 236 basis point spread keeps mortgages above 7%.",
-        "HousingWire reported Nov 27 that San Francisco's median single-family price rose 29% to $2.39 million in October, with 86% selling above asking.",
-        "Steel futures were up 52.6% and diesel 74.5% year to date on Nov 30, so cost pressure persists.",
-        "A 50-unit Ojai farmworker project is preparing for groundbreaking (Nov 27), and Ojai's Planning Commission takes up affordable housing tree removals Dec 2."
-      ],
-      "revisions": []
-    },
     {
       "date": "2026-12-01",
       "headline": "The 10-year yield rose to 4.93% on Nov 30 and builder shares fell about 5%, pushing sub-7% mortgage rates further away.",
@@ -2413,6 +2438,20 @@
       "revisions": [
         "The Ventura County Star reported Dec 22 that county home prices rose slightly in November, with no figure or comparison period in the headline."
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "November new home sales fell to 562,000, the lowest since 2022, and supply rose to 10.1 months from 8.0.",
+      "changes": [
+        "New home sales fell to 562,000 in November, the lowest since 2022, and months of supply rose to 10.1 from 8.0.",
+        "KB Home's Dec 22 call showed West Coast orders of 645 against 823 and an average price of $636,500 against $649,700, ending its West Coast exception.",
+        "KB's land and development spend fell 28% to $477 million, weak deals are being deferred, and management expects sellers to become more flexible.",
+        "KB targets about a 10% premium to resale, $20,000 of cost savings per home and confirmed it defers full-year guidance.",
+        "California permits fell 23% year on year to 6,053 in November."
+      ],
+      "revisions": [
+        "KB's Dec 22 call shows West Coast orders of 645 against 823 and an average price of $636,500 against $649,700."
+      ]
     }
   ],
   "sources": {
@@ -2570,13 +2609,6 @@
       "date": "2026-12-17",
       "kind": "news"
     },
-    "861": {
-      "title": "10-year Treasury: 4.99% for 2026-12-17",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "source": "FRED",
-      "date": "2026-12-17",
-      "kind": "data"
-    },
     "869": {
       "title": "Toll Brothers, Inc. filed its 10-K for the period ended 2026-10-31",
       "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/tol-20261031.htm",
@@ -2668,27 +2700,6 @@
       "date": "2026-12-22",
       "kind": "data"
     },
-    "980": {
-      "title": "SOFR 30-day average: 4.05% for 2026-12-23",
-      "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG",
-      "source": "FRED",
-      "date": "2026-12-23",
-      "kind": "data"
-    },
-    "982": {
-      "title": "BBB corporate spread: 122.0 for 2026-12-22",
-      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-      "source": "FRED",
-      "date": "2026-12-22",
-      "kind": "data"
-    },
-    "983": {
-      "title": "High yield spread: 358.0 for 2026-12-22",
-      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "source": "FRED",
-      "date": "2026-12-22",
-      "kind": "data"
-    },
     "984": {
       "title": "New home sales: 562,000 for 2026-11-01",
       "url": "https://fred.stlouisfed.org/series/HSN1F",
@@ -2731,57 +2742,99 @@
       "date": "2026-12-22",
       "kind": "news"
     },
-    "998": {
-      "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
-      "url": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
-      "source": "HousingWire",
-      "date": "2026-12-23",
-      "kind": "news"
-    },
     "1002": {
       "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
       "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
       "source": "HousingWire",
       "date": "2026-12-23",
       "kind": "news"
+    },
+    "1028": {
+      "title": "30-year fixed mortgage rate: 7.21% for 2026-12-24",
+      "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "source": "FRED",
+      "date": "2026-12-24",
+      "kind": "data"
+    },
+    "1031": {
+      "title": "SOFR 30-day average: 4.06% for 2026-12-24",
+      "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG",
+      "source": "FRED",
+      "date": "2026-12-24",
+      "kind": "data"
+    },
+    "1034": {
+      "title": "BBB corporate spread: 121.0 for 2026-12-23",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+      "source": "FRED",
+      "date": "2026-12-23",
+      "kind": "data"
+    },
+    "1035": {
+      "title": "High yield spread: 355.0 for 2026-12-23",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "source": "FRED",
+      "date": "2026-12-23",
+      "kind": "data"
+    },
+    "1036": {
+      "title": "Mortgage spread over 10Y: 219.0 for 2026-12-24",
+      "url": "https://fred.stlouisfed.org/series/SPREAD",
+      "source": "FRED",
+      "date": "2026-12-24",
+      "kind": "data"
+    },
+    "1037": {
+      "title": "Toll Brothers, Tri Pointe join to develop former Cypress golf course into move-up neighborhood",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNNSkJLWWpiX0x2Y1RmcVlMcExsc3BWMDB1R3NWb3hUUzI0V0Zza0tReVhTeTVQTHJkcEtDdmxxb215NmUxRXZ1aXpKemh1QTBzNTEwMnVkYW9rbzhNNmw3ZWNxekJESTJjdjlqaml0eE8yOGtFcW5jRmdpZ2tvM1JwelZYVXBFUDdWaHZvOG9IZXdCSFdISG92NW9ibGZxNkpFTVd1Q01mUQ?oc=5",
+      "source": "The Business Journals",
+      "date": "2026-12-24",
+      "kind": "news"
     }
   },
-  "evidence_count": 29,
+  "evidence_count": 15,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
       "username": "Lennar",
-      "name": "Lennar"
+      "name": "Lennar",
+      "confirmed": "site"
     },
     "PHM": {
       "id": "16630436",
       "username": "PulteHomes",
-      "name": "Pulte Homes"
+      "name": "Pulte Homes",
+      "confirmed": "site"
     },
     "TOL": {
       "id": "19573111",
       "username": "tollbrothers",
-      "name": "Toll Brothers"
+      "name": "Toll Brothers",
+      "confirmed": "site"
     },
     "KBH": {
       "id": "17394023",
       "username": "kbhome",
-      "name": "KB Home"
+      "name": "KB Home",
+      "confirmed": "site"
     },
     "MTH": {
       "id": "15814585",
       "username": "MeritageHomes",
-      "name": "Meritage Homes"
+      "name": "Meritage Homes",
+      "confirmed": "site"
     },
     "LGIH": {
       "id": "31603248",
       "username": "LGIHomes",
-      "name": "LGI Homes"
+      "name": "LGI Homes",
+      "confirmed": "profile link"
     },
     "MHO": {
       "id": "22534867",
       "username": "mihomes",
-      "name": "M/I Homes"
+      "name": "M/I Homes",
+      "confirmed": "site"
     },
     "shea": {
       "id": "7595342",
@@ -2874,12 +2927,12 @@
       "confirmed": "site"
     }
   },
-  "x_resolved": "2026-11-24",
+  "x_resolved": "2026-12-25",
   "x_since": {
-    "LEN": "2135752288710869284",
+    "LEN": "2136114677801177525",
     "PHM": "2083285617983545601",
-    "TOL": "2135918441869742326",
-    "KBH": "2135722089155837964",
+    "TOL": "2136190328810144044",
+    "KBH": "2136084477784756278",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -2888,10 +2941,10 @@
     "trumark": "823970440477409280",
     "cityv": "1469084852024610820",
     "woodside": "1595811322603651087",
-    "richmond": "2134436370655391808",
+    "richmond": "2136202766125003163",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2135743838920618188",
+    "apollo": "2136096574514339843",
     "blackstone": "2135781492177469550",
     "bam": "2135407809621635313",
     "jbrec": "2030312518435131678",
@@ -2900,17 +2953,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-24",
-    "brookfield": "2026-12-24",
-    "olson": "2026-12-24",
-    "risewell": "2026-12-24",
-    "rmv": "2026-12-24",
-    "MRP": "2026-12-24",
-    "FOR": "2026-12-24",
-    "FPH": "2026-12-24",
-    "varde": "2026-12-24",
-    "kennedy": "2026-12-24",
-    "walton": "2026-12-24"
+    "taylor": "2026-12-25",
+    "brookfield": "2026-12-25",
+    "olson": "2026-12-25",
+    "risewell": "2026-12-25",
+    "rmv": "2026-12-25",
+    "MRP": "2026-12-25",
+    "FOR": "2026-12-25",
+    "FPH": "2026-12-25",
+    "varde": "2026-12-25",
+    "kennedy": "2026-12-25",
+    "walton": "2026-12-25"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -8908,6 +8961,126 @@
     "avemariafloridadrawssouthfloridafamiliestonewhomes": [
       0,
       "2026-12-24"
+    ],
+    "millrosepropertiesnysemrpputsitsownstockaheadofbiggerlandgro": [
+      0,
+      "2026-12-25"
+    ],
+    "edgarfilingdocumentsfor000162828026078531": [
+      0,
+      "2026-12-25"
+    ],
+    "tollbrotherstripointejointodevelopformercypressgolfcourseint": [
+      1,
+      "2026-12-25"
+    ],
+    "lennarcouldrezonetwomiamidadesitesfor180townhouses": [
+      1,
+      "2026-12-25"
+    ],
+    "lennarlenbalancingoperationalresiliencewithhousingmarkethead": [
+      0,
+      "2026-12-25"
+    ],
+    "weakenedhousingconditionspushkbhomeshomesalesdownanothernotc": [
+      1,
+      "2026-12-25"
+    ],
+    "keyfactskbhomeq4epsmissestargets20000perhomesavingsceoseesq1": [
+      1,
+      "2026-12-25"
+    ],
+    "bearofthedaykbhomekbh": [
+      0,
+      "2026-12-25"
+    ],
+    "meritagehomescorporationmarketcapnysemth": [
+      0,
+      "2026-12-25"
+    ],
+    "kbhomefallsafterq4revenueprofitdrop": [
+      1,
+      "2026-12-25"
+    ],
+    "fixcaliforniashousingcrashslashprices36raisewages38orcutrate": [
+      1,
+      "2026-12-25"
+    ],
+    "thesurprisingcaliforniacitiestoppingthelistofamericasmostind": [
+      1,
+      "2026-12-25"
+    ],
+    "canadashousingministeronwhyhomebuildingisslowingandwhetherot": [
+      0,
+      "2026-12-25"
+    ],
+    "michaelburrybetsonukhomebuilderbarrattredrowbyinvestingcom": [
+      0,
+      "2026-12-25"
+    ],
+    "hopethroughhousingfoundationreceives200000bankofamericaneigh": [
+      0,
+      "2026-12-25"
+    ],
+    "kiddermathewsarranges179msaleofapartmentcommunityinuniversit": [
+      0,
+      "2026-12-25"
+    ],
+    "avanathbreaksgroundonmixedincomedevelopmentindetroitsnorthen": [
+      0,
+      "2026-12-25"
+    ],
+    "atlanticresidentialannouncesfirstretailerstojoinmixedusedeve": [
+      0,
+      "2026-12-25"
+    ],
+    "xeriantsnexboardentersgrowingwildfireresistantconstructionco": [
+      0,
+      "2026-12-25"
+    ],
+    "piercecountyhousingauthoritybuysboulderparkfor1794m": [
+      0,
+      "2026-12-25"
+    ],
+    "newhampshirehousingfaceswatersewershortfalls": [
+      0,
+      "2026-12-25"
+    ],
+    "columbiahousingvoucherdelaysparksevictionssc": [
+      0,
+      "2026-12-25"
+    ],
+    "awakenashvilleseniorhousingdeadlineinbordeaux": [
+      0,
+      "2026-12-25"
+    ],
+    "fourbaltimorehousingworkersoutamidmisconductinvestigations": [
+      0,
+      "2026-12-25"
+    ],
+    "emergencyrvoffersfreetrailersastemporaryhousingforfloridafam": [
+      0,
+      "2026-12-25"
+    ],
+    "theapproachaffordablehomesneardenverscentralparkstation": [
+      0,
+      "2026-12-25"
+    ],
+    "southeastcolumbusymcasitetobreakgroundon47mhousingprojectthi": [
+      0,
+      "2026-12-25"
+    ],
+    "atlantaapproves205mhousingopportunitybonds": [
+      0,
+      "2026-12-25"
+    ],
+    "glassportseniorhousingresidentsreportbedbugselevatorissues": [
+      0,
+      "2026-12-25"
+    ],
+    "twodaytonareanursinghomessellfor66mtobrooklynlinkedbuyers": [
+      0,
+      "2026-12-25"
     ]
   },
   "calls": {
