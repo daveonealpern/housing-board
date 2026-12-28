@@ -1,6 +1,6 @@
 # Housing Signal Board: handoff
 
-State as of December 12, 2026. Start any new chat about the board by reading this
+State as of December 28, 2026. Start any new chat about the board by reading this
 file and SETUP.md. The repository is the single source of truth: every change from
 every chat session lives in its commit history.
 
@@ -18,8 +18,10 @@ every chat session lives in its commit history.
   the `hsb-live` Worker's cron triggers at 12:20 UTC (4:20 AM Pacific in winter) and
   01:30 UTC (5:30 PM Pacific), which call the workflow through workflow_dispatch using the
   Worker secret `GH_DISPATCH_TOKEN` (setup in SETUP.md, "When it runs"). GitHub's own
-  03:37 UTC schedule stays as a fallback; it has started 9 to 11 hours late. Overlapping
-  runs queue. "Run workflow" on the Actions tab runs it on demand.
+  03:37 UTC schedule stays as a fallback; it has started 9 to 11 hours late, so a
+  scheduled run stops at its first step when a run succeeded in the last 6 hours.
+  Overlapping runs queue, and each run checks out the latest `main` (not the commit it
+  was queued on). "Run workflow" on the Actions tab runs it on demand.
 - Each run writes and commits `data.json` (everything the pages show), `brief.json`
   (the filing brief) and `narrative.json` (running state: narrative, claims ledger,
   X accounts, news screen cache, earnings-call summaries).
@@ -91,6 +93,20 @@ every chat session lives in its commit history.
 - Commit messages end with the session's attribution lines.
 - Routine fixes go straight to `main`. A branch a Claude session creates cannot be
   deleted from the session, so make one only when a pull request is really needed.
+
+## Changes on Dec 28
+
+- **"All jobs have failed" email fixed** (David, 7:00 AM). GitHub's 03:37 UTC fallback
+  started at 12:21 UTC, 30 seconds after the Worker's 12:20 run, and queued behind it. When
+  it ran, `actions/checkout` checked out the commit it was queued on, from before the 12:20
+  run's data commit, so it rebuilt `data.json` and `narrative.json` from the old state and
+  its push conflicted with the run before it. Nothing was lost: the 12:20 run had already
+  published (data generated 12:25 UTC). Fixes in `update-housing-data.yml`: checkout uses
+  `ref: main`; a scheduled run skips when a run succeeded in the last 6 hours (needs
+  `actions: read`), which also saves a duplicate set of X reads; a rebase conflict now
+  aborts with the file names instead of retrying a pull that cannot succeed. Verified with
+  a manual run at 15:02 UTC: checkout from latest main, 44/44 series, pushed. The skip step
+  is first exercised by the next late fallback.
 
 ## Long-view cycle charts (in review, Dec 12; not on the board yet)
 
