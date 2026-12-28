@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: read             # lets a late fallback run see whether a run just succeeded
 
 # Runs that overlap (a Worker start and a late fallback) wait their turn instead of
 # racing to push.
@@ -24,15 +25,41 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # GitHub's scheduled fallback starts hours late, usually just after the Worker's
+      # on-time run. When a run succeeded in the last 6 hours, the fallback has nothing
+      # to add, so it stops here instead of repeating the X and news pulls. If the Worker
+      # ever stops starting runs, the last success ages past 6 hours and the fallback runs.
+      - name: Skip a late fallback after a recent run
+        id: gate
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/actions/workflows/update-housing-data.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].updated_at // empty')
+          if [ -n "$last" ]; then
+            age=$(( $(date -u +%s) - $(date -u -d "$last" +%s) ))
+            if [ "$age" -lt 21600 ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "::notice::Last successful run finished $((age / 60)) minutes ago; skipping this late fallback."
+            fi
+          fi
+
       # v5 and v6 run on Node 24. The older v4/v5 pair still works but emits a
       # deprecation warning on every run.
+      # ref: main, not the commit the run was queued on: a run that waited its turn must
+      # start from the data and narrative state the run before it just committed.
       - uses: actions/checkout@v5
+        if: steps.gate.outputs.skip != 'true'
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Pull all sources
+        if: steps.gate.outputs.skip != 'true'
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
@@ -43,10 +70,21 @@ jobs:
         run: python fetch.py
 
       - name: Commit if anything changed
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name  "housing-board-bot"
           git config user.email "actions@github.com"
           git add data.json brief.json narrative.json guidance.json tools/track-record/sources
-          git diff --staged --quiet || git commit -m "Housing data update $(date -u +'%Y-%m-%d')"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          git diff --staged --quiet && exit 0
+          git commit -m "Housing data update $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do
+            if git pull --rebase -q; then git push && exit 0
+            else
+              # A conflict means another commit rewrote the same files during this run.
+              # Retrying the pull cannot fix that, so stop and say which files.
+              echo "::error::Another commit changed $(git diff --name-only --diff-filter=U | tr '\n' ' ')during this run; this run's data was not saved. The next run starts from the latest main."
+              git rebase --abort; exit 1
+            fi
+            sleep 5
+          done
           exit 1
