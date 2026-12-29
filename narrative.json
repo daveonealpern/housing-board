@@ -1114,7 +1114,8 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG0tQXcwbDlmejVrLTJ4dXZhTS1lMFNOYnMzSmxHMDN6RWhYOG0wSlV3YTREa3dTVnh5djAxc1FDb09rUGpKSk9JUzBkOTQ1MDcwUlJMcGV4WFQzSV9WanVOYktvN3IwMThhckdFZVk5Yk44VWxkUk84QlVyY2ZQb3VaQXJhZjdpcGttTWx4ZkxESXFBenZfNlZyQ19KR1M0OTl3OVU1ck1nYUpTVnczcFF3WGdIYWMzY3Rn?oc=5",
     "https://www.housingwire.com/articles/housing-affordability-gap-income/",
     "https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
-    "https://www.housingwire.com/articles/qm-points-fees-reform/"
+    "https://www.housingwire.com/articles/qm-points-fees-reform/",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYngtWEJzWEFuNVZ0MXFoUDdreGdUWmxTd043eDJ5dElJS2RCcm1naTB2ZEZkS2Zmd3R1M2R6RnJMeWhnNkJMcXlBMDJTN0tpb3Y2TzNGOUdvNkZDckVydUVvZGxJTkRiQ1JrdTZKUXpYVHlnZGVHbzJPQ3BqRGZtQUdSZ0FtekRYeG9JVVlVRlRXNU1GM0x5YmtNaGpMZUNQakp0Y0dNYzU2TGlXbHgyOXJiQWNuRmV5c3lrZGN1NTBXQ2t5Y2RrQXZMdkVCMzJoQ3ZQbDlCdDBXV01HSWRKNUZfVm8wWkZaNHFV?oc=5"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1311,13 +1312,13 @@
     "FPH": 4.17,
     "LBR=F": 524.5,
     "HRC=F": 1497.0,
-    "HG=F": 5.4935,
+    "HG=F": 5.487,
     "ALI=F": 2612.25,
-    "CL=F": 80.24,
-    "HO=F": 3.1733,
-    "NG=F": 2.759
+    "CL=F": 80.05,
+    "HO=F": 3.1634,
+    "NG=F": 2.765
   },
-  "next_id": 1105,
+  "next_id": 1106,
   "since": "2026-12-28",
   "as_of": "2026-12-29",
   "headline": "Millrose's dividend is listed at $0.79 on Dec 28, not the $0.80 reported Dec 22, so the land banker's payout is unconfirmed.",
@@ -9543,6 +9544,18 @@
       "2026-12-29"
     ],
     "bettycatharinepusieskiobituaryconejomountainfuneralhomememor": [
+      0,
+      "2026-12-29"
+    ],
+    "berkshirepaidabout25bforlennarlenits17b": [
+      0,
+      "2026-12-29"
+    ],
+    "americasnewhomeconstructionslowsasbuyersstruggletofindafford": [
+      1,
+      "2026-12-29"
+    ],
+    "philadelphiahousingmarket2026salesslumpdespitehotforecast": [
       0,
       "2026-12-29"
     ]
