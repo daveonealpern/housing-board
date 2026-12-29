@@ -1109,7 +1109,12 @@
     "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
     "https://www.housingwire.com/articles/quiet-listing-appointment-technique/",
     "https://www.housingwire.com/articles/compass-mls-antitrust-suits/",
-    "https://www.housingwire.com/articles/smaller-lot-missing-middle-california/"
+    "https://www.housingwire.com/articles/smaller-lot-missing-middle-california/",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmpjbHVYampFTHRGczFVOUlTNDNQZEhuZTE1eDZ5X2IyWk8tZEo3Y1BVNGo1R0ZDX2FBUlVGOWNSX2cybTA2TWhJLTFucWRmTXlIcUxHY0tSYi1tZ2I4SUhZWWNjMFdMeEdxRWZyaV9MSThKR1JBR0E3S3U0RjRZazZETkNsTGlURklpUDZtSWIyM2JiVDIwNVZGbHRqMGtZMTgxOENROTVLanBZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG0tQXcwbDlmejVrLTJ4dXZhTS1lMFNOYnMzSmxHMDN6RWhYOG0wSlV3YTREa3dTVnh5djAxc1FDb09rUGpKSk9JUzBkOTQ1MDcwUlJMcGV4WFQzSV9WanVOYktvN3IwMThhckdFZVk5Yk44VWxkUk84QlVyY2ZQb3VaQXJhZjdpcGttTWx4ZkxESXFBenZfNlZyQ19KR1M0OTl3OVU1ck1nYUpTVnczcFF3WGdIYWMzY3Rn?oc=5",
+    "https://www.housingwire.com/articles/housing-affordability-gap-income/",
+    "https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
+    "https://www.housingwire.com/articles/qm-points-fees-reform/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1306,16 +1311,16 @@
     "FPH": 4.17,
     "LBR=F": 524.5,
     "HRC=F": 1497.0,
-    "HG=F": 5.488,
-    "ALI=F": 2587.75,
-    "CL=F": 80.83,
-    "HO=F": 3.1952,
-    "NG=F": 2.748
+    "HG=F": 5.4935,
+    "ALI=F": 2612.25,
+    "CL=F": 80.24,
+    "HO=F": 3.1733,
+    "NG=F": 2.759
   },
-  "next_id": 1100,
+  "next_id": 1105,
   "since": "2026-12-28",
-  "as_of": "2026-12-28",
-  "headline": "Toll Brothers will turn a former JCPL property in Morris County into 118 homes, a small land add while other builders pull back.",
+  "as_of": "2026-12-29",
+  "headline": "Millrose's dividend is listed at $0.79 on Dec 28, not the $0.80 reported Dec 22, so the land banker's payout is unconfirmed.",
   "sections": {
     "national": [
       "KB Home reported Dec 22 that fourth-quarter net orders fell 24% to 1,827 and cancellations rose to 25% of gross orders from 18% [940]. Housing gross margin was 14.1% against 17.0% [940]. CEO Robert McGibney said first-quarter revenue and profit will be the year's low points [938]. KB guided 2,000 to 2,100 deliveries and a margin of 11.2% to 12.8% [940]. KB's management confirmed on the call that it is deferring full-year guidance [991]. It targets a 10% premium to resale [991]. Lots owned or under contract fell 13% to 56,064 and land spend fell 28% to $477 million [940][991]. Management said weak deals are being deferred and it expects sellers to become more flexible [991].",
@@ -1326,7 +1331,7 @@
     "west": [
       "Horton's Southwest region lost the most ground on buyer commitment. Its fiscal 2026 cancellation rate rose to 19% from 15%, and closings fell 5% to 9,013, which Horton attributes particularly to Las Vegas and Southern California. KB's West Coast segment looked like the exception in its summer quarter, with net orders up 8% to 937, but KB's management said on Sep 22 that Southern California drove a roughly $20,000 cut to its fourth-quarter price outlook [165]. The Dec 22 call ended that exception: West Coast orders fell to 645 from 823 and the average price to $636,500 from $649,700 [991]. KB's CEO said its Northern California pipeline of homes at $1.4 million and up is still strong [991].",
       "Toll's Pacific segment saw contracts fall to 235 from 285 and backlog to 300 from 521 [468]. A Dec 11 brief puts its average price at $1,779,800, so entry-level lot sellers should not lean on Toll [635]. C.A.R. reported Dec 17 that California home sales fell to their lowest level since May 2020 [832][854]. Patch and NBC Palm Springs reported Dec 18 that San Diego and Riverside County sales fell by double digits [881][882], and Pasadena Now said Los Angeles County did too [901]. Mortgage Professional America reported Dec 21 that California pending home sales plunged 20.5% [923]. Pending sales lead closings, so that points to weaker closings into early 2027.",
-      "Millrose declared a $0.80 quarterly dividend on Dec 22 and said it will put earnings above that into buybacks under its $250 million authorization, rather than expand its balance sheet [939]. That suggests less new land bank capital for sellers, which is an inference. California permits fell 23% year on year to 6,053 in November [986]. That points to fewer starts and lot takedowns into 2027, which is an inference. Yahoo reported Dec 28 that a California city backs higher builder fees after 12 years without a major affordable housing project [1070]. Fees builders cannot pass on come out of lot prices, which is an inference."
+      "Millrose declared a $0.80 quarterly dividend on Dec 22 and said it will put earnings above that into buybacks under its $250 million authorization, rather than expand its balance sheet [939]. scanx.trade lists $0.79 on Dec 28, not the $0.80 of Dec 22 [1101]. That suggests less new land bank capital for sellers, which is an inference. California permits fell 23% year on year to 6,053 in November [986]. That points to fewer starts and lot takedowns into 2027, which is an inference. Yahoo reported Dec 28 that a California city backs higher builder fees after 12 years without a major affordable housing project [1070]. Fees builders cannot pass on come out of lot prices, which is an inference."
     ],
     "ventura": [
       "No public builder discloses at county level. Ventura appears in none of these filings, including KB Home's Dec 22 results [938]. Anything county-specific attributed to a builder filing is extrapolation, including Lennar's West average price of $567,000 [814]. KB Home is actively selling at Beltramo Ranch in the county, and KB's management said Dec 22 it will narrow its pricing premium to resales in each submarket [940]. It targets about 10% all-in and says most pricing moves are already made [991]. Whether that reaches Beltramo Ranch is unknown, and the call gave West Coast figures only.",
@@ -1336,25 +1341,24 @@
   },
   "changes": [
     {
-      "text": "Jersey Digs reported Dec 28 that a former JCPL property in Morris County will become a 118-home Toll Brothers community, a small, selective land add outside California.",
+      "text": "scanx.trade lists a $0.79 Millrose quarterly dividend on Dec 28, against the $0.80 reported from the Dec 22 announcement, with no reason given.",
       "refs": [
-        1078
-      ]
-    },
-    {
-      "text": "SOFR's 30-day average rose to 4.09% on Dec 28 from 4.06% on Dec 24, so floating construction debt costs edged up.",
-      "refs": [
-        1074
-      ]
-    },
-    {
-      "text": "Edhat reported Dec 28 that Ventura ranks among 2026's most popular housing markets, but the headline gives no price or sales data.",
-      "refs": [
-        1079
+        1101
       ]
     }
   ],
-  "revisions": [],
+  "revisions": [
+    {
+      "claim_id": "c79",
+      "earlier": "Dec 23 and the Dec 28 edition said Millrose declared a $0.80 quarterly dividend on Dec 22 and would put excess earnings into buybacks.",
+      "now": "scanx.trade lists a $0.79 per share quarterly dividend on Dec 28 [1101].",
+      "why": "The headline gives no reason. It may be a different declaration, a correction or a reporting error, so the figure is unconfirmed. Nothing seen changes the buyback stance.",
+      "refs": [
+        1101,
+        939
+      ]
+    }
+  ],
   "claims": [
     {
       "id": "c12",
@@ -1399,7 +1403,7 @@
       "status": "contradicted",
       "made": "2026-11-24",
       "updated": "2026-12-23",
-      "note": "The Star's Dec 22 report said county prices rose slightly in November."
+      "note": "The Star reported Dec 22 that county prices rose slightly in November."
     },
     {
       "id": "c22",
@@ -1642,7 +1646,7 @@
       "status": "contradicted",
       "made": "2026-12-18",
       "updated": "2026-12-21",
-      "note": "Dec 28 futures put diesel at 48.7% and the Dec 21 figure was overstated."
+      "note": "Dec 28 futures show diesel up 48.7%, below the 58.8% cited."
     },
     {
       "id": "c68",
@@ -1746,11 +1750,11 @@
     {
       "id": "c79",
       "section": "west",
-      "text": "Millrose's Dec 22 choice to pay a $0.80 dividend and direct excess earnings to buybacks rather than balance sheet growth suggests less new land bank capital for sellers; watch for new Millrose deal volume and any dividend change.",
-      "status": "open",
+      "text": "Millrose's Dec 22 choice to pay a quarterly dividend ($0.80 per the Dec 22 announcement, $0.79 per scanx.trade on Dec 28) and direct excess earnings to buybacks rather than balance sheet growth suggests less new land bank capital for sellers; confirm the dividend amount and watch for new Millrose deal volume.",
+      "status": "contradicted",
       "made": "2026-12-23",
-      "updated": "2026-12-23",
-      "note": ""
+      "updated": "2026-12-29",
+      "note": "Dividend figure now disputed between sources."
     },
     {
       "id": "c80",
@@ -1795,7 +1799,7 @@
       "status": "contradicted",
       "made": "2026-12-24",
       "updated": "2026-12-24",
-      "note": "KB's Dec 22 call showed West Coast orders down to 645 from 823."
+      "note": "Dec 22 call showed West Coast orders down to 645 from 823."
     },
     {
       "id": "c85",
@@ -2196,18 +2200,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-05",
-      "headline": "Toll Brothers' Dec 4 preview flags cautious 2027 guidance and a backlog near 4,400 homes ahead of its annual report.",
-      "changes": [
-        "HousingWire's Dec 4 Toll Brothers preview flags cautious 2027 guidance, buybacks and a backlog near 4,400 homes, and RBC said orders could miss Street views.",
-        "HousingWire argued Dec 4 that the Fed is still likely to hike next week despite November construction job losses.",
-        "Rick Palacios Jr. said Dec 4 that LGI's November closings per community fell 47%.",
-        "The 10-year was 5.08% on Dec 3, the 2-year 4.86% and the bank prime rate 7.00%, so borrowing costs for land and construction loans stay high.",
-        "Engineerine reported Dec 4 that California's AB 956 lets homeowners build two detached backyard homes from Jan 1, 2027."
-      ],
-      "revisions": []
-    },
-    {
       "date": "2026-12-06",
       "headline": "Toll Brothers is due to report Monday, the next read on builder orders and 2027 guidance, as diesel costs ease.",
       "changes": [
@@ -2539,6 +2531,16 @@
         "Yahoo reported Dec 28 that a California city backs higher builder fees, with no city, amount or builder named."
       ],
       "revisions": []
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Toll Brothers will turn a former JCPL property in Morris County into 118 homes, a small land add while other builders pull back.",
+      "changes": [
+        "Jersey Digs reported Dec 28 that a former JCPL property in Morris County will become a 118-home Toll Brothers community, a small, selective land add outside California.",
+        "SOFR's 30-day average rose to 4.09% on Dec 28 from 4.06% on Dec 24, so floating construction debt costs edged up.",
+        "Edhat reported Dec 28 that Ventura ranks among 2026's most popular housing markets, but the headline gives no price or sales data."
+      ],
+      "revisions": []
     }
   ],
   "sources": {
@@ -2849,9 +2851,16 @@
       "source": "edhat",
       "date": "2026-12-28",
       "kind": "news"
+    },
+    "1101": {
+      "title": "Millrose Properties declares $0.79 per share quarterly dividend",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG0tQXcwbDlmejVrLTJ4dXZhTS1lMFNOYnMzSmxHMDN6RWhYOG0wSlV3YTREa3dTVnh5djAxc1FDb09rUGpKSk9JUzBkOTQ1MDcwUlJMcGV4WFQzSV9WanVOYktvN3IwMThhckdFZVk5Yk44VWxkUk84QlVyY2ZQb3VaQXJhZjdpcGttTWx4ZkxESXFBenZfNlZyQ19KR1M0OTl3OVU1ck1nYUpTVnczcFF3WGdIYWMzY3Rn?oc=5",
+      "source": "scanx.trade",
+      "date": "2026-12-28",
+      "kind": "news"
     }
   },
-  "evidence_count": 8,
+  "evidence_count": 5,
   "x_accounts": {
     "LEN": {
       "id": "15397465",
@@ -9479,6 +9488,62 @@
     ],
     "riseapartmentsveteranssueoverlahousingconditions": [
       1,
+      "2026-12-29"
+    ],
+    "millrosepropertiesmrpstocklookslikeabargainonearnings": [
+      0,
+      "2026-12-29"
+    ],
+    "millrosepropertiesdeclares079persharequarterlydividend": [
+      1,
+      "2026-12-29"
+    ],
+    "mihomesofindianaspreadsholidaycheerthroughangeltreedonations": [
+      0,
+      "2026-12-29"
+    ],
+    "berkshiresnappeduplennarassharessankwhatdidwallstreetmisslen": [
+      0,
+      "2026-12-29"
+    ],
+    "brownbrownnow374largestcompanysurpassingpultegroup": [
+      0,
+      "2026-12-29"
+    ],
+    "proposition37linkingmissingmiddlehousingtohomeownership": [
+      1,
+      "2026-12-29"
+    ],
+    "californiastateuniversitysanbernardinopartnerswithinvisionst": [
+      0,
+      "2026-12-29"
+    ],
+    "californiashomeinsurancemarketpoliticaltroubleonthehorizon": [
+      0,
+      "2026-12-29"
+    ],
+    "tennesseehousingaiddrops35masmortgagerateslockoutbuyers": [
+      0,
+      "2026-12-29"
+    ],
+    "coloradospringshitsaffordablehousinggoalsetsnew2027target": [
+      0,
+      "2026-12-29"
+    ],
+    "batonrouge5mhousingfundsfrozenbyfederaljudge": [
+      0,
+      "2026-12-29"
+    ],
+    "investmentoptionsupportslocalaffordablehousing": [
+      0,
+      "2026-12-29"
+    ],
+    "bettycatherinepusieskiobituaryconejomountainfuneralhomememor": [
+      0,
+      "2026-12-29"
+    ],
+    "bettycatharinepusieskiobituaryconejomountainfuneralhomememor": [
+      0,
       "2026-12-29"
     ]
   },
