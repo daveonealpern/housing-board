@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -1090,7 +1090,26 @@
     "market:Land banker share prices:2026-12-28",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VNlVWMEtLODZReTYtWHFNOTlHakg1akJUNVp3aWRGS1RDM1o5UzJSaEVvc1JZREh0emhnOGZTeUpzb0dyZUxhaUd0ZktMT0NrMmpaMU84S0pMM0R0ZE1aeVMwQ0xjQ28?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRldMYzdvVlNFMFpIQ3p1MElqMnZjWXBWMEtRcmp6XzBpd08zbnZxNmNobHJTUmFoOW1sdy0zSk5hTTJZTkNtT2JFZnFjd1lzc2kzX1FOWUdLSi1Cc1JiU2RFTVZSR2ROcUFrUVdzdzlkZmIwRTZBZ1B6RVByam9SZVRtYWpqUHdOVGZ2dw?oc=5",
-    "https://www.housingwire.com/articles/mortgage-industry-trends-2026/"
+    "https://www.housingwire.com/articles/mortgage-industry-trends-2026/",
+    "data:T10Y2Y:2026-12-28",
+    "data:DGS2:2026-12-24",
+    "data:DGS10:2026-12-24",
+    "data:DGS30:2026-12-24",
+    "data:BAMLC0A4CBBB:2026-12-24",
+    "data:BAMLH0A0HYM2:2026-12-24",
+    "market:Construction commodity futures:2026-12-29",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHk4WUh6SmxMUm5FR2x5Qmpuenk3VWtmMGVhNW13R1k0dThzS0Z6ZGF6N01VWUlLMm9lWXVHOXp1cEFJcHpkSkRoUlBBQXF3ZXh6NUtYNjVIcmc0elozSFdPS2FuYW5jOVpfOGxjZ0dnSVkzQXNISGRWa3NHQkRFUWZud2RtT1MxUDVJcTU0OVZFZ05LMHc5Z2paUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa1ZGQzhYVnB4b3BScjlRdXhleG9Odnhja0FvbkNNcnRjeE1rZlNXZXljMnA4ZEdQRFlFdVJuVzhXOGZBNlE2YjNaWlhHUm93aERFV2VlNjl2bHBPelJrb0s1d0hRemI3SzEzaC1kZXNPbDZPeThfdWZTQWo0NTFqR3lPOFExODZMb3F2SXFBNjFEWXA3NjN1eUpXdm0zaURCd0hESXVOTVpUcmhxNGhWMVNGdDhCMXI2djJxRW1CMnhLSE1oZ3ZhcjJrSUhLb2dCRENJUzNVSk0zZkxZV1hrag?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQzFOZDZrdkMyRmQ4SmZOczVZTV9FMU9nVXh2VlBjYXlFWnRLQmJBNkNKZUx3SG9Jd28wUUdZMzJNa3hycmJHNktzTXZnaHJqYkVCZjFGQnhHMUhrdnh3VVVQM0E5ZndGMW0xQkt3SWZoRHVXMFB6aDFiTEtBbnUyVk1GdW5KNW9iRHFDM2FfdW1WYXo1cTRxTWFFZkhJU2hlU1NTYVQwY1Z0TGN4MGNsZUpnNVB0VVlidlRXSlpSMHVaNlMwTGxqNg?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDIwcExIcDI1VXVYTmIwS2tBcFJwa21xMFJwdVVCdjczOEtLSnZXNTRaMnZmQkVPNG9QbFEwMW1ZT1BWUV9HMVctOUF6OWpheEtoMWJKTTNuQ3h0NGdSdjVzc2Q5dl9iaEdzZWh3eVZScWQyaEVhWlJ6dm9FSnZydWM5TlFGUUFoWXVsMkF4dlJ3X2NCTkphRFh2d21xX0VmdjRKSFBkSlh2WVlUWTI2dnUwcHc?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KSWFYT2tiaE5OU1hiQmE4eHdkOUxtNEhmUTRmZjNIUE9zcFYyZnlYNkRmMks0NjJTbHozSjdnQWFDZV9PNWs3ZnJ6dXF2Y3JObkF4YUxTaml5dS1peUR5RHQ4REZTdzVDZlF5TUFtWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWlmWFlHNUVwUEFLcUJTVGlJWVFwZVRURmdxT1REeGY2MDdEWC1KOF9sV2w4WnJSeDBCbU1UeW4telluVERNOFZ2VFA3bm9fOFBDb3FZdUZHOE9tWThFblZsNS0xdVE4U3RfVVdFNzIzUXJaRjFialh6bW5HRzlrNmN6Q1ppaWF2VXpTLUVLbnJseFlDRjZnTEVySDhBeGpibEc2X0JR?oc=5",
+    "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
+    "https://www.housingwire.com/articles/open-real-estate-q1-2027/",
+    "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
+    "https://www.housingwire.com/articles/quiet-listing-appointment-technique/",
+    "https://www.housingwire.com/articles/compass-mls-antitrust-suits/",
+    "https://www.housingwire.com/articles/smaller-lot-missing-middle-california/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1127,20 +1146,20 @@
       11.06767
     ],
     "T10Y2Y": [
-      "2026-12-24",
+      "2026-12-28",
       0.19
     ],
     "DGS2": [
-      "2026-12-22",
+      "2026-12-24",
       4.85
     ],
     "DGS10": [
-      "2026-12-22",
-      5.02
+      "2026-12-24",
+      5.04
     ],
     "DGS30": [
-      "2026-12-22",
-      5.41
+      "2026-12-24",
+      5.43
     ],
     "SOFR": [
       "2026-12-24",
@@ -1167,12 +1186,12 @@
       6.59
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-23",
+      "2026-12-24",
       121.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-23",
-      355.0
+      "2026-12-24",
+      353.0
     ],
     "HSN1F": [
       "2026-11-01",
@@ -1268,32 +1287,32 @@
     ],
     "SPREAD": [
       "2026-12-24",
-      219
+      217
     ]
   },
   "px": {
-    "DHI": 131.38,
-    "LEN": 63.935,
-    "PHM": 113.44,
-    "NVR": 4850.03,
-    "TOL": 131.18,
-    "KBH": 39.8,
-    "MTH": 56.12,
-    "CCS": 42.95,
-    "LGIH": 33.76,
-    "MHO": 114.475,
-    "MRP": 23.15,
-    "FOR": 19.84,
-    "FPH": 4.2,
-    "LBR=F": 525.5,
-    "HRC=F": 1493.0,
-    "HG=F": 5.451,
-    "ALI=F": 2564.75,
-    "CL=F": 80.3,
-    "HO=F": 3.1819,
-    "NG=F": 2.776
+    "DHI": 131.21,
+    "LEN": 63.96,
+    "PHM": 113.81,
+    "NVR": 4845.34,
+    "TOL": 131.56,
+    "KBH": 40.16,
+    "MTH": 56.58,
+    "CCS": 43.37,
+    "LGIH": 33.75,
+    "MHO": 114.85,
+    "MRP": 23.17,
+    "FOR": 19.67,
+    "FPH": 4.17,
+    "LBR=F": 524.5,
+    "HRC=F": 1497.0,
+    "HG=F": 5.488,
+    "ALI=F": 2587.75,
+    "CL=F": 80.83,
+    "HO=F": 3.1952,
+    "NG=F": 2.748
   },
-  "next_id": 1081,
+  "next_id": 1100,
   "since": "2026-12-28",
   "as_of": "2026-12-28",
   "headline": "Toll Brothers will turn a former JCPL property in Morris County into 118 homes, a small land add while other builders pull back.",
@@ -2971,7 +2990,7 @@
   "x_since": {
     "LEN": "2137564229129359470",
     "PHM": "2083285617983545601",
-    "TOL": "2137345312104894902",
+    "TOL": "2137715333830267084",
     "KBH": "2137171642665111579",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
@@ -2993,17 +3012,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-28",
-    "brookfield": "2026-12-28",
-    "olson": "2026-12-28",
-    "risewell": "2026-12-28",
-    "rmv": "2026-12-28",
-    "MRP": "2026-12-28",
-    "FOR": "2026-12-28",
-    "FPH": "2026-12-28",
-    "varde": "2026-12-28",
-    "kennedy": "2026-12-28",
-    "walton": "2026-12-28"
+    "taylor": "2026-12-29",
+    "brookfield": "2026-12-29",
+    "olson": "2026-12-29",
+    "risewell": "2026-12-29",
+    "rmv": "2026-12-29",
+    "MRP": "2026-12-29",
+    "FOR": "2026-12-29",
+    "FPH": "2026-12-29",
+    "varde": "2026-12-29",
+    "kennedy": "2026-12-29",
+    "walton": "2026-12-29"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
@@ -9409,6 +9428,58 @@
     "venturaamongmostpopularhousingmarketsof2026ascaliforniacitie": [
       1,
       "2026-12-28"
+    ],
+    "alawsuitallegeslennarmisledinvestorsabout": [
+      0,
+      "2026-12-29"
+    ],
+    "willlennars2027deliverytargetholdupamidhousingheadwinds": [
+      1,
+      "2026-12-29"
+    ],
+    "weeklyrecaplennarreportslowerfourthquarternetincomeandtwofir": [
+      1,
+      "2026-12-29"
+    ],
+    "berkshirehathawaysnappeduplennarasitsstocksankiswallstreetmi": [
+      0,
+      "2026-12-29"
+    ],
+    "deadlinealertlennarcorporationinvestorshaveuntil": [
+      0,
+      "2026-12-29"
+    ],
+    "whyaipermittingisntspeedingupconstructionyet": [
+      1,
+      "2026-12-29"
+    ],
+    "privatebuildersdeployaitocompetewithnationalhomebuilders": [
+      1,
+      "2026-12-29"
+    ],
+    "formerhomebuilderaccusedofembezzlingmorethan512k": [
+      0,
+      "2026-12-29"
+    ],
+    "venturacountylaunchesemergencyburnpermitsforfloodsweptarundo": [
+      0,
+      "2026-12-29"
+    ],
+    "coloradospringsmeetsaffordablehousinggoaleyes2029": [
+      0,
+      "2026-12-29"
+    ],
+    "815secondavenuemidtowneastofficetohousingconversion": [
+      0,
+      "2026-12-29"
+    ],
+    "theworstfloodinginmodernnortherncalifhistorydamaged23000home": [
+      0,
+      "2026-12-29"
+    ],
+    "riseapartmentsveteranssueoverlahousingconditions": [
+      1,
+      "2026-12-29"
     ]
   },
   "calls": {
