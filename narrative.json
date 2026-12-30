@@ -1154,7 +1154,8 @@
     "https://www.housingwire.com/articles/construction-loan-carry-costs/",
     "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
     "https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/",
-    "https://www.housingwire.com/articles/homebuilder-land-financing-2027/"
+    "https://www.housingwire.com/articles/homebuilder-land-financing-2027/",
+    "https://www.housingwire.com/articles/2027-mortgage-consolidation/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1351,13 +1352,13 @@
     "FPH": 4.06,
     "LBR=F": 530.5,
     "HRC=F": 1451.0,
-    "HG=F": 5.518,
-    "ALI=F": 2581.75,
-    "CL=F": 77.05,
-    "HO=F": 3.053,
-    "NG=F": 2.738
+    "HG=F": 5.5025,
+    "ALI=F": 2593.25,
+    "CL=F": 76.81,
+    "HO=F": 3.072,
+    "NG=F": 2.757
   },
-  "next_id": 1145,
+  "next_id": 1146,
   "since": "2026-12-30",
   "as_of": "2026-12-30",
   "headline": "Lennar extended its share exchange offer for Millrose on Dec 29, as Millrose priced $1 billion of notes with a merger-linked clause.",
@@ -9832,6 +9833,10 @@
       "2026-12-30"
     ],
     "portwashingtondevelopertriesathirdtimetobuild135unitsnearhar": [
+      0,
+      "2026-12-30"
+    ],
+    "lennarcorporationclassagemstatisticseuronext1len": [
       0,
       "2026-12-30"
     ]
