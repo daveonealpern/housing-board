@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -1155,7 +1155,23 @@
     "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
     "https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/",
     "https://www.housingwire.com/articles/homebuilder-land-financing-2027/",
-    "https://www.housingwire.com/articles/2027-mortgage-consolidation/"
+    "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
+    "data:T10Y2Y:2026-12-30",
+    "data:DGS2:2026-12-29",
+    "data:DGS10:2026-12-29",
+    "data:DGS30:2026-12-29",
+    "data:SOFR:2026-12-29",
+    "data:SOFR30DAYAVG:2026-12-30",
+    "data:SOFR90DAYAVG:2026-12-30",
+    "data:BAMLC0A4CBBB:2026-12-29",
+    "data:BAMLH0A0HYM2:2026-12-29",
+    "data:DCOILWTICO:2026-12-29",
+    "market:Construction commodity futures:2026-12-31",
+    "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
+    "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
+    "https://www.housingwire.com/articles/bevri-ai-los-launch/",
+    "https://www.housingwire.com/articles/nycs-homebuilding-boom-is-real-so-far-its-mostly-on-paper/",
+    "https://www.housingwire.com/articles/builders-problem-projects-2027/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1192,32 +1208,32 @@
       11.06767
     ],
     "T10Y2Y": [
-      "2026-12-29",
-      0.22
+      "2026-12-30",
+      0.23
     ],
     "DGS2": [
-      "2026-12-28",
+      "2026-12-29",
       4.85
     ],
     "DGS10": [
-      "2026-12-28",
-      5.04
+      "2026-12-29",
+      5.07
     ],
     "DGS30": [
-      "2026-12-28",
-      5.44
+      "2026-12-29",
+      5.46
     ],
     "SOFR": [
-      "2026-12-28",
-      4.22
+      "2026-12-29",
+      4.21
     ],
     "SOFR30DAYAVG": [
-      "2026-12-29",
-      4.10019
+      "2026-12-30",
+      4.10788
     ],
     "SOFR90DAYAVG": [
-      "2026-12-29",
-      3.9892
+      "2026-12-30",
+      3.99268
     ],
     "DPRIME": [
       "2026-12-14",
@@ -1232,12 +1248,12 @@
       6.59
     ],
     "BAMLC0A4CBBB": [
-      "2026-12-28",
+      "2026-12-29",
       121.0
     ],
     "BAMLH0A0HYM2": [
-      "2026-12-28",
-      352.0
+      "2026-12-29",
+      351.0
     ],
     "HSN1F": [
       "2026-11-01",
@@ -1304,8 +1320,8 @@
       5.0
     ],
     "DCOILWTICO": [
-      "2026-12-22",
-      86.64
+      "2026-12-29",
+      80.9
     ],
     "WPU081": [
       "2026-11-01",
@@ -1337,28 +1353,28 @@
     ]
   },
   "px": {
-    "DHI": 130.48,
-    "LEN": 63.29,
-    "PHM": 113.43,
-    "NVR": 4770.17,
-    "TOL": 130.99,
-    "KBH": 39.93,
-    "MTH": 56.42,
-    "CCS": 42.86,
-    "LGIH": 32.99,
-    "MHO": 114.98,
-    "MRP": 22.65,
-    "FOR": 19.5,
-    "FPH": 4.06,
-    "LBR=F": 530.5,
-    "HRC=F": 1451.0,
-    "HG=F": 5.5025,
-    "ALI=F": 2593.25,
-    "CL=F": 76.81,
-    "HO=F": 3.072,
-    "NG=F": 2.757
+    "DHI": 127.09,
+    "LEN": 60.63,
+    "PHM": 110.52,
+    "NVR": 4703.87,
+    "TOL": 127.82,
+    "KBH": 39.52,
+    "MTH": 54.9,
+    "CCS": 41.61,
+    "LGIH": 31.73,
+    "MHO": 111.16,
+    "MRP": 21.97,
+    "FOR": 18.85,
+    "FPH": 3.96,
+    "LBR=F": 545.5,
+    "HRC=F": 1488.0,
+    "HG=F": 5.488,
+    "ALI=F": 2571.0,
+    "CL=F": 77.74,
+    "HO=F": 3.043,
+    "NG=F": 2.779
   },
-  "next_id": 1146,
+  "next_id": 1162,
   "since": "2026-12-30",
   "as_of": "2026-12-30",
   "headline": "Lennar extended its share exchange offer for Millrose on Dec 29, as Millrose priced $1 billion of notes with a merger-linked clause.",
@@ -3119,10 +3135,10 @@
   },
   "x_resolved": "2026-12-25",
   "x_since": {
-    "LEN": "2137926616516817105",
+    "LEN": "2138289004034302064",
     "PHM": "2083285617983545601",
-    "TOL": "2138077656583438776",
-    "KBH": "2137171642665111579",
+    "TOL": "2138440065357680693",
+    "KBH": "2138258807356539320",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -3134,8 +3150,8 @@
     "richmond": "2136972337215922416",
     "melia": "1171132061857353728",
     "williams": "1368332300665061380",
-    "apollo": "2137918875409031203",
-    "blackstone": "2135781492177469550",
+    "apollo": "2138446791817453881",
+    "blackstone": "2138343160363332048",
     "bam": "2135407809621635313",
     "jbrec": "2030312518435131678",
     "zonda": "1897051103935754496",
@@ -3143,17 +3159,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2026-12-30",
-    "brookfield": "2026-12-30",
-    "olson": "2026-12-30",
-    "risewell": "2026-12-30",
-    "rmv": "2026-12-30",
-    "MRP": "2026-12-30",
-    "FOR": "2026-12-30",
-    "FPH": "2026-12-30",
-    "varde": "2026-12-30",
-    "kennedy": "2026-12-30",
-    "walton": "2026-12-30"
+    "taylor": "2026-12-31",
+    "brookfield": "2026-12-31",
+    "olson": "2026-12-31",
+    "risewell": "2026-12-31",
+    "rmv": "2026-12-31",
+    "MRP": "2026-12-31",
+    "FOR": "2026-12-31",
+    "FPH": "2026-12-31",
+    "varde": "2026-12-31",
+    "kennedy": "2026-12-31",
+    "walton": "2026-12-31"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
