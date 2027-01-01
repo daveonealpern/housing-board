@@ -1209,7 +1209,10 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aNVBNakEyNk01VF9XYWcyVFI2RnJzQ1h0ODROMURvbThIRVJNdVdnRWxtWFJiWXdwYjItZkVDUHhmTVNzTmx6ZVRXZ3BvaVFvWDNWZG16cTJCM3FvQS0zdElPdGUxa2Y4OUxtRkgtSHVZVWM?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3M4SG5hYnhpRFRsMlc3RThSdFMyVHhUSWMwUmE1VkJSa1AxTUk5SkVpaWFKWTRvejBldU1haGVSNzF6ZFVWdGZOellUdnA0b1BaZ2pnR0hDbVQ4Y0ExX2hXbmstbzhPek93V2F6aTQyV1JvVkRvY3RSQmRPQnVRMVBsTWpDYWFKaDFKZkl6VjJTbmc5SVZIb3lUTkRBZEM5MXRkSlQ5YjFLb0pXRUhv?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmZqa3VzZFBxMVprTzlRR1FVX25PRGFKaWNfVXhiN1JPWVlfd01PNEFrYURsUENtMlZpTDdHUXNFaHM5SmlTWXpOZXZfMU13eXRodXlzUUtYcFpQX0YxdERfZTZ2T3V1bERvYnlFNHZ4S0d1SzUzMUFlTVdoOW5SbFlrTUtaeS1Od3pNV1hFakxPVF9VODhVak9IRFNybmYw?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjF4Z1N2OXVVemxJeEIwZm9EaG9XQ1lRbUVFbHNwZDBQa3I0dTQtWmVUSnVHN3k4allKQmFVYzNFbEkycVNHajZIOGxxNlkyWmRjTlVrdDltR2hDcDBGd1c0d0tXNGw4VTlGcnBEUnlid29vVWJWUV8xZ21OYVFyZk56MXpXUXotRVI1cW9JT2tGVFdacmZ4UmNheHMtX2VBc1owUExn?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjF4Z1N2OXVVemxJeEIwZm9EaG9XQ1lRbUVFbHNwZDBQa3I0dTQtWmVUSnVHN3k4allKQmFVYzNFbEkycVNHajZIOGxxNlkyWmRjTlVrdDltR2hDcDBGd1c0d0tXNGw4VTlGcnBEUnlid29vVWJWUV8xZ21OYVFyZk56MXpXUXotRVI1cW9JT2tGVFdacmZ4UmNheHMtX2VBc1owUExn?oc=5",
+    "market:Public builder share prices:2026-12-31",
+    "market:Land banker share prices:2026-12-31",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFFQOURwMHloOXdOOG51X0FIOU11ajdSMjlaQzlobWhoNk95UTBWUmNzTXFSMURoTUx0bGkyNkNuay1od0xtYmpaT1VBbWlPRkVBMkowUUZmN3ozVS1xMHNtSWFfakF1UVRyYU5sTEdkU3JPY00yS0tCejBodDZHZGNqOG1TMzZSbE5RYm42OWNyYUh2cTBYVzFwVUdWN2hfSThSb0dtUXVJaFJlNnpiNVhheEpYMlBvY1U3NEk0OA?oc=5"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1412,7 +1415,7 @@
     "HO=F": 3.1444,
     "NG=F": 2.697
   },
-  "next_id": 1200,
+  "next_id": 1203,
   "since": "2026-12-31",
   "as_of": "2027-01-01",
   "headline": "The 30-year mortgage rate rose to 7.25% on Dec 31, leaving sub-7% about 25 basis points of 10-year decline away.",
@@ -10249,6 +10252,22 @@
       "2027-01-01"
     ],
     "maryannhaneyobituary2026simivalleycareardonsimivalleyfuneral": [
+      0,
+      "2027-01-01"
+    ],
+    "bearofthedaypultegroupphm": [
+      0,
+      "2027-01-01"
+    ],
+    "kbhomestockposts9revenuedropweakq12027outlook": [
+      1,
+      "2027-01-01"
+    ],
+    "atlantahousingmarketpricesexpectedtodrop27byyearsend": [
+      0,
+      "2027-01-01"
+    ],
+    "mortgageratesclimbonnewyearseveasfedsignalsratehikesin2027": [
       0,
       "2027-01-01"
     ]
