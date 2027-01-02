@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "fail_count": 0,
   "seen": [
     "market:Public builder share prices:2026-11-23",
@@ -1213,7 +1213,8 @@
     "market:Public builder share prices:2026-12-31",
     "market:Land banker share prices:2026-12-31",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFFQOURwMHloOXdOOG51X0FIOU11ajdSMjlaQzlobWhoNk95UTBWUmNzTXFSMURoTUx0bGkyNkNuay1od0xtYmpaT1VBbWlPRkVBMkowUUZmN3ozVS1xMHNtSWFfakF1UVRyYU5sTEdkU3JPY00yS0tCejBodDZHZGNqOG1TMzZSbE5RYm42OWNyYUh2cTBYVzFwVUdWN2hfSThSb0dtUXVJaFJlNnpiNVhheEpYMlBvY1U3NEk0OA?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVhfU3FNclRxUm5UdWJwbHNkMmpCREJrZWl2V3BscnliZVh0UGY0X3ZiNHdERVNrbHU1VEdNZ2lDNkhwNlJlNExtUVBnZHplTEVVNEZDdFlSaUJ1eElLNFpWLUpEVk9hcGc3SHc1dVNCRWxWUnhlSmRyWUlKSjctZjZ6RVhyQkM3MUFfdndxa3k?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVhfU3FNclRxUm5UdWJwbHNkMmpCREJrZWl2V3BscnliZVh0UGY0X3ZiNHdERVNrbHU1VEdNZ2lDNkhwNlJlNExtUVBnZHplTEVVNEZDdFlSaUJ1eElLNFpWLUpEVk9hcGc3SHc1dVNCRWxWUnhlSmRyWUlKSjctZjZ6RVhyQkM3MUFfdndxa3k?oc=5",
+    "https://www.ocregister.com/2026/12/30/10-charts-explaining-southern-californias-ugly-housing-market/"
   ],
   "brief_as_of": "2026-12-23",
   "marks": {
@@ -1416,7 +1417,7 @@
     "HO=F": 3.1444,
     "NG=F": 2.697
   },
-  "next_id": 1204,
+  "next_id": 1205,
   "since": "2026-12-31",
   "as_of": "2027-01-01",
   "headline": "The 30-year mortgage rate rose to 7.25% on Dec 31, leaving sub-7% about 25 basis points of 10-year decline away.",
@@ -3235,10 +3236,10 @@
   },
   "x_resolved": "2026-12-25",
   "x_since": {
-    "LEN": "2138651393648943593",
+    "LEN": "2139013781346783496",
     "PHM": "2083285617983545601",
-    "TOL": "2138670285595504990",
-    "KBH": "2138621192307118227",
+    "TOL": "2139149724569731438",
+    "KBH": "2138983582085366209",
     "MTH": "1583522049418350592",
     "LGIH": "1633515437836337155",
     "MHO": "1712189022959743400",
@@ -3259,17 +3260,17 @@
     "biasc": "1963326727691936192"
   },
   "x_unconfirmed": {
-    "taylor": "2027-01-01",
-    "brookfield": "2027-01-01",
-    "olson": "2027-01-01",
-    "risewell": "2027-01-01",
-    "rmv": "2027-01-01",
-    "MRP": "2027-01-01",
-    "FOR": "2027-01-01",
-    "FPH": "2027-01-01",
-    "varde": "2027-01-01",
-    "kennedy": "2027-01-01",
-    "walton": "2027-01-01"
+    "taylor": "2027-01-02",
+    "brookfield": "2027-01-02",
+    "olson": "2027-01-02",
+    "risewell": "2027-01-02",
+    "rmv": "2027-01-02",
+    "MRP": "2027-01-02",
+    "FOR": "2027-01-02",
+    "FPH": "2027-01-02",
+    "varde": "2027-01-02",
+    "kennedy": "2027-01-02",
+    "walton": "2027-01-02"
   },
   "news_screen": {
     "piedmontcouncilweighsedenhousingcityventuresformoragacanyons": [
